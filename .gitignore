@@ -1,0 +1,23 @@
+# ROS 2 / colcon outputs
+build/
+install/
+log/
+
+# Runtime artifacts
+*.dump
+sim_*_cache.txt
+screenshot.png
+MJDATA.TXT
+MJMODEL.TXT
+MUJOCO_LOG.TXT
+
+# Editors and temporary files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+__pycache__/
+*.pyc
