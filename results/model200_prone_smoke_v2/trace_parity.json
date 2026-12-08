@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "samples": 150,
+  "max_action_error": 1.9073486328125e-06,
+  "mean_action_error": 2.3013028283003223e-07,
+  "trace_sha256": "5b51f012f56f3ce9e95f222d501ef8d26c8bc1a147ca5795f0a95d4dda0b4460",
+  "note": "Same MuJoCo rollout observations; verifies runtime actions, not equivalence of different physics engines"
+}

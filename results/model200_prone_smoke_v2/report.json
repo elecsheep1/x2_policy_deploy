@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "error": null,
+  "steps": 150,
+  "duration_s": 3.0,
+  "ever_succeeded": false,
+  "final_hold_s": 0.0,
+  "max_hold_s": 0.0,
+  "mode_frames": {
+    "0": 150,
+    "1": 0,
+    "2": 0
+  },
+  "events": [],
+  "artifact_sha256": "62735ef4fd3ebe082e8c1c48ffb40ae49063ba5f5114fc73548495782fd9dc7f",
+  "source_model_sha256": "d5fa7b99a16989585767235084ef16c4410a68b322da70d8bbcfc770ca029345",
+  "scene_sha256": "f4cb861a9c39599734b7910d79a5a6157eacef20325075ec198f97f4932a851b",
+  "filters_sha256": "4a9e105283c54085996cb6c793df78d3ee89dade07a7857ede4cfa2fd0866fef",
+  "cpp_core_hash": "776f3330f4dd7516",
+  "motion": "x2_style_mimic/data/motions/x2_v140_proxy/clips/90ea21b53b_x2_getup_139_16_umr_v1_50hz.npz",
+  "birth_velocity": "zero",
+  "auxiliary_force_n": 0,
+  "artificial_delay_steps": 0,
+  "push_applied": false,
+  "mujoco_version": "3.15.0",
+  "limitations": [
+    "Uses MuJoCo truth for state estimation; not real IMU/contact estimation",
+    "Explicit torque-limited PD in MuJoCo differs from PhysX implicit PD",
+    "Nominal material/gains; training domain randomization and early termination not reproduced",
+    "Short intermediate-checkpoint rollout validates plumbing, not recovery performance"
+  ]
+}

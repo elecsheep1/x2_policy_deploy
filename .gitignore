@@ -3,6 +3,9 @@ build/
 install/
 log/
 
+# Locally generated ROS message binaries (rebuild on the target machine)
+aimdk-extra/x2_rl_deploy/aimdk_msgs/prebuilt_x86_64/
+
 # Runtime artifacts
 *.dump
 sim_*_cache.txt
