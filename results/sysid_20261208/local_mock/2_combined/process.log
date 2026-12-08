@@ -1,0 +1,8 @@
+[INFO] [1796738972.311143863] [x2_sysid_state_recorder]: 只读采集启动，输出：/tmp/x2_combined_repro_rhnlgyii/2_combined/states
+[INFO] [1796738974.304136607] [x2_sysid_joint_probe]: Waiting for valid group state; preview only
+[INFO] [1796738974.306372902] [x2_sysid_joint_probe]: Captured 14 joints. PREVIEW: NO COMMANDS, target=left_elbow_joint. Other joint targets are previewed at captured pose; nothing is sent.
+[INFO] [1796738992.306427725] [x2_sysid_joint_probe]: Test complete. Preview complete.
+[INFO] [1796738992.448269574] [rclcpp]: signal_handler(signum=2)
+采集结束："/tmp/x2_combined_repro_rhnlgyii/2_combined/states"
+Saved: /tmp/x2_combined_repro_rhnlgyii/2_combined
+PREVIEW only: this trial did not send joint commands.

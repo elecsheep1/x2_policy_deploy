@@ -9,6 +9,8 @@
 #include <unordered_set>
 #include <vector>
 #include <iostream>
+#include <mutex>
+#include <thread>
 using State=aimdk_msgs::msg::JointStateArray;
 using Command=aimdk_msgs::msg::JointCommandArray;
 using Clock=std::chrono::steady_clock;
@@ -33,19 +35,74 @@ bool execute_, started_=false, hold_=false, fault_=false;
 std::string group_, joint_, reason_="waiting";
 double amp_, freq_, ramp_, test_, warm_, timeout_, max_error_, rate_; int index_=-1;
 uint32_t sequence_=0;
+uint64_t published_commands_=0;
+uint64_t state_messages_received_=0, fault_received_count_=0;
+int64_t observed_tick_ns_=0, fault_ns_=0, fault_state_receive_ns_=0;
+double tick_gap_ms_=0., max_tick_gap_ms_=0., max_receive_gap_ms_=0., max_state_age_ms_=0.;
+double fault_state_age_ms_=-1., fault_tick_gap_ms_=0.;
+uint32_t fault_state_sequence_=0;
 int64_t latest_ns_=0, start_ns_=0, last_tick_ns_=0; State latest_;
 std::vector<double> baseline_, kp_, kd_, lower_, upper_, vmax_, effmax_,
                     fault_kd_; std::vector<std::string> names_, expected_names_;
 std::unique_ptr<x2_sysid::AsyncLog> log_; std::filesystem::path output_;
 rclcpp::Subscription<State>::SharedPtr sub_; rclcpp::Publisher<Command>::SharedPtr pub_;
 rclcpp::TimerBase::SharedPtr timer_;
+// The receiving executor never formats CSV or runs the 500 Hz control callback.
+rclcpp::CallbackGroup::SharedPtr state_group_;
+rclcpp::executors::SingleThreadedExecutor state_executor_;
+std::thread state_thread_;
+std::mutex state_mutex_;
+State::ConstSharedPtr received_state_;
+int64_t received_ns_=0;
+uint64_t received_count_=0;
+double received_max_gap_ms_=0.;
+std::string received_error_, receiver_error_;
+void snapshot_state(){
+	State::ConstSharedPtr message;
+	{
+		std::lock_guard<std::mutex> lock(state_mutex_);
+		message=received_state_; latest_ns_=received_ns_;
+		state_messages_received_=received_count_;
+		max_receive_gap_ms_=received_max_gap_ms_;
+		receiver_error_=received_error_;
+	}
+	// Deep-copy outside the lock; the subscription retains an immutable shared message.
+	if (message) latest_=*message;
+}
+void stop_receiver(){
+	state_executor_.cancel();
+	if (state_thread_.joinable()) state_thread_.join();
+	snapshot_state();
+}
 void fault(const std::string&why){
 	if (!fault_)
 	{
 		fault_=true; reason_=why;
-		RCLCPP_ERROR(get_logger(),
-		            "FAULT: %s. Damping commands continue; arrange controlled handover.",
-		            why.c_str());
+		fault_ns_=ns(); fault_state_receive_ns_=latest_ns_;
+		fault_state_age_ms_=latest_ns_>0?(fault_ns_-latest_ns_)*1e-6:-1.;
+		fault_tick_gap_ms_=tick_gap_ms_; fault_received_count_=state_messages_received_;
+		fault_state_sequence_=latest_.header.sequence;
+		if (!execute_)
+		{
+			RCLCPP_ERROR(get_logger(), "PREVIEW rejected: %s. No joint commands were published.",
+			             why.c_str());
+		}
+		else if (!started_)
+		{
+			RCLCPP_ERROR(get_logger(), "Startup rejected: %s. No joint commands were published.",
+			             why.c_str());
+		}
+		else
+		{
+			RCLCPP_ERROR(get_logger(),
+			             "FAULT: %s. Damping fallback selected; keep the process running and arrange controlled handover.",
+			             why.c_str());
+		}
+		std::ostringstream timing;
+		timing << std::setprecision(10) << "Timing snapshot: state_age_ms=" << fault_state_age_ms_
+		       << ", tick_gap_ms=" << fault_tick_gap_ms_ << ", received=" << fault_received_count_
+		       << ", last_sequence=" << fault_state_sequence_;
+		RCLCPP_ERROR(get_logger(), "%s", timing.str().c_str());
 	}
 }
 int64_t constructed_ns_=ns();
@@ -70,6 +127,7 @@ void capture(){
 		}
 	}
 	std::unordered_set<std::string> unique;
+	std::vector<std::string> errors;
 	for (size_t i=0; i<n; ++i)
 	{
 		const auto&j=latest_.joints[i];
@@ -81,28 +139,51 @@ void capture(){
 		{
 			index_=int(i);
 		}
+		auto diagnostic = [&]() {
+			std::ostringstream text;
+			text << std::setprecision(10) << j.name << ": position=" << j.position
+			     << " rad, configured open bounds=(" << lower_[i] << ", " << upper_[i]
+			     << ") rad";
+			return text.str();
+		};
 		if (!std::isfinite(j.position)||!std::isfinite(j.velocity)||
 		    !std::isfinite(j.effort)||j.error_code||latest_.state.value!=0)
 		{
-			throw std::runtime_error("invalid/error state at capture");
+			errors.push_back(diagnostic()+": invalid/nonfinite feedback or joint/group error");
 		}
+		bool finite_config = true;
 		for (double x:{kp_[i], kd_[i], lower_[i], upper_[i], vmax_[i], effmax_[i],
 		            fault_kd_[i]})
 		{
 			if (!std::isfinite(x))
 			{
-				throw std::runtime_error("nonfinite config");
+				finite_config = false;
 			}
 		}
-		if (kp_[i]<=0||kd_[i]<=0||fault_kd_[i]<=0||vmax_[i]<=0||effmax_[i]<=0||
-		    lower_[i]>=upper_[i]||j.position<=lower_[i]||j.position>=upper_[i])
+		if (!finite_config || kp_[i]<=0||kd_[i]<=0||fault_kd_[i]<=0||vmax_[i]<=0||
+		    effmax_[i]<=0||lower_[i]>=upper_[i])
 		{
-			throw std::runtime_error("invalid gain/bounds or birth outside bounds");
+			errors.push_back(diagnostic()+": invalid/nonfinite gains or bounds");
+		}
+		if (j.position<=lower_[i]||j.position>=upper_[i])
+		{
+			errors.push_back(diagnostic()+": initial position outside configured open bounds");
 		}
 		if (std::abs(j.velocity)>vmax_[i]||std::abs(j.effort)>effmax_[i])
 		{
-			throw std::runtime_error("initial velocity/effort over threshold");
+			std::ostringstream details;
+			details << diagnostic() << ": initial velocity=" << j.velocity
+			        << " rad/s (max absolute " << vmax_[i] << "), effort=" << j.effort
+			        << " (max absolute " << effmax_[i] << ") exceeds threshold";
+			errors.push_back(details.str());
 		}
+	}
+	if (!errors.empty())
+	{
+		std::ostringstream details;
+		details << "initial group validation failed (" << errors.size() << " issue(s))";
+		for (const auto& error : errors) details << "\n  " << error;
+		throw std::runtime_error(details.str());
 	}
 	if (index_<0)
 	{
@@ -118,14 +199,30 @@ void capture(){
 	}
 	started_=true; start_ns_=ns(); reason_="running";
 	RCLCPP_INFO(get_logger(),
-	            "Captured %zu joints. %s, target=%s. Other joints hold captured pose.", n,
-	            execute_?"EXECUTE":"PREVIEW: NO COMMANDS", joint_.c_str());
+	            "Captured %zu joints. %s, target=%s. %s", n,
+	            execute_?"EXECUTE":"PREVIEW: NO COMMANDS", joint_.c_str(),
+	            execute_?"Other joints hold captured pose.":
+	                     "Other joint targets are previewed at captured pose; nothing is sent.");
 }
 void state(const State::ConstSharedPtr msg){
-	latest_=*msg; latest_ns_=ns();
+	const auto receive_ns=ns();
+	std::lock_guard<std::mutex> lock(state_mutex_);
+	if (received_ns_>0)
+		received_max_gap_ms_=std::max(received_max_gap_ms_,(receive_ns-received_ns_)*1e-6);
+	received_state_=msg; received_ns_=receive_ns; ++received_count_;
 }
 void tick(){
+	snapshot_state();
 	const auto now=ns();
+	tick_gap_ms_=observed_tick_ns_>0?(now-observed_tick_ns_)*1e-6:0.;
+	observed_tick_ns_=now;
+	max_tick_gap_ms_=std::max(max_tick_gap_ms_,tick_gap_ms_);
+	if (latest_ns_>0) max_state_age_ms_=std::max(max_state_age_ms_,(now-latest_ns_)*1e-6);
+	if (!receiver_error_.empty())
+	{
+		fault("state receiver failed: "+receiver_error_);
+		if (!started_ || !execute_) { rclcpp::shutdown(); return; }
+	}
 	if (!started_)
 	{
 		if ((now-constructed_ns_)*1e-9>15.)
@@ -141,9 +238,16 @@ void tick(){
 		{
 			return;
 		}
-		if (count_publishers("/aima/hal/joint/"+group_+"/command")>(execute_?1u:0u))
+		const auto existing_publishers = count_publishers("/aima/hal/joint/"+group_+"/command");
+		if (execute_ && existing_publishers>1u)
 		{
 			fault("another command publisher detected"); rclcpp::shutdown(); return;
+		}
+		if (!execute_ && existing_publishers>0u)
+		{
+			RCLCPP_INFO(get_logger(),
+			            "PREVIEW observing %zu existing command publisher(s); no control takeover or joint commands.",
+			            existing_publishers);
 		}
 		try{capture();}catch (const std::exception&e){fault(e.what()); rclcpp::shutdown();
 		} return;
@@ -224,6 +328,7 @@ void tick(){
 	if (execute_)
 	{
 		pub_->publish(cmd);
+		++published_commands_;
 	}
 	const auto send_ns=ns();
 	for (size_t i=0; i<cmd.joints.size(); ++i)
@@ -249,6 +354,11 @@ Probe() : Node("x2_sysid_joint_probe"){
     group_=declare_parameter<std::string>("group", "arm");
 	joint_=declare_parameter<std::string>("joint", "");
 	execute_=declare_parameter<bool>("execute", false);
+	const bool preview_only = declare_parameter<bool>("preview_only", false);
+	if (preview_only && execute_)
+	{
+		throw std::runtime_error("preview_only config cannot execute; no command publisher created");
+	}
 	if (group_!="arm"&&group_!="leg"&&group_!="waist")
 	{
 		throw std::runtime_error("group must be arm/leg/waist");
@@ -290,10 +400,14 @@ Probe() : Node("x2_sysid_joint_probe"){
 	        "\namplitude="<<amp_<<"\nfrequency="<<freq_<<"\nramp_s="<<ramp_<<"\ntest_s="<<
 	        test_<<"\nwarmup_s="<<warm_<<"\n";
 	rclcpp::QoS qos(100); qos.best_effort().durability_volatile();
+	// Do not auto-add this group to the executor that owns the control timer.
+	state_group_=create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive, false);
+	rclcpp::SubscriptionOptions state_options;
+	state_options.callback_group=state_group_;
 	sub_=create_subscription<State>("/aima/hal/joint/"+group_+"/state", qos,
 	                                [this](State::ConstSharedPtr m){
 			state(m);
-		});
+		}, state_options);
 	if (execute_)
 	{
 		if (!declare_parameter<bool>("gains_and_limits_reviewed", false) || !declare_parameter<bool>("supported_and_reviewed", false))
@@ -307,11 +421,38 @@ Probe() : Node("x2_sysid_joint_probe"){
 		});
 	RCLCPP_INFO(get_logger(), "Waiting for valid group state%s",
 	            execute_?" and command subscriber":"; preview only");
+	state_executor_.add_callback_group(state_group_, get_node_base_interface());
+	// Start last so a constructor exception cannot leave a joinable worker behind.
+	state_thread_=std::thread([this]{
+		try { state_executor_.spin(); }
+		catch (const std::exception& error) {
+			std::lock_guard<std::mutex> lock(state_mutex_);
+			received_error_=error.what();
+		}
+		catch (...) {
+			std::lock_guard<std::mutex> lock(state_mutex_);
+			received_error_="unknown exception";
+		}
+	});
 }
 ~Probe()override {
+	stop_receiver();
 	if (log_)
 	{
 		log_->close(); std::ofstream f(output_/"result.txt");
+		f<<"state_execution=dedicated_executor\n";
+		f<<"execute="<<execute_<<"\ncommand_messages_published="<<published_commands_<<"\n";
+		f<<std::setprecision(17)
+		 <<"state_messages_received="<<state_messages_received_
+		 <<"\nmax_receive_gap_ms="<<max_receive_gap_ms_
+		 <<"\nmax_tick_gap_ms="<<max_tick_gap_ms_
+		 <<"\nmax_state_age_ms="<<max_state_age_ms_
+		 <<"\nfault_time_steady_ns="<<fault_ns_
+		 <<"\nfault_state_receive_steady_ns="<<fault_state_receive_ns_
+		 <<"\nfault_state_age_ms="<<fault_state_age_ms_
+		 <<"\nfault_tick_gap_ms="<<fault_tick_gap_ms_
+		 <<"\nfault_state_messages_received="<<fault_received_count_
+		 <<"\nfault_state_sequence="<<fault_state_sequence_<<"\n";
 		f<<"started="<<started_<<"\ncompleted="<<hold_<<"\nfault="<<fault_<<"\nreason="<<
 		        reason_<<"\nlog_error="<<log_->error()<<"\n";
 	}

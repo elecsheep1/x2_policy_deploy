@@ -1,0 +1,11 @@
+duration_s=19.807826532
+started_wall_ns=1796738952172031610
+requested_duration_s=3600
+write_failed=0
+error=
+max_queue_size=25
+/aima/hal/joint/arm/state received=9905 written=9905 queue_dropped=0 average_receive_hz=500.05486386899867
+/aima/hal/joint/leg/state received=9905 written=9905 queue_dropped=0 average_receive_hz=500.05486386899867
+/aima/hal/joint/waist/state received=9904 written=9904 queue_dropped=0 average_receive_hz=500.00437877421126
+/aima/hal/imu/torso/state received=9904 written=9904 queue_dropped=0 average_receive_hz=500.00437877421126
+/aima/hal/imu/chest/state received=9904 written=9904 queue_dropped=0 average_receive_hz=500.00437877421126

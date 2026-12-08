@@ -5,8 +5,10 @@ from pathlib import Path
 import yaml
 p=argparse.ArgumentParser(description=__doc__);p.add_argument('--config',required=True,type=Path);p.add_argument('--output',required=True,type=Path);p.add_argument('--execute',action='store_true');a=p.parse_args()
 if a.output.exists():p.error('output already exists')
-a.output.mkdir(parents=True);cfg=yaml.safe_load(a.config.read_text());params=cfg['x2_sysid_joint_probe']['ros__parameters'];params['execute']=a.execute;params['output']=str((a.output/'probe').resolve())
+cfg=yaml.safe_load(a.config.read_text());params=cfg['x2_sysid_joint_probe']['ros__parameters']
+if a.execute and params.get('preview_only',False):p.error('preview_only config cannot execute')
 if a.execute and not (params.get('gains_and_limits_reviewed') and params.get('supported_and_reviewed')):p.error('review gains/limits and physical support/handover; set both flags in reviewed config')
+a.output.mkdir(parents=True);params['execute']=a.execute;params['output']=str((a.output/'probe').resolve())
 path=a.output/'effective.yaml';path.write_text(yaml.safe_dump(cfg,sort_keys=False))
 # Active runner remains in HOLD after excitation. Record up to one hour until user finishes.
 rec=subprocess.Popen(['ros2','run','x2_sysid','record_states','--ros-args','-p',f'output:={(a.output/"states").resolve()}','-p','duration_s:=3600.0'],start_new_session=True)
@@ -28,6 +30,13 @@ finally:
    os.killpg(proc.pid,signal.SIGINT)
    try:proc.wait(timeout=15)
    except subprocess.TimeoutExpired:
-    print('Process did not stop. Last hardware command may persist; perform controlled handover.')
- print('Saved:',a.output.resolve());print('Stopping a process does NOT clear the hardware last command.')
+    if a.execute:
+     print('Process did not stop. Last hardware command may persist; perform controlled handover.')
+    else:
+     print('PREVIEW child process did not stop; this trial does not publish joint commands.')
+ print('Saved:',a.output.resolve())
+ if a.execute:
+  print('Stopping a process does NOT clear the hardware last command.')
+ else:
+  print('PREVIEW only: this trial did not send joint commands.')
 raise SystemExit(code)

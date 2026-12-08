@@ -1,0 +1,8 @@
+group=arm
+joint=left_elbow_joint
+execute=0
+amplitude=0.02
+frequency=0.25
+ramp_s=2
+test_s=12
+warmup_s=2

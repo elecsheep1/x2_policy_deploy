@@ -1,0 +1,78 @@
+{
+  "hardware_identity": "X2 Ultra new version confirmed by user",
+  "official_urdf": "/home/esheep/project/x2_policy_deploy/reference/official_20261208/agibot_x2_urdf/X2_URDF-v1.4.0/X2-Ultra.urdf",
+  "official_urdf_sha256": "5973626d3639968daf48c688609d032d6dc73490ef63834c172481a112e33c60",
+  "protocol": "/home/esheep/project/x2_policy_deploy/artifacts/model200_contract_v3/protocol.json",
+  "protocol_sha256": "89964aca0d5f20337175467f67eb2a3ce2fa35a1753031e1c1f27ebce95c9c9d",
+  "urdf_hash_matches_protocol": true,
+  "policy_joints": 29,
+  "non_policy_joints": [
+    "head_yaw_joint",
+    "head_pitch_joint"
+  ],
+  "joint_set_matches": true,
+  "protocol_mismatches": [],
+  "default_position_violations": [],
+  "groups": {
+    "arm": {
+      "config": "/home/esheep/project/x2_policy_deploy/tools/sysid/config/arm_v140_candidate.yaml",
+      "config_sha256": "137af9ad256bd9fd7fa20813b359fc71c7b895a3add4b07b0a181f4fe0396e24",
+      "csv_rows_checked": 419440,
+      "name_order_or_count_errors": 0,
+      "candidate_parameter_mismatches": [],
+      "outside_candidate_bounds": [
+        "left_shoulder_roll_joint",
+        "right_shoulder_roll_joint"
+      ],
+      "execute": false,
+      "gains_and_limits_reviewed": false,
+      "supported_and_reviewed": false
+    },
+    "leg": {
+      "config": "/home/esheep/project/x2_policy_deploy/tools/sysid/config/leg_v140_candidate.yaml",
+      "config_sha256": "2eb07b46dc1fbf4d3834d4c1bb1d721cf52909537f57067ade6a4c96dedc79b9",
+      "csv_rows_checked": 359532,
+      "name_order_or_count_errors": 0,
+      "candidate_parameter_mismatches": [],
+      "outside_candidate_bounds": [
+        "left_hip_pitch_joint",
+        "left_hip_roll_joint",
+        "left_ankle_pitch_joint",
+        "right_hip_pitch_joint",
+        "right_hip_roll_joint"
+      ],
+      "execute": false,
+      "gains_and_limits_reviewed": false,
+      "supported_and_reviewed": false
+    },
+    "waist": {
+      "config": "/home/esheep/project/x2_policy_deploy/tools/sysid/config/waist_v140_candidate.yaml",
+      "config_sha256": "9469d84e133af51a9733e48de8407645a929023f03a9b58cd5cbf2eae2c0be23",
+      "csv_rows_checked": 89883,
+      "name_order_or_count_errors": 0,
+      "candidate_parameter_mismatches": [],
+      "outside_candidate_bounds": [
+        "waist_pitch_joint"
+      ],
+      "execute": false,
+      "gains_and_limits_reviewed": false,
+      "supported_and_reviewed": false
+    }
+  },
+  "limitations": [
+    "Protocol is old model_200 baseline; current training sources, checkpoint and run params are not present locally.",
+    "Model limits and simulation gains are not hardware-approved parameters.",
+    "Suspended passive capture is not an active motion test; reason for out-of-range feedback is not proven.",
+    "No robot connection, ROS command publishing, checkpoint export or closed-loop policy execution performed.",
+    "Mass/inertia comparison concerns the archived MuJoCo scene, not the absent current Isaac training asset."
+  ],
+  "archived_scene_inertia": {
+    "scene": "/home/esheep/project/x2_policy_deploy/results/model200_prone_smoke_v2/scene.xml",
+    "scene_sha256": "f4cb861a9c39599734b7910d79a5a6157eacef20325075ec198f97f4932a851b",
+    "links_compared": 32,
+    "urdf_mass_sum_kg": 44.800999999999995,
+    "mjcf_mass_sum_kg": 44.800999999999995,
+    "max_mass_abs_difference_kg": 0.0,
+    "max_inertia_tensor_abs_difference_kg_m2": 2.1202067224113108e-07
+  }
+}

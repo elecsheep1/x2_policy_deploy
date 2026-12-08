@@ -1,0 +1,3 @@
+[INFO] [1796738933.533188492] [x2_sysid_joint_probe]: Waiting for valid group state; preview only
+[INFO] [1796738933.535381454] [x2_sysid_joint_probe]: Captured 14 joints. PREVIEW: NO COMMANDS, target=left_elbow_joint. Other joint targets are previewed at captured pose; nothing is sent.
+[INFO] [1796738951.535476165] [x2_sysid_joint_probe]: Test complete. Preview complete.

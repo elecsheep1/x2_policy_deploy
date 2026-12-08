@@ -88,7 +88,36 @@ python3 scripts/run_trial.py \
   --output "$HOME/x2_sysid/elbow_preview_001"
 ```
 
-预览会等待状态，基于当前姿态生成轨迹，验证名字/范围，写 commands.csv，但 `executed=0`。发现其他命令 publisher 会拒绝接管；先确认其来源，不能随便停止负责全身支撑的厂家控制器。该检查也不能替代厂家控制权限切换。
+预览会等待状态，基于当前姿态生成轨迹，验证名字/范围，写 commands.csv，但 `executed=0`。 初始化数值检查失败时会一次列出该组全部发现的问题，包括关节名、当前位置和配置边界（边界不含端点），不会通过裁剪或放宽限位继续。`result.txt` 记录 `execute` 和 `command_messages_published`；PREVIEW 的发送计数必须为 0。初始化拒绝时的轨迹 CSV 可能只有表头。纯 PREVIEW 允许已有命令 publisher（例如保持姿态的官方 MC）继续运行，只报告其数量，不创建命令 publisher、不接管控制权；主动执行仍会因其他命令 publisher 拒绝接管。不能随便停止负责全身支撑的厂家控制器，该冲突检查也不能替代厂家控制权限切换。
+
+### probe 的接收与控制执行隔离
+
+状态订阅使用独立 callback group 和独立单线程 executor；500 Hz 定时器仍由主 executor 串行执行。
+接收回调只保留不可变消息指针、接收单调时间和计数；定时器通过短锁读取一致快照，再在锁外复制状态并检查。
+接收线程异常会触发现有拒绝/故障处理；退出时先取消并 join 接收线程，再保存日志与最终计数。
+`result.txt` 的 `state_execution=dedicated_executor` 标记这一版本。100 ms 默认超时、控制循环停滞检测、QoS、限位与发布条件均未改变。
+这降低定时器挤占订阅回调的可能，不保证消除 DDS 或系统调度延迟，也不证明消息源时间的新鲜度。
+
+### 超时诊断
+
+故障时会打印 `Timing snapshot`，并在 `result.txt` 保存状态回调数量、最大接收间隔、最大 tick 间隔、最大状态年龄，以及故障时的状态年龄、tick 间隔、最后状态序号和接收单调时间。
+所有间隔均是本进程回调/调度口径，不是硬件采样或纯网络延迟。故障时两个单调时间可与同机记录器 CSV 对齐。
+诊断不放宽 `state_timeout_s`，不改变故障处理或发布条件。PREVIEW 仍不创建命令发布者。
+
+### 官方 MC 保持姿态时的只读预览
+
+`config/arm_v140_mc_preview_only.yaml` 专用于官方 MC 保持姿态时的左肘轨迹预览。
+仅左右肩 roll 使用官方 v1.4 URDF 原始位置边界，其他边界、增益与左肘轨迹保持原候选配置不变。
+这是非运动肩部的只读诊断范围，不是实机主动控制许可；不使用此配置评估主动控制所需的肩部余量。
+该配置设置 `preview_only: true`、`execute: false`，两个 reviewed 标志均为 false。
+启动脚本与 C++ 节点都会拒绝此配置的主动执行（即使 reviewed 被改成 true），拒绝发生在创建命令 publisher 前。
+仍会检查全组状态、边界、速度、effort 和轨迹，越过官方模型边界也会拒绝。
+
+```bash
+python3 scripts/run_trial.py \
+  --config config/arm_v140_mc_preview_only.yaml \
+  --output "$HOME/x2_sysid/elbow_mc_preview_001"
+```
 
 ## F. 真正执行：先单关节小幅慢速
 
@@ -142,4 +171,6 @@ python3 tests/test_analysis.py
 模拟 ROS 测试在独立本机域运行，发布假状态/接收假命令，不允许连接机器人：
 ```bash
 python3 tests/mock_integration.py --bin-dir /实际install路径/x2_sysid/lib/x2_sysid
+# 可选 --concurrency-bin /本机构建的/test_probe_concurrency
+# 该测试二进制故意阻塞控制回调 350ms，必须仅在隔离本机 mock 中运行。
 ```

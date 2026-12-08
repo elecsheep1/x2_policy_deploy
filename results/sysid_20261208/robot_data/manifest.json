@@ -1,0 +1,803 @@
+{
+  "date": "2026-12-08",
+  "kind": "robot_actual_capture",
+  "source": "aimdk-dev:/home/agi/x2_sysid_ws/data",
+  "run_count": 15,
+  "runs": {
+    "preview_timing_20261208_213511": {
+      "files": [
+        {
+          "path": "states/imu_torso.csv",
+          "bytes": 3312944,
+          "sha256": "f2baeda0b8ffdae73186ee72b60b799b18f7e170f33c3db0151fe8f0bbd68504"
+        },
+        {
+          "path": "states/waist.csv",
+          "bytes": 5118784,
+          "sha256": "a1779f1a03030077e0ff5a6bd649a063692a50a70a0243d3de69dbe86f528f6b"
+        },
+        {
+          "path": "states/imu_chest.csv",
+          "bytes": 3312647,
+          "sha256": "d1dfbf73ab47661a6fd0ed83cb6a8cdaf5c6bb32c93242f092380221f7dbdcfb"
+        },
+        {
+          "path": "states/leg.csv",
+          "bytes": 20395411,
+          "sha256": "a09007cd558e2642a756581ec82cacbbe8d2476053093519b9abb41665b3def8"
+        },
+        {
+          "path": "states/summary.txt",
+          "bytes": 674,
+          "sha256": "65676c8bc8c91c45006f133e92a876f2bdcafd924a15f2759f60d634b3263414"
+        },
+        {
+          "path": "states/arm.csv",
+          "bytes": 24158092,
+          "sha256": "16e3e83b69ede1a346880569a6934a0825e57818344ca63f5869b0fedb17f617"
+        },
+        {
+          "path": "states/analysis.json",
+          "bytes": 41798,
+          "sha256": "1bb5ccbcd81ad6333116c5d5b12364f3d65f5a2fa11dd15d5854f8c8fe15c003"
+        },
+        {
+          "path": "effective.yaml",
+          "bytes": 2218,
+          "sha256": "7ab7794168b7b3bf3ca6da8d521e80710283c6f99bd83e9e9be7b819d52f457a"
+        },
+        {
+          "path": "probe/commands.csv",
+          "bytes": 16588592,
+          "sha256": "66cb816968f808ec659e6f92abcc84445924b54fb2c10822abee7f921fc542c3"
+        },
+        {
+          "path": "probe/test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "probe/result.txt",
+          "bytes": 391,
+          "sha256": "20083f354d06472e86c34c630111e588df6692c8dbd0b33cda48a80cb03581c0"
+        }
+      ],
+      "uncompressed_bytes": 72931654,
+      "archive": "preview_timing_20261208_213511.tar.gz",
+      "archive_bytes": 4478486,
+      "archive_sha256": "a8ee2aa3dab48a2a7ea1b9b275503d4e0e3c138c93e2a4d02427e1f3fc9cbcda"
+    },
+    "arm_preview_diag_20261208_210849": {
+      "files": [
+        {
+          "path": "states/imu_torso.csv",
+          "bytes": 504415,
+          "sha256": "0cc2c5b87de0ae37e6bf80048cafbed4e5c34daeb1e50b42ec173f212a6da640"
+        },
+        {
+          "path": "states/waist.csv",
+          "bytes": 784996,
+          "sha256": "0b67a19f5446b76037cbe2f53106e7c6350cbf7f8ca66bf49e3157fe9970c5c3"
+        },
+        {
+          "path": "states/imu_chest.csv",
+          "bytes": 506014,
+          "sha256": "17d870bb75373a04009cddf0e6c5fc36c8265288162118c0b3cea5fcb888cea8"
+        },
+        {
+          "path": "states/leg.csv",
+          "bytes": 3151715,
+          "sha256": "ed6a78bc7f8bfa67db3a932becadfd219fcb80b7f4ef1ab186a69b07a150db41"
+        },
+        {
+          "path": "states/summary.txt",
+          "bytes": 666,
+          "sha256": "0ec94a8134ba7bd28129a69228189db1454aec1bb8d763a645fb9e611680b784"
+        },
+        {
+          "path": "states/arm.csv",
+          "bytes": 3753100,
+          "sha256": "b8d36d2c8bec99be1186162833622d160acab4a5e19b3cd80322cedac372e738"
+        },
+        {
+          "path": "effective.yaml",
+          "bytes": 2197,
+          "sha256": "eb1247320aca057e3695676ff099e7ade54da08e9219d48099a8a71e5b6e8f70"
+        },
+        {
+          "path": "probe/commands.csv",
+          "bytes": 127,
+          "sha256": "2b1b58f2f2643b1be4861a5de4da57fc9b72bee651ed7006127f5e96e4f92f93"
+        },
+        {
+          "path": "probe/test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "probe/result.txt",
+          "bytes": 436,
+          "sha256": "5788c84fb6a30d7358b94ea6ca01e968c76f4a82cd3c091670fabf7a76031a2a"
+        }
+      ],
+      "uncompressed_bytes": 8703769,
+      "archive": "arm_preview_diag_20261208_210849.tar.gz",
+      "archive_bytes": 735137,
+      "archive_sha256": "dfa7b2a1c8a7208a8ea630683a076153e0ba5cbbd9ac8631197bf8c01c0a5e72"
+    },
+    "elbow_combined_preview_20261208_213054": {
+      "files": [
+        {
+          "path": "states/imu_torso.csv",
+          "bytes": 433622,
+          "sha256": "d3ab5e574863bbe0ac992aec4d920d532d4bf331983b611ab0e58d4bd96e23dd"
+        },
+        {
+          "path": "states/waist.csv",
+          "bytes": 684662,
+          "sha256": "68aae278493112f7493d6483600307b768771f6061509b89399fef7df6dfce4e"
+        },
+        {
+          "path": "states/imu_chest.csv",
+          "bytes": 429092,
+          "sha256": "93ea901413721b2d14b192e7721e776e667baf93364a40f9902e3f898534f2b3"
+        },
+        {
+          "path": "states/leg.csv",
+          "bytes": 2737518,
+          "sha256": "b06cf447ad34b00b04332be7b386a3f39bb3fc696a3cbfa56e8cf08960636346"
+        },
+        {
+          "path": "states/summary.txt",
+          "bytes": 670,
+          "sha256": "1f2367335b8c86319d820660a963477d9eccdea90b52103333f28c0d5526bca7"
+        },
+        {
+          "path": "states/arm.csv",
+          "bytes": 3226116,
+          "sha256": "bb5dba3ec77b2e6aa6c6f774ebf80652f1fefa5c493beea215a5a7e990e5f718"
+        },
+        {
+          "path": "effective.yaml",
+          "bytes": 2226,
+          "sha256": "64076471fa7120c1c75b0d992dcc23c107ba81362745a97b29edad958817ad41"
+        },
+        {
+          "path": "probe/commands.csv",
+          "bytes": 232699,
+          "sha256": "54c7b1b20aec26ee96de4504f4422126dd5f9cc736a49582ae410cd255d45aaa"
+        },
+        {
+          "path": "probe/test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "probe/result.txt",
+          "bytes": 101,
+          "sha256": "2201c4bf559e78ecf9c35981b939c1e66d3ea480ff77f4b2f5f3b171ce0eda28"
+        }
+      ],
+      "uncompressed_bytes": 7746809,
+      "archive": "elbow_combined_preview_20261208_213054.tar.gz",
+      "archive_bytes": 508429,
+      "archive_sha256": "7e8bb4895e50c8624fbdcfe3355ace6b6b9b8a7c45b45f3c32afe371bf8cb5b0"
+    },
+    "elbow_preview_20261208_164844": {
+      "files": [
+        {
+          "path": "states/imu_torso.csv",
+          "bytes": 361887,
+          "sha256": "bc01354f23bad9c97fbc6d12a0cd6e49ba75d77af70b1cc608855de18ca47ef6"
+        },
+        {
+          "path": "states/waist.csv",
+          "bytes": 588357,
+          "sha256": "f638faa401387d785f4e19123cd9073fcdff3799bcf9855a03c7fae8fb131cf3"
+        },
+        {
+          "path": "states/imu_chest.csv",
+          "bytes": 364538,
+          "sha256": "0c659a5b31ddc286adae8642ca8e0cd348eb124b93510d66fab0fbb2dcf75981"
+        },
+        {
+          "path": "states/leg.csv",
+          "bytes": 2350386,
+          "sha256": "752cdbac2250c6ecd22458c5b576883e991327116873bbd0f1b55836660ab364"
+        },
+        {
+          "path": "states/summary.txt",
+          "bytes": 666,
+          "sha256": "b775ef1f7199087017dc7b9da155f8adffa7680f2ad51624013bccdb43edb6f6"
+        },
+        {
+          "path": "states/arm.csv",
+          "bytes": 2810629,
+          "sha256": "821895ba9b392e7c9c13e6ff155fb9bbcaaf5054a19684b9620716ae743c85f8"
+        },
+        {
+          "path": "effective.yaml",
+          "bytes": 2194,
+          "sha256": "9e0a7d945967d10964b161f1070721945410daabca87cc31041035930005adb6"
+        },
+        {
+          "path": "probe/commands.csv",
+          "bytes": 127,
+          "sha256": "2b1b58f2f2643b1be4861a5de4da57fc9b72bee651ed7006127f5e96e4f92f93"
+        },
+        {
+          "path": "probe/test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "probe/result.txt",
+          "bytes": 92,
+          "sha256": "7b7e8aeaadd849c7126b56b541830a2cdba201460893c5a936af74e237a3e939"
+        }
+      ],
+      "uncompressed_bytes": 6478979,
+      "archive": "elbow_preview_20261208_164844.tar.gz",
+      "archive_bytes": 421113,
+      "archive_sha256": "e4b545e2e9bfbd6aaa6ed6eda4709e702eb7a9121e1b3e0b773d93cdc9d4449d"
+    },
+    "passive_20261208_155453": {
+      "files": [
+        {
+          "path": "imu_torso.csv",
+          "bytes": 9790505,
+          "sha256": "0a0313c24f48b2392045fa62cbbd545aa2b68d2305407f1ce2298fbe10ab77e1"
+        },
+        {
+          "path": "waist.csv",
+          "bytes": 15007380,
+          "sha256": "393c180ba44c5a0514a78913b580275095fd923020d3bdcd06c32de06b78923c"
+        },
+        {
+          "path": "imu_chest.csv",
+          "bytes": 9903088,
+          "sha256": "88de16d3954eaf9ea594da2d2aa15b3034a68e2199484f00be507eaaa794a495"
+        },
+        {
+          "path": "leg.csv",
+          "bytes": 60150299,
+          "sha256": "18485d4f2d420a7196b42eb5eb348f3c281ff061a41dad5d89808fe0f4cda990"
+        },
+        {
+          "path": "summary.txt",
+          "bytes": 677,
+          "sha256": "efdbd32692ec2f41ff2c4ea3b0290b8d0dcdd10abc99aab45b630640c6f5f4bc"
+        },
+        {
+          "path": "arm.csv",
+          "bytes": 71835972,
+          "sha256": "2314ac4c8d38bc855d97ec05b756beeae57c90776a1c43916e4438bef31bce65"
+        },
+        {
+          "path": "analysis.json",
+          "bytes": 41721,
+          "sha256": "f572209b96c4ee74cf95fff1524bd0eb0c36d0d1e8f0805e0ee66fa24d2efca5"
+        }
+      ],
+      "uncompressed_bytes": 166729642,
+      "archive": "passive_20261208_155453.tar.gz",
+      "archive_bytes": 11874087,
+      "archive_sha256": "7811350de3b7818e6b8e49bf36c8783872e09144873c203d091261d83fcbe6ef"
+    },
+    "elbow_preview_50hz_20261208_212852": {
+      "files": [
+        {
+          "path": "commands.csv",
+          "bytes": 1654759,
+          "sha256": "4a3ba2aac5766b1c284adcb7be8f37591480aef1ff3bd1cdc2ac2d0d8183e0f4"
+        },
+        {
+          "path": "test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "result.txt",
+          "bytes": 101,
+          "sha256": "8ce8aad1f8aa6d8557e52a2177270f048201693e56b1ed01c9224280b0ee3c78"
+        }
+      ],
+      "uncompressed_bytes": 1654963,
+      "archive": "elbow_preview_50hz_20261208_212852.tar.gz",
+      "archive_bytes": 77814,
+      "archive_sha256": "864c31a2c4100314e34081c418d7b5e308e33da8599d20ce663a40aa739bf85a"
+    },
+    "elbow_preview_500hz_20261208_213002": {
+      "files": [
+        {
+          "path": "commands.csv",
+          "bytes": 16621953,
+          "sha256": "3701125c954cb14934e0f0013dc8c77174c6ef1458959459d7ea740269f70fb6"
+        },
+        {
+          "path": "test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "result.txt",
+          "bytes": 101,
+          "sha256": "8ce8aad1f8aa6d8557e52a2177270f048201693e56b1ed01c9224280b0ee3c78"
+        }
+      ],
+      "uncompressed_bytes": 16622157,
+      "archive": "elbow_preview_500hz_20261208_213002.tar.gz",
+      "archive_bytes": 749060,
+      "archive_sha256": "82f7cb08bbd9b1ce71a2a04aa94fe326d0f7d700f29335222bfc5c2997b2b152"
+    },
+    "arm_preview_diag_20261208_211419": {
+      "files": [
+        {
+          "path": "states/imu_torso.csv",
+          "bytes": 391358,
+          "sha256": "8c16575828af30c8ba2781d5a214886b64e3a97a1e3b7af3135c48ab091c32b9"
+        },
+        {
+          "path": "states/waist.csv",
+          "bytes": 605667,
+          "sha256": "63a60292e5b08e47ff327f3349b421cf69413a82d7aa90a82a48979534f3abb8"
+        },
+        {
+          "path": "states/imu_chest.csv",
+          "bytes": 390187,
+          "sha256": "21c80a5881490b37e0c6446a16355f3aadaace7b397789cc2d16bb14a3883c9d"
+        },
+        {
+          "path": "states/leg.csv",
+          "bytes": 2437812,
+          "sha256": "76cb78ac614fa7f5d8302c3dff647f437cc17dcbae5047285fbcc989fc805795"
+        },
+        {
+          "path": "states/summary.txt",
+          "bytes": 669,
+          "sha256": "70b01f0624297fd4124566326fa20f0d143e5117a2b16a446dbb9ff75d02a4ac"
+        },
+        {
+          "path": "states/arm.csv",
+          "bytes": 2879196,
+          "sha256": "eeb670b666665b7b0605406b604c396de1fdfe1be8485591e2843af7ee4945b0"
+        },
+        {
+          "path": "effective.yaml",
+          "bytes": 2197,
+          "sha256": "3c530ca03466df3ec12205785ec2401225e613ed9e661b306d99655c9498c43e"
+        },
+        {
+          "path": "probe/commands.csv",
+          "bytes": 127,
+          "sha256": "2b1b58f2f2643b1be4861a5de4da57fc9b72bee651ed7006127f5e96e4f92f93"
+        },
+        {
+          "path": "probe/test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "probe/result.txt",
+          "bytes": 122,
+          "sha256": "a5cdce3bb75db860443db12d4d66bfdab79d36f20cca337f3efc6d0815267936"
+        }
+      ],
+      "uncompressed_bytes": 6707438,
+      "archive": "arm_preview_diag_20261208_211419.tar.gz",
+      "archive_bytes": 450885,
+      "archive_sha256": "955bbb878a8bb3221c8db1b995aafc266f3872ea615a344b0c75ab28db581666"
+    },
+    "receiver_preview_20261208_215716": {
+      "files": [
+        {
+          "path": "states/imu_torso.csv",
+          "bytes": 603576,
+          "sha256": "66b1d2cf9cbcb19b49fca148982a89b87f538be4fde6ed87aa7d9d78dee799ca"
+        },
+        {
+          "path": "states/waist.csv",
+          "bytes": 932185,
+          "sha256": "3bb7e96e3021ab23a68bc7c947bf6deed67a33d925cd72f0523c1175b8333dcc"
+        },
+        {
+          "path": "states/imu_chest.csv",
+          "bytes": 603075,
+          "sha256": "94f1318ee5df1fd4e12b845ecb04af66b4b861b0ee114077f33408a6aa8f916a"
+        },
+        {
+          "path": "states/leg.csv",
+          "bytes": 3730260,
+          "sha256": "f5d2c131b0b10713d1d7cd28d6384d213d8f75079f1525c0e64d9d95f2a2b6fd"
+        },
+        {
+          "path": "states/summary.txt",
+          "bytes": 669,
+          "sha256": "2a521cee3e07e62282890c36400b246f32353828ab8f49c16482a76963569ae5"
+        },
+        {
+          "path": "states/arm.csv",
+          "bytes": 4404399,
+          "sha256": "86ef0b09226e406a9c08eeee74ded0d282ac84495255625d9e4402aa4cd88f65"
+        },
+        {
+          "path": "effective.yaml",
+          "bytes": 2220,
+          "sha256": "bdf2c5065e4adeb8339bad749b84a5da3019d011c4396d24f5033c93e64a3f1f"
+        },
+        {
+          "path": "probe/commands.csv",
+          "bytes": 472401,
+          "sha256": "01ede63dd5f615e31095b9c7cfecb532a523969a5e8dbff9b3a81aa237f1dcaa"
+        },
+        {
+          "path": "probe/test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "probe/result.txt",
+          "bytes": 482,
+          "sha256": "afbd712cd4d2dfda6d89f4c2b658bfe8e37537e096ad3ba34f53f4c70db8ca03"
+        }
+      ],
+      "uncompressed_bytes": 10749370,
+      "archive": "receiver_preview_20261208_215716.tar.gz",
+      "archive_bytes": 706122,
+      "archive_sha256": "0ffd014620f6b7b425799f732a7e59fb40e270e2e6b10a524ffe734437d69853"
+    },
+    "dds_ab_20261208_220256_udp_only": {
+      "files": [
+        {
+          "path": "states/imu_torso.csv",
+          "bytes": 2976908,
+          "sha256": "20cecabc0d9ae207265d147b3793599327b0ab003b369a6664f0172c2136be9c"
+        },
+        {
+          "path": "states/waist.csv",
+          "bytes": 5158297,
+          "sha256": "5c5f1e340b14d0a5bbf89d08989540a114bcbfb2c8e322f23cd486c34bd60412"
+        },
+        {
+          "path": "states/imu_chest.csv",
+          "bytes": 2977142,
+          "sha256": "5cea6e8b029afb938eaa9f0b026d5aaaba5f7f55ff379ff362a5a7a09974cc3c"
+        },
+        {
+          "path": "states/leg.csv",
+          "bytes": 20644183,
+          "sha256": "decd6d242c5fa2e51e964288cb6a12b0b867a203c10a9e3b11d9212217144bcf"
+        },
+        {
+          "path": "states/summary.txt",
+          "bytes": 669,
+          "sha256": "f1738cf2a5577d2e85401ea958de993959bdb1e1d8dd63ea7fbb0d4dcf0f4d6b"
+        },
+        {
+          "path": "states/arm.csv",
+          "bytes": 24433936,
+          "sha256": "593118ce754a15257b66af95b590af2cdd280764f79970a08ecfe999c4dd6561"
+        },
+        {
+          "path": "effective.yaml",
+          "bytes": 2219,
+          "sha256": "6e744e778c81dac51e0e8288fee7ad962aec8c551b01fbcff72931cee3897052"
+        },
+        {
+          "path": "probe/commands.csv",
+          "bytes": 16570229,
+          "sha256": "139a0791d379e4d2ada39fcfd8729ec3aed09687d81415ae2943698915012c44"
+        },
+        {
+          "path": "probe/test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "probe/result.txt",
+          "bytes": 426,
+          "sha256": "9d803aa00196e4b770c158b3a4c641564e51b6391c0be9c998cb576830650b43"
+        }
+      ],
+      "uncompressed_bytes": 72764112,
+      "archive": "dds_ab_20261208_220256_udp_only.tar.gz",
+      "archive_bytes": 4311186,
+      "archive_sha256": "3081471fa6caf9ca3333a4c49e61f5801291ab07f147bfb1749445d2aee951c0"
+    },
+    "arm_mc_preview_20261208_211916": {
+      "files": [
+        {
+          "path": "states/imu_torso.csv",
+          "bytes": 333590,
+          "sha256": "005de50589710608530bf44a261d6a98648de4502dd73b7014eb77ac0b7fe557"
+        },
+        {
+          "path": "states/waist.csv",
+          "bytes": 511946,
+          "sha256": "5c9806937981eea1b6d286000cf896a7b3e1200448cb731039611f6b7b3426c9"
+        },
+        {
+          "path": "states/imu_chest.csv",
+          "bytes": 333618,
+          "sha256": "f09be6ac3dc161f72224f5655b7488c6fb7b49f046b6c28af24c086469c81adb"
+        },
+        {
+          "path": "states/leg.csv",
+          "bytes": 2043365,
+          "sha256": "8afed944559ef3c11a37b0f023007b235d7e4502db65a3de4b5139e31b9ff2c3"
+        },
+        {
+          "path": "states/summary.txt",
+          "bytes": 662,
+          "sha256": "332fa644d4b3a98b430d8d6cfbe98268eb28a2f1b1e5fb751b46d343e1aee558"
+        },
+        {
+          "path": "states/arm.csv",
+          "bytes": 2418287,
+          "sha256": "b0e118165b6382e3e1e1daf1a1b09fc283091755b3bb459d4a179b73379ded4d"
+        },
+        {
+          "path": "effective.yaml",
+          "bytes": 2195,
+          "sha256": "557a8a1e12bdaacc5d5cab671df03bbbee36559dedff5f7e8647d7d5b8c7c3d0"
+        },
+        {
+          "path": "probe/commands.csv",
+          "bytes": 127,
+          "sha256": "2b1b58f2f2643b1be4861a5de4da57fc9b72bee651ed7006127f5e96e4f92f93"
+        },
+        {
+          "path": "probe/test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "probe/result.txt",
+          "bytes": 438,
+          "sha256": "f73ecfbd141463022d0570c8edb8eea4e0d53bf6c3b2bacd6ac9fbc963d26a6d"
+        }
+      ],
+      "uncompressed_bytes": 5644331,
+      "archive": "arm_mc_preview_20261208_211916.tar.gz",
+      "archive_bytes": 379864,
+      "archive_sha256": "5297604d7bf588b19e271c6f0e166d4c8d2be58ba50922aa1570135c5988aa14"
+    },
+    "elbow_readonly_preview_20261208_212534": {
+      "files": [
+        {
+          "path": "states/imu_torso.csv",
+          "bytes": 823489,
+          "sha256": "73c676aa5c3f7fc4e4c8867720ff3db7e814925c175be176cf9495361f60e038"
+        },
+        {
+          "path": "states/waist.csv",
+          "bytes": 1311914,
+          "sha256": "f4778ce06668e7e3f6e890b0a5ac00b231ef6459420edaf596352e47097f1c67"
+        },
+        {
+          "path": "states/imu_chest.csv",
+          "bytes": 818854,
+          "sha256": "3fddd9e1676afbf7fb8f2c676a0b393d8f16ca919ebfd63e667412f93149b48a"
+        },
+        {
+          "path": "states/leg.csv",
+          "bytes": 5238714,
+          "sha256": "c4c31766a92d08ff24801e035b841daf5979014ce358b6f06634ed8ed2c0deba"
+        },
+        {
+          "path": "states/summary.txt",
+          "bytes": 669,
+          "sha256": "7ff47e884214ab68b90405e10f1bd59b7739d4f49c9a55246010a33b2790f45e"
+        },
+        {
+          "path": "states/arm.csv",
+          "bytes": 6205885,
+          "sha256": "055a756d1b5a3d63e34e745763bc61ece7cb80a163ed7ee5d986accbdcd06cd6"
+        },
+        {
+          "path": "states/analysis.json",
+          "bytes": 41647,
+          "sha256": "841452bf667bdec654e2cdb09c7a70a44fb5e041b520fc423b72dd606dd46769"
+        },
+        {
+          "path": "effective.yaml",
+          "bytes": 2226,
+          "sha256": "1a9c80eb0f78b9c828215f632ab29825e8880c7df97e436b1cb17ba6af63f983"
+        },
+        {
+          "path": "probe/commands.csv",
+          "bytes": 2332792,
+          "sha256": "ea40217bb2dc9ad0c0038b92a7e500e3ff3d7d5338e88aba5fecc71c1616b5ab"
+        },
+        {
+          "path": "probe/test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "probe/result.txt",
+          "bytes": 101,
+          "sha256": "2201c4bf559e78ecf9c35981b939c1e66d3ea480ff77f4b2f5f3b171ce0eda28"
+        }
+      ],
+      "uncompressed_bytes": 16776394,
+      "archive": "elbow_readonly_preview_20261208_212534.tar.gz",
+      "archive_bytes": 1051057,
+      "archive_sha256": "65556500351ff889b504d461142b77a046fb488f3855aa9396a848ab62a88499"
+    },
+    "arm_mc_preview_20261208_211954": {
+      "files": [
+        {
+          "path": "states/imu_torso.csv",
+          "bytes": 341907,
+          "sha256": "89621ff24357d57dc6a2473e2cd68c3ae77ed476157cb6a34623d50b29d345f8"
+        },
+        {
+          "path": "states/waist.csv",
+          "bytes": 556033,
+          "sha256": "55fe258a76cc79bac1b6a7048abe6ae64b743281c5a37546d6a278b9dbdc6db7"
+        },
+        {
+          "path": "states/imu_chest.csv",
+          "bytes": 339938,
+          "sha256": "175bfcaf2a1d4b3bae70bb041f9f14b2b4f860c85ac8902611f4155c649f3b82"
+        },
+        {
+          "path": "states/leg.csv",
+          "bytes": 2221654,
+          "sha256": "3784c8e98308376481f51375af2115552088cb1b504a95c522f400422399535e"
+        },
+        {
+          "path": "states/summary.txt",
+          "bytes": 663,
+          "sha256": "3dab680a2d82e8f56f4fff2a29fa8380307e62c08592d05f54a597602a508414"
+        },
+        {
+          "path": "states/arm.csv",
+          "bytes": 2631719,
+          "sha256": "c59c9261ff005a3185fe0ca5f95e52a2b6e9db5224d268c37ddbf23dd05177d9"
+        },
+        {
+          "path": "effective.yaml",
+          "bytes": 2195,
+          "sha256": "7c89700f2eda7c583a24a2564ff2449203a0225cb2eeae47730d4e9c98268e0f"
+        },
+        {
+          "path": "probe/commands.csv",
+          "bytes": 127,
+          "sha256": "2b1b58f2f2643b1be4861a5de4da57fc9b72bee651ed7006127f5e96e4f92f93"
+        },
+        {
+          "path": "probe/test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "probe/result.txt",
+          "bytes": 438,
+          "sha256": "f73ecfbd141463022d0570c8edb8eea4e0d53bf6c3b2bacd6ac9fbc963d26a6d"
+        }
+      ],
+      "uncompressed_bytes": 6094777,
+      "archive": "arm_mc_preview_20261208_211954.tar.gz",
+      "archive_bytes": 400304,
+      "archive_sha256": "60de43b2dbbdc69b4267c7b9e1fac25458a60d1e6a278746748c1f70297b1284"
+    },
+    "dds_ab_20261208_220256_default": {
+      "files": [
+        {
+          "path": "states/imu_torso.csv",
+          "bytes": 3364173,
+          "sha256": "2a6c27dc5e7eaba8704906785fe197b0f5d9b3c1b098ff1130db63df0115c8d9"
+        },
+        {
+          "path": "states/waist.csv",
+          "bytes": 5191410,
+          "sha256": "0b3d2911d9897fcd82a4048d2e69b4a078e11a95c5efd2bb8e9b21a4441be215"
+        },
+        {
+          "path": "states/imu_chest.csv",
+          "bytes": 3362230,
+          "sha256": "a5be89f657b0356eb0feba4b1644812668ec231c7acd559839f1fe7c3a0cc8f5"
+        },
+        {
+          "path": "states/leg.csv",
+          "bytes": 20777217,
+          "sha256": "3ba77df5ef07d1e504440675ccbfd63e8d978dcb1a1ae83c25afcfc79089f8b5"
+        },
+        {
+          "path": "states/summary.txt",
+          "bytes": 678,
+          "sha256": "90246bd5a0f0236ed2dce2a19e887cbe65532f7310ed9f82b5466e05c57147ac"
+        },
+        {
+          "path": "states/arm.csv",
+          "bytes": 24607973,
+          "sha256": "e1abb383e32701170b4b819025a9162f618ad5f7d5292ca98b1ace4886ac4a6e"
+        },
+        {
+          "path": "effective.yaml",
+          "bytes": 2218,
+          "sha256": "2b420117111397ce3c6fc8880a64a40c6680371810e8e1705150dd1ffeb8554a"
+        },
+        {
+          "path": "probe/commands.csv",
+          "bytes": 16587777,
+          "sha256": "2d3baebf3d98e213e6b871e31c783f967f7701d3508279bbc20a1a9541037c17"
+        },
+        {
+          "path": "probe/test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "probe/result.txt",
+          "bytes": 417,
+          "sha256": "ac04718a93cd0f72549d4c81232b4fc0f0e94e07eacdd051f8491d522851ca85"
+        }
+      ],
+      "uncompressed_bytes": 73894196,
+      "archive": "dds_ab_20261208_220256_default.tar.gz",
+      "archive_bytes": 4531014,
+      "archive_sha256": "f7316ba0a8f69aef4f2bdc0476ce56c84eba2c1ed0b6ab7223748c3b7b0d9d41"
+    },
+    "arm_preview_diag_20261208_210521": {
+      "files": [
+        {
+          "path": "states/imu_torso.csv",
+          "bytes": 316209,
+          "sha256": "d05486c9c8dafe821f10d4c7c2b0811138a32f1597bbe177fb908c2b47404e09"
+        },
+        {
+          "path": "states/waist.csv",
+          "bytes": 485817,
+          "sha256": "b353f7568d6ff23bede957cc2b15a517bd3276b3e7fed5ddaeaba08769ba63b3"
+        },
+        {
+          "path": "states/imu_chest.csv",
+          "bytes": 316807,
+          "sha256": "0a1e7f8a6077e978148b4371be660d95f2071e565fcc7572f6cfe15f3bf3af22"
+        },
+        {
+          "path": "states/leg.csv",
+          "bytes": 1953766,
+          "sha256": "96c69cfc3925bde4a2c83b4025607ad2e0564f737a78abb95f29919dc8e6c0b9"
+        },
+        {
+          "path": "states/summary.txt",
+          "bytes": 652,
+          "sha256": "31a05ed17eff4edaba299ead687caf974665543a9888b7a4424ced449163f8bc"
+        },
+        {
+          "path": "states/arm.csv",
+          "bytes": 2317523,
+          "sha256": "846aa542531e9909e27d64317a5b096134cd3754436260d21cdf3a72df5a837b"
+        },
+        {
+          "path": "effective.yaml",
+          "bytes": 2197,
+          "sha256": "69d413389f25461650a4830a7b4341b7c33cf126d68fa63530161e95259c44e2"
+        },
+        {
+          "path": "probe/commands.csv",
+          "bytes": 127,
+          "sha256": "2b1b58f2f2643b1be4861a5de4da57fc9b72bee651ed7006127f5e96e4f92f93"
+        },
+        {
+          "path": "probe/test.txt",
+          "bytes": 103,
+          "sha256": "d763d2d0a21e3a9c8d13f8dfb57d3889fafaa03b78bff98594fc2df76835494a"
+        },
+        {
+          "path": "probe/result.txt",
+          "bytes": 739,
+          "sha256": "b6dc4dbf255af5a8814832f39bf4d1c8e63601b21451c67eada11c473f9f877a"
+        }
+      ],
+      "uncompressed_bytes": 5393940,
+      "archive": "arm_preview_diag_20261208_210521.tar.gz",
+      "archive_bytes": 360432,
+      "archive_sha256": "41a6ef4ebc2623618e551224ca749785751bf485e92951997161579c79e18ca6"
+    }
+  }
+}
