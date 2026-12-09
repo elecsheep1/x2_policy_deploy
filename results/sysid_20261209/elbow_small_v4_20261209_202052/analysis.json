@@ -1,0 +1,31 @@
+{
+  "capture": "elbow_small_v4_20261209_202052",
+  "rows": 501,
+  "initial_settled_position_rad": -1.1829700469970703,
+  "first_detectable_position_change": {
+    "elapsed_s": 3.660604483000043,
+    "mc_target_rad": -1.2156167766638544,
+    "position_rad": -1.183161735534668,
+    "effort_Nm": -1.4505462646484375,
+    "note": "First observed quantized position step, not an identified physical friction threshold."
+  },
+  "peak_window_mean_position_rad": -1.1853538513183595,
+  "peak_window_change_rad": -0.0023838043212891513,
+  "max_position_excursion_rad": 0.0026845932006835938,
+  "end_mean_position_rad": -1.1841898759206135,
+  "end_residual_rad": -0.0012198289235432203,
+  "settled_effort_mean_Nm": -0.80351318359375,
+  "peak_effort_mean_Nm": -1.5003682454427083,
+  "end_effort_mean_Nm": -0.7521370781792535,
+  "max_feedback_delta_all_arm_joints_rad": 0.023776531219482422,
+  "max_state_receive_age_ms": 8.044298999948296,
+  "max_command_receive_age_ms": 27.56009500012624,
+  "nonzero_elbow_error_samples": 0,
+  "interpretation": [
+    "Motion began during the elbow trajectory, not the initial gain handover.",
+    "Elbow moved in commanded direction and partially returned, with residual offset.",
+    "Behavior consistent with stiction/low-speed hysteresis; root cause and physical torque calibration unverified.",
+    "Do not treat peak displacement / commanded amplitude as general tracking gain or bandwidth."
+  ],
+  "next_check": "Repeat the same 0.02rad motion with longer settling/hold, same MC gains, before changing amplitude or PD."
+}

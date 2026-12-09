@@ -1,0 +1,673 @@
+{
+  "archive": "supported_udp_full_20261209.tar.gz",
+  "archive_sha256": "528929290e969fead99ff88bec4186a08fd1aa00e21a92dc1a462ea9d86712cf",
+  "scope": "read-only UDP full-topic diagnostics; no active response fitting",
+  "runs": {
+    "supported_udp_full_20261209_173723_1": {
+      "probe_result": {
+        "state_execution": "dedicated_executor",
+        "receive_diagnostics": "1",
+        "state_depth": "100",
+        "execute": "0",
+        "command_messages_published": "0",
+        "state_messages_received": "9015",
+        "max_receive_gap_ms": "10.808541999999999",
+        "max_tick_gap_ms": "28.907135",
+        "max_state_age_ms": "10.003553",
+        "fault_time_steady_ns": "0",
+        "fault_state_receive_steady_ns": "0",
+        "fault_state_age_ms": "-1",
+        "fault_tick_gap_ms": "0",
+        "fault_state_messages_received": "0",
+        "fault_state_sequence": "0",
+        "started": "1",
+        "completed": "1",
+        "fault": "0",
+        "reason": "complete_hold",
+        "log_error": ""
+      },
+      "logged_control_interval_ms": {
+        "count": 8972,
+        "min": 0.12282,
+        "p50": 1.9992394999999998,
+        "p99": 2.716838679999998,
+        "max": 9.296156
+      },
+      "first_logged_elapsed_s": 0.000132037,
+      "last_logged_elapsed_s": 18.000034291000002,
+      "topics": {
+        "arm": {
+          "messages": 10168,
+          "receive_interval_ms": {
+            "count": 10167,
+            "min": 0.107204,
+            "p50": 1.993957,
+            "p99": 4.563008340000003,
+            "max": 53.959097
+          },
+          "source_interval_ms": {
+            "count": 10167,
+            "min": 0.932459,
+            "p50": 1.999958,
+            "p99": 2.083375,
+            "max": 2.29425
+          },
+          "nonzero_error_rows": 0,
+          "nonzero_group_state_rows": 0,
+          "nonfinite_rows": 0
+        },
+        "leg": {
+          "messages": 10168,
+          "receive_interval_ms": {
+            "count": 10167,
+            "min": 0.102723,
+            "p50": 1.994599,
+            "p99": 4.600095020000002,
+            "max": 50.811246
+          },
+          "source_interval_ms": {
+            "count": 10167,
+            "min": 0.932459,
+            "p50": 1.999958,
+            "p99": 2.083375,
+            "max": 2.29425
+          },
+          "nonzero_error_rows": 0,
+          "nonzero_group_state_rows": 0,
+          "nonfinite_rows": 0
+        },
+        "waist": {
+          "messages": 10167,
+          "receive_interval_ms": {
+            "count": 10166,
+            "min": 0.101315,
+            "p50": 1.992133,
+            "p99": 4.694443500000002,
+            "max": 46.722594
+          },
+          "source_interval_ms": {
+            "count": 10166,
+            "min": 0.932459,
+            "p50": 1.999958,
+            "p99": 2.083375,
+            "max": 2.29425
+          },
+          "nonzero_error_rows": 0,
+          "nonzero_group_state_rows": 0,
+          "nonfinite_rows": 0
+        },
+        "imu_torso": {
+          "messages": 10146,
+          "receive_interval_ms": {
+            "count": 10145,
+            "min": 0.063202,
+            "p50": 1.993797,
+            "p99": 4.502971839999995,
+            "max": 46.834501
+          },
+          "source_interval_ms": {
+            "count": 10145,
+            "min": 1.428,
+            "p50": 1.999667,
+            "p99": 2.0961504799999995,
+            "max": 5.839458
+          },
+          "quaternion_norm": {
+            "count": 10146,
+            "min": 0.9999999151398167,
+            "p50": 1.0000000150424908,
+            "p99": 1.000000090081751,
+            "max": 1.0000001131156808
+          },
+          "acceleration_norm_m_s2": {
+            "count": 10146,
+            "min": 9.724677700448478,
+            "p50": 9.805908720261872,
+            "p99": 9.824123604280901,
+            "max": 9.881418823178894
+          }
+        },
+        "imu_chest": {
+          "messages": 10142,
+          "receive_interval_ms": {
+            "count": 10141,
+            "min": 0.034785,
+            "p50": 1.99514,
+            "p99": 4.814215400000001,
+            "max": 54.587983
+          },
+          "source_interval_ms": {
+            "count": 10141,
+            "min": 1.37725,
+            "p50": 1.999958,
+            "p99": 2.0901418,
+            "max": 6.003666
+          },
+          "quaternion_norm": {
+            "count": 10142,
+            "min": 0.99999989481981,
+            "p50": 1.0000000039294952,
+            "p99": 1.0000000864233318,
+            "max": 1.0000001104152494
+          },
+          "acceleration_norm_m_s2": {
+            "count": 10142,
+            "min": 9.71753746378138,
+            "p50": 9.792963917445348,
+            "p99": 9.810991431313097,
+            "max": 9.870677920889154
+          }
+        }
+      },
+      "arm_identity_comparison": {
+        "identity": "sequence plus header stamp",
+        "recorder_only": 0,
+        "probe_only": 0
+      },
+      "arm_position_ranges_rad": {
+        "left_shoulder_pitch_joint": [
+          0.33507442474365234,
+          0.33507442474365234
+        ],
+        "left_shoulder_roll_joint": [
+          -0.04803180694580078,
+          -0.04803180694580078
+        ],
+        "left_shoulder_yaw_joint": [
+          -0.012175559997558594,
+          -0.011983871459960938
+        ],
+        "left_elbow_joint": [
+          -1.1839289665222168,
+          -1.1839289665222168
+        ],
+        "left_wrist_yaw_joint": [
+          -0.003930568695068359,
+          -0.003738880157470703
+        ],
+        "left_wrist_pitch_joint": [
+          0.002288818359375,
+          0.006866455078125
+        ],
+        "left_wrist_roll_joint": [
+          -0.005645751953125,
+          -0.001373291015625
+        ],
+        "right_shoulder_pitch_joint": [
+          0.3335404396057129,
+          0.3335404396057129
+        ],
+        "right_shoulder_roll_joint": [
+          0.04553985595703125,
+          0.04553985595703125
+        ],
+        "right_shoulder_yaw_joint": [
+          0.0267486572265625,
+          0.0267486572265625
+        ],
+        "right_elbow_joint": [
+          -1.1818194389343262,
+          -1.1818194389343262
+        ],
+        "right_wrist_yaw_joint": [
+          -9.584426879882812e-05,
+          -9.584426879882812e-05
+        ],
+        "right_wrist_pitch_joint": [
+          0.006256103515625,
+          0.010528564453125
+        ],
+        "right_wrist_roll_joint": [
+          -0.003509521484375,
+          0.000762939453125
+        ]
+      }
+    },
+    "supported_udp_full_20261209_173744_2": {
+      "probe_result": {
+        "state_execution": "dedicated_executor",
+        "receive_diagnostics": "1",
+        "state_depth": "100",
+        "execute": "0",
+        "command_messages_published": "0",
+        "state_messages_received": "9025",
+        "max_receive_gap_ms": "10.552225",
+        "max_tick_gap_ms": "6.8248569999999997",
+        "max_state_age_ms": "10.520223999999999",
+        "fault_time_steady_ns": "0",
+        "fault_state_receive_steady_ns": "0",
+        "fault_state_age_ms": "-1",
+        "fault_tick_gap_ms": "0",
+        "fault_state_messages_received": "0",
+        "fault_state_sequence": "0",
+        "started": "1",
+        "completed": "1",
+        "fault": "0",
+        "reason": "complete_hold",
+        "log_error": ""
+      },
+      "logged_control_interval_ms": {
+        "count": 8972,
+        "min": 0.090243,
+        "p50": 1.9993,
+        "p99": 2.5411190199999947,
+        "max": 6.826266
+      },
+      "first_logged_elapsed_s": 0.001335629,
+      "last_logged_elapsed_s": 18.001779901000003,
+      "topics": {
+        "arm": {
+          "messages": 10145,
+          "receive_interval_ms": {
+            "count": 10144,
+            "min": 0.065475,
+            "p50": 1.9932185,
+            "p99": 4.433529049999997,
+            "max": 52.284439
+          },
+          "source_interval_ms": {
+            "count": 10144,
+            "min": 0.944125,
+            "p50": 1.999958,
+            "p99": 2.07799987,
+            "max": 5.001792
+          },
+          "nonzero_error_rows": 0,
+          "nonzero_group_state_rows": 0,
+          "nonfinite_rows": 0
+        },
+        "leg": {
+          "messages": 10145,
+          "receive_interval_ms": {
+            "count": 10144,
+            "min": 0.070594,
+            "p50": 1.995045,
+            "p99": 4.43261479,
+            "max": 52.205749
+          },
+          "source_interval_ms": {
+            "count": 10144,
+            "min": 0.944125,
+            "p50": 1.999958,
+            "p99": 2.07799987,
+            "max": 5.001792
+          },
+          "nonzero_error_rows": 0,
+          "nonzero_group_state_rows": 0,
+          "nonfinite_rows": 0
+        },
+        "waist": {
+          "messages": 10145,
+          "receive_interval_ms": {
+            "count": 10144,
+            "min": 0.077571,
+            "p50": 1.9912195,
+            "p99": 4.621145889999993,
+            "max": 52.025999
+          },
+          "source_interval_ms": {
+            "count": 10144,
+            "min": 0.944125,
+            "p50": 1.999958,
+            "p99": 2.07799987,
+            "max": 5.001792
+          },
+          "nonzero_error_rows": 0,
+          "nonzero_group_state_rows": 0,
+          "nonfinite_rows": 0
+        },
+        "imu_torso": {
+          "messages": 10120,
+          "receive_interval_ms": {
+            "count": 10119,
+            "min": 0.038882,
+            "p50": 1.993861,
+            "p99": 4.618675519999998,
+            "max": 51.995022
+          },
+          "source_interval_ms": {
+            "count": 10119,
+            "min": 1.484292,
+            "p50": 1.999667,
+            "p99": 2.07661444,
+            "max": 4.14925
+          },
+          "quaternion_norm": {
+            "count": 10120,
+            "min": 0.9999999183415799,
+            "p50": 1.000000017560514,
+            "p99": 1.000000093458026,
+            "max": 1.0000001097008198
+          },
+          "acceleration_norm_m_s2": {
+            "count": 10120,
+            "min": 9.780568042470204,
+            "p50": 9.805669672023049,
+            "p99": 9.82418167750039,
+            "max": 9.833373957265072
+          }
+        },
+        "imu_chest": {
+          "messages": 10112,
+          "receive_interval_ms": {
+            "count": 10111,
+            "min": 0.037377,
+            "p50": 1.994303,
+            "p99": 4.518581199999999,
+            "max": 45.290669
+          },
+          "source_interval_ms": {
+            "count": 10111,
+            "min": 1.497709,
+            "p50": 1.999667,
+            "p99": 2.337241899999999,
+            "max": 2.502791
+          },
+          "quaternion_norm": {
+            "count": 10112,
+            "min": 0.9999998987065458,
+            "p50": 0.999999999233823,
+            "p99": 1.0000000885792837,
+            "max": 1.0000001126115274
+          },
+          "acceleration_norm_m_s2": {
+            "count": 10112,
+            "min": 9.766996085071655,
+            "p50": 9.793046554630774,
+            "p99": 9.810605525860757,
+            "max": 9.820627937023879
+          }
+        }
+      },
+      "arm_identity_comparison": {
+        "identity": "sequence plus header stamp",
+        "recorder_only": 0,
+        "probe_only": 0
+      },
+      "arm_position_ranges_rad": {
+        "left_shoulder_pitch_joint": [
+          0.33507442474365234,
+          0.33507442474365234
+        ],
+        "left_shoulder_roll_joint": [
+          -0.04803180694580078,
+          -0.04803180694580078
+        ],
+        "left_shoulder_yaw_joint": [
+          -0.012175559997558594,
+          -0.012175559997558594
+        ],
+        "left_elbow_joint": [
+          -1.1839289665222168,
+          -1.1839289665222168
+        ],
+        "left_wrist_yaw_joint": [
+          -0.003738880157470703,
+          -0.003547191619873047
+        ],
+        "left_wrist_pitch_joint": [
+          0.002288818359375,
+          0.006256103515625
+        ],
+        "left_wrist_roll_joint": [
+          -0.005645751953125,
+          -0.001373291015625
+        ],
+        "right_shoulder_pitch_joint": [
+          0.3335404396057129,
+          0.3335404396057129
+        ],
+        "right_shoulder_roll_joint": [
+          0.04553985595703125,
+          0.04553985595703125
+        ],
+        "right_shoulder_yaw_joint": [
+          0.0267486572265625,
+          0.0267486572265625
+        ],
+        "right_elbow_joint": [
+          -1.1818194389343262,
+          -1.1818194389343262
+        ],
+        "right_wrist_yaw_joint": [
+          -9.584426879882812e-05,
+          -9.584426879882812e-05
+        ],
+        "right_wrist_pitch_joint": [
+          0.006256103515625,
+          0.010833740234375
+        ],
+        "right_wrist_roll_joint": [
+          -0.004119873046875,
+          0.000152587890625
+        ]
+      }
+    },
+    "supported_udp_full_20261209_173805_3": {
+      "probe_result": {
+        "state_execution": "dedicated_executor",
+        "receive_diagnostics": "1",
+        "state_depth": "100",
+        "execute": "0",
+        "command_messages_published": "0",
+        "state_messages_received": "9011",
+        "max_receive_gap_ms": "7.3241259999999997",
+        "max_tick_gap_ms": "7.9558559999999998",
+        "max_state_age_ms": "7.0979419999999998",
+        "fault_time_steady_ns": "0",
+        "fault_state_receive_steady_ns": "0",
+        "fault_state_age_ms": "-1",
+        "fault_tick_gap_ms": "0",
+        "fault_state_messages_received": "0",
+        "fault_state_sequence": "0",
+        "started": "1",
+        "completed": "1",
+        "fault": "0",
+        "reason": "complete_hold",
+        "log_error": ""
+      },
+      "logged_control_interval_ms": {
+        "count": 8961,
+        "min": 0.106564,
+        "p50": 1.999076,
+        "p99": 2.545385999999997,
+        "max": 7.977585
+      },
+      "first_logged_elapsed_s": 0.001381263,
+      "last_logged_elapsed_s": 18.001771352000002,
+      "topics": {
+        "arm": {
+          "messages": 10115,
+          "receive_interval_ms": {
+            "count": 10114,
+            "min": 0.101028,
+            "p50": 1.9947235,
+            "p99": 4.374935600000013,
+            "max": 12.660107
+          },
+          "source_interval_ms": {
+            "count": 10114,
+            "min": 0.9415,
+            "p50": 1.999958,
+            "p99": 2.0810040400000003,
+            "max": 2.545959
+          },
+          "nonzero_error_rows": 0,
+          "nonzero_group_state_rows": 0,
+          "nonfinite_rows": 0
+        },
+        "leg": {
+          "messages": 10115,
+          "receive_interval_ms": {
+            "count": 10114,
+            "min": 0.106788,
+            "p50": 1.994436,
+            "p99": 4.41541212000001,
+            "max": 17.029503
+          },
+          "source_interval_ms": {
+            "count": 10114,
+            "min": 0.9415,
+            "p50": 1.999958,
+            "p99": 2.0810040400000003,
+            "max": 2.545959
+          },
+          "nonzero_error_rows": 0,
+          "nonzero_group_state_rows": 0,
+          "nonfinite_rows": 0
+        },
+        "waist": {
+          "messages": 10115,
+          "receive_interval_ms": {
+            "count": 10114,
+            "min": 0.108324,
+            "p50": 1.9920345,
+            "p99": 4.638988340000016,
+            "max": 15.219426
+          },
+          "source_interval_ms": {
+            "count": 10114,
+            "min": 0.9415,
+            "p50": 1.999958,
+            "p99": 2.0810040400000003,
+            "max": 2.545959
+          },
+          "nonzero_error_rows": 0,
+          "nonzero_group_state_rows": 0,
+          "nonfinite_rows": 0
+        },
+        "imu_torso": {
+          "messages": 10077,
+          "receive_interval_ms": {
+            "count": 10076,
+            "min": 0.060482,
+            "p50": 1.9924185,
+            "p99": 4.72121075,
+            "max": 15.733266
+          },
+          "source_interval_ms": {
+            "count": 10076,
+            "min": 1.448125,
+            "p50": 1.999958,
+            "p99": 2.19996875,
+            "max": 2.587083
+          },
+          "quaternion_norm": {
+            "count": 10077,
+            "min": 0.9999999064777676,
+            "p50": 1.000000011013799,
+            "p99": 1.0000000894491317,
+            "max": 1.0000001083680894
+          },
+          "acceleration_norm_m_s2": {
+            "count": 10077,
+            "min": 9.776914004538874,
+            "p50": 9.805927036382023,
+            "p99": 9.822656777646177,
+            "max": 9.830533820929091
+          }
+        },
+        "imu_chest": {
+          "messages": 10046,
+          "receive_interval_ms": {
+            "count": 10045,
+            "min": 0.035489,
+            "p50": 1.993861,
+            "p99": 4.699217039999999,
+            "max": 16.217283
+          },
+          "source_interval_ms": {
+            "count": 10045,
+            "min": 1.560417,
+            "p50": 1.999667,
+            "p99": 2.3090319999999993,
+            "max": 2.454959
+          },
+          "quaternion_norm": {
+            "count": 10046,
+            "min": 0.9999998853643619,
+            "p50": 1.0000000076467617,
+            "p99": 1.0000000894897592,
+            "max": 1.000000127508679
+          },
+          "acceleration_norm_m_s2": {
+            "count": 10046,
+            "min": 9.768381016621738,
+            "p50": 9.793177599500325,
+            "p99": 9.810097358382713,
+            "max": 9.818542409219164
+          }
+        }
+      },
+      "arm_identity_comparison": {
+        "identity": "sequence plus header stamp",
+        "recorder_only": 0,
+        "probe_only": 0
+      },
+      "arm_position_ranges_rad": {
+        "left_shoulder_pitch_joint": [
+          0.33507442474365234,
+          0.33507442474365234
+        ],
+        "left_shoulder_roll_joint": [
+          -0.04803180694580078,
+          -0.04803180694580078
+        ],
+        "left_shoulder_yaw_joint": [
+          -0.012175559997558594,
+          -0.012175559997558594
+        ],
+        "left_elbow_joint": [
+          -1.1839289665222168,
+          -1.1839289665222168
+        ],
+        "left_wrist_yaw_joint": [
+          -0.003547191619873047,
+          -0.003547191619873047
+        ],
+        "left_wrist_pitch_joint": [
+          0.002288818359375,
+          0.006256103515625
+        ],
+        "left_wrist_roll_joint": [
+          -0.005950927734375,
+          -0.001373291015625
+        ],
+        "right_shoulder_pitch_joint": [
+          0.3335404396057129,
+          0.3335404396057129
+        ],
+        "right_shoulder_roll_joint": [
+          0.04553985595703125,
+          0.04553985595703125
+        ],
+        "right_shoulder_yaw_joint": [
+          0.0267486572265625,
+          0.0267486572265625
+        ],
+        "right_elbow_joint": [
+          -1.1818194389343262,
+          -1.1818194389343262
+        ],
+        "right_wrist_yaw_joint": [
+          -9.584426879882812e-05,
+          -9.584426879882812e-05
+        ],
+        "right_wrist_pitch_joint": [
+          0.006561279296875,
+          0.010833740234375
+        ],
+        "right_wrist_roll_joint": [
+          -0.004119873046875,
+          0.000152587890625
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Three short previews are not a long-term closed-loop acceptance test.",
+    "Receive wall minus header time is not sensor latency without verified clock synchronization and timestamp semantics.",
+    "Sequence alone is not a unique message identity.",
+    "Raw official URDF bounds do not approve active-control limits or gains."
+  ]
+}

@@ -24,3 +24,6 @@ MUJOCO_LOG.TXT
 *.tmp
 __pycache__/
 *.pyc
+
+# Full local snapshot is tracked remotely as verified size-limited parts
+/backups/container_20261209_full/container_custom_full.tar.gz

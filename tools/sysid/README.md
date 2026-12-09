@@ -104,6 +104,34 @@ python3 scripts/run_trial.py \
 所有间隔均是本进程回调/调度口径，不是硬件采样或纯网络延迟。故障时两个单调时间可与同机记录器 CSV 对齐。
 诊断不放宽 `state_timeout_s`，不改变故障处理或发布条件。PREVIEW 仍不创建命令发布者。
 
+### 接收故障抓取与订阅深度对照（只读）
+
+`diagnose_receive.py` 强制 `execute=false`、`preview_only=true`，只启动自定义 probe 和可选的五话题录制器；不切换 MC 模式、不创建关节命令 publisher。可以在官方 MC 已稳定站立时使用，运行前先按官方流程确认状态。本工具不负责使机器人站立，也不授予无支撑主动控制许可。
+
+```bash
+# 容器中先 source ROS、官方消息包及自定义工作区。
+python3 scripts/diagnose_receive.py --config config/arm_v140_mc_preview_only.yaml \
+  --depth 100 --output "$HOME/x2_sysid_ws/data/receive_depth100_$(date +%Y%m%d_%H%M%S)"
+# 上一次结束后再做 depth=1，使用新目录；不要同时启动两组。
+python3 scripts/diagnose_receive.py --config config/arm_v140_mc_preview_only.yaml \
+  --depth 1 --output "$HOME/x2_sysid_ws/data/receive_depth1_$(date +%Y%m%d_%H%M%S)"
+# 加 --standalone 省略录制器，与组合运行对照。
+```
+
+`receive_diagnostics=true` 时，接收 executor 增加 10 ms 心跳定时器；回调入口/出口时间、线程 TID、阶段和最近 16384 条消息的序号、header/meas 时间保存在内存。CSV 格式化与文件输出仅在故障/退出时进行，不在接收回调中进行。心跳是 executor 的执行证据，不等于 DDS 数据成功到达；诊断本身也会改变少量调度行为。
+
+故障时保存 `probe/fault_receiver.txt` 和 `fault_receive.csv`，建立 `fault.ready` 标记，然后**仅只读诊断**暂停主回调 4 秒，保持接收 executor 存活。父脚本先保存 `/proc` 各线程的状态、等待位置和调度计数到 `threads_before_gdb.json`，再尝试 GDB 的全部线程调用栈。`gdb_status.txt` 明确记录是否观察到回溯；容器未安装 GDB 或 ptrace 被禁用时只有可用的 `/proc` 证据，不会自动安装软件或修改系统权限。
+
+仅此诊断进程通过 Linux PR_SET_PTRACER 允许启动它的父进程及其后代抓栈，不开放给任意进程。GDB 附加会短暂停住测试进程；主线程位于诊断等待是预期行为。快照是检测后取得，不能保证接收线程仍停留在故障发生瞬间的位置。原始故障时状态单独冻结在 fault_receiver.txt；退出时另有 final_receiver.txt/final_receive.csv，便于观察恢复。不要把 GDB 暂停造成的间隔当作原始故障。
+
+`state_depth` 仅接受 100/1；主动执行拒绝诊断或非默认深度。默认的控制逻辑、100 ms 超时、QoS 可靠性/持久性、增益和限位不变。源时间戳来自发布端，不能直接用另一时钟的 steady_ns 相减；保存的是原始时钟口径。深度100约对应500 Hz的200 ms历史容量，既不保证交付，也不证明新鲜度。`max_receive_gap_ms` 仍只统计已完成的回调间隔，末尾静默须结合 fault_state_age_ms 看。
+
+本机构建时建议 `-DCMAKE_BUILD_TYPE=RelWithDebInfo`，保留调用栈符号。回归测试仅在隔离本机域运行：
+
+```bash
+python3 tests/test_receive_diag.py --bin-dir /实际install路径/x2_sysid/lib/x2_sysid
+```
+
 ### 官方 MC 保持姿态时的只读预览
 
 `config/arm_v140_mc_preview_only.yaml` 专用于官方 MC 保持姿态时的左肘轨迹预览。
@@ -174,3 +202,81 @@ python3 tests/mock_integration.py --bin-dir /实际install路径/x2_sysid/lib/x2
 # 可选 --concurrency-bin /本机构建的/test_probe_concurrency
 # 该测试二进制故意阻塞控制回调 350ms，必须仅在隔离本机 mock 中运行。
 ```
+
+## J. MC 左肘只读轨迹预览（2026-12-09）
+
+`preview_mc_elbow.py` 是自研诊断工具，**没有控制发布者和执行开关**，不切换模式、不修改 PD，不更改官方 SDK。它仅订阅官方 MC 输出、手臂反馈及 MC 状态，按 MC 的现有目标生成未来上肢位置接口可能使用的手臂轨迹。输出 CSV 是未下发目标，不能用于拟合实机响应。
+
+固定参数：左肘 ±0.01 rad、0.1 Hz、50 Hz、18 秒、3 秒五次多项式渐入/渐出；其余 13 个手臂目标沿用捕获的 MC 目标位置，而非有重力下垂误差的实测位置。完整轨迹首尾回到捕获目标。检查官方 URDF 的全部手臂原始边界，左肘另留 0.05 rad 裕量，不改现有候选配置。MC 模式允许 `JOINT_DEFAULT` 或 `UPPERBODY_REMOTE_SPLIT`，仅用于预览；这不意味着两种模式都能执行上肢接口指令。
+
+先部署脚本，再在已加载 ROS 和 aimdk_msgs 的容器中运行。`URDF_V140` 必须指向已经核对的官方旗舰焕新版 v1.4 模型，不能使用机上旧 v1.3 代替：
+
+```bash
+# URDF_V140=/实际路径/已核对的X2-Ultra-v1.4.0.urdf
+FASTRTPS_DEFAULT_PROFILES_FILE=/tmp/x2_sysid_udp_only_20261209.xml \
+python3 /home/agi/x2_sysid_ws/src/x2_sysid/scripts/preview_mc_elbow.py \
+  --urdf "$URDF_V140" \
+  --output "/home/agi/x2_sysid_ws/data/mc_elbow_readonly_$(date +%Y%m%d_%H%M%S)"
+```
+
+工具要求 0.5 秒稳定 MC 目标，以及唯一、名称以 `mc_ros2_node` 开头的现有手臂指令发布者。节点名称检查用于误操作诊断，不是身份认证。状态/指令接收年龄超过 100 ms、MC 状态年龄超过 1 秒、关节错误、反馈超出模型边界、模式/MC 目标/增益/发布者变化都会结束预览。这里的年龄基于本进程收到回调的单调时间，不能证明传感器采样或消息生成时间同样新鲜。
+
+输出 `summary.json` 和 `preview_arm_targets.csv`；检查 `completed=true`、`command_messages_published=0`。CSV 同时记录计划时间与实际观察时间，不对 Python 定时精度作实时保证。本机虚拟 ROS 测试覆盖正常完整预览、手臂目标不变性、轨迹范围、非法输入、断流和模式/发布者/目标/增益变化：
+
+```bash
+PYTHONDONTWRITEBYTECODE=1 python3 -B tools/sysid/tests/test_mc_elbow_preview.py
+```
+
+**尚未开放实机发送。** SDK 的 `UpperBodyCommandArray` 同时包含 `head_pos`、`arm_pos`、`hand_sub_mode`、`hand_pos`。官方消息仅定义手部模式 1/2/3，没有 `HAND_NONE=0`；不能把未定义的 0 或空/零手部目标当作“保持手不动”。主动版本仍需先确认 URS 模式接管流程及手部目标保持方式，补齐对应验证，再单独确认实际运动。本预览成功不能代替上述确认，也不是 HAL PD 系统辨识。
+
+## K. MC 原姿态接管检查（实际运行库核实后，2026-12-09）
+
+机上 URS 接收库在 `BuildInternal` 中拒绝手部子模式 0。子模式1要求2个手部值。`WriteHandsFromCommand` 的子模式1分支检查运行配置中的左右手状态；当前两侧均为 NONE 时跳过该侧夹爪目标更新。因此此检查仅允许新鲜手部反馈为左右类型0且数组为空；**不适用于已连接的手部**。`hand_sub_mode=1, hand_pos=[0,0]` 不是通用的“保持手不动”编码，必须与当前固件实现和 NONE 配置一起使用。
+
+另一个重要修正：官方上肢模块会写入自己配置的手臂增益（本机全部 Kp=40、Kd=2）。当前未收到上肢指令时仍保留先前增益，不能用只读预览中的增益推断接管后的值。自研脚本虽不直接指定 PD，发送上肢指令仍可能触发官方 MC 更换 PD，身体实际姿态可能因此调整。
+
+新工具 `check_mc_baseline.py` 默认只读。显式添加 `--send-baseline` 才发送3秒、50Hz的真实上肢基准消息，全部14个手臂目标保持捕获的 MC 目标，头部在 URS 下不生效，不包含左肘轨迹。工具不创建HAL控制发布者，不切模式，不修改SDK或MC配置。
+
+容器中的准备目录：`/home/agi/x2_sysid_ws/mc_preview_20261209_01`。运行前加载ROS与aimdk_msgs。只读检查：
+
+```bash
+BASE=/home/agi/x2_sysid_ws/mc_preview_20261209_01
+FASTRTPS_DEFAULT_PROFILES_FILE=/tmp/x2_sysid_udp_only_20261209.xml \
+python3 -B "$BASE/check_mc_baseline.py" \
+  --urdf "$BASE/X2-Ultra-v1.4.0.urdf" \
+  --output "/home/agi/x2_sysid_ws/data/mc_baseline_preflight_$(date +%Y%m%d_%H%M%S)"
+```
+
+现场人员确认双脚承重、吊架防跌落保护、手柄可接管后，真实基准接管测试在相同命令上添加 `--send-baseline`，使用新输出目录。此测试会改变官方MC使用的增益，不能称为“不会运动”。脚本监测命令目标变化、实测角变化（超过初始0.08rad中止）、关节错误、状态新鲜度、手部连接变化、其他控制发布者，以及非预期增益。故障停止发送不能保证清除MC保存的最后命令或恢复原增益，**Ctrl+C也不是急停**；异常时由现场人员使用既有手柄接管流程。正常结束后现场人员切回SD并核对模式，再进行下一项测试。
+
+验收必须同时满足 `completed=true`、`acceptance_confirmed_by_gain_transition=true`、发送150条且轨迹振幅为0。已处于40/2时工具会拒绝真实发送，因为此时无法靠增益变化证明本次接收。观察到40/2并保持至少10个检查周期，是当前实现“MC确实处理了本次上肢指令”的证据；它不验证未来非零轨迹的跟踪，也不验证消息停止后的恢复。
+
+本机模拟测试：`PYTHONDONTWRITEBYTECODE=1 python3 -B tools/sysid/tests/test_mc_baseline.py`。
+
+## L. 第一轮实际响应与0.01rad诊断（2026-12-09）
+
+第一轮成功执行的v2记录：`elbow_small_v2_20261209_183054`。351条观测、约7秒，MC目标从-1.20000005到-1.20500005再返回，但左肘实测位置全程为-1.1785597801，只有1个唯一值。命令链确认不等于执行器已产生运动，当前不能据此拟合跟踪带宽或判定静摩擦根因。记录已备份到 `results/sysid_20261209/elbow_mc_trials_20261209`，分析见其中analysis.json。
+
+`trial_mc_elbow_small_v3.py`使用0.01rad单次五次多项式弯曲再返回，仍为1秒原姿态接管、5秒运动、1秒原姿态保持。只改变左肘目标；官方MC增益仍为40/2。默认只读，显式--execute才会运动。所有既有检查保留，新增反馈序号连续100ms不前进即停止发送。CSV补录MC实际左肘目标、位置、速度、effort、错误码、消息头时间、序号、接收年龄及增益。
+
+本轮属于诊断试验；不能预设增加到0.01rad必定克服静摩擦或证明模型正确。summary中的`elbow_position_changed`仅表示反馈位置范围达到0.0004rad，不能单独证明完整动态跟踪或排除噪声。`acceptance_confirmed_by_target_tracking`仍指MC输出目标跟随，不是物理关节跟随。
+
+模拟测试：`PYTHONDONTWRITEBYTECODE=1 python3 -B tools/sysid/tests/test_mc_elbow_small_v3.py`，9项通过，覆盖增益已就绪、拒收指令、反馈序号冻结、状态断流、非预期增益、位置异常和有/无位置响应。机器人容器准备目录下已部署同名v3脚本，未自动进行实机运动。
+
+## M. 同幅度延长保持检查 v5
+
+`trial_mc_elbow_small_v5.py`只改变v4的时序：原姿态3秒，4秒平滑弯曲0.02rad，峰值保持3秒，4秒返回，原目标保持5秒，总计19秒、50Hz、951条。MC增益继续40/2，其他手臂目标不变，所有限位/反馈新鲜度/序号/手部NONE/发布者/异常变化保护保留。默认只读；现场显式--execute才发送实际运动指令。不自动切模式、调增益或修改官方SDK。
+
+目的：观察峰值保持时是否继续爬行、返回后残余是否减小，并与v4比较。`completed=true`表示程序流程完成；`acceptance_confirmed_by_target_tracking`仅证明MC输出目标响应，`elbow_position_changed`只表明位置发生可测变化，均不能单独代表物理关节完整跟踪。10项本机虚拟ROS测试通过。
+
+使用同一容器准备目录中的v5脚本，先现场进入URS，执行一次后回SD；不要自动连续重复。切换SD不一定清除已保存的上肢目标，下一轮脚本会重新读取当前MC基准；跨轮比较必须保留summary中的基准与起始实测位置。
+
+## N. 伸肘方向对照 v6
+
+`trial_mc_elbow_extend_v6.py`与v5时序、幅度、MC增益及保护一致，只把左肘目标偏移从-0.02rad改为+0.02rad，即从约-1.20rad伸到-1.18rad，再返回。时序：原目标3秒、伸肘4秒、保持3秒、返回4秒、原目标保持5秒，总计19秒、50Hz、951条。
+
+伸肘方向额外检查目标最大值与官方URDF上限之间保留0.05rad。仍要求URS/status100、唯一官方MC HAL发布者、没有其他上肢发布者、两侧手类型NONE且数组为空；保留100ms接收年龄/调度停顿/序号停滞及实测0.08rad异常变化停止条件。不修改SDK、MC配置，不自动切模式。
+
+本机10项虚拟ROS测试通过，覆盖默认只读、原增益或已40/2、MC拒收、序号冻结、断流、错误增益、异常位移和手部变化；951个目标点已用官方v1.4模型核对限位。脚本已以独立文件部署到容器`/home/agi/x2_sysid_ws/mc_preview_20261209_01/trial_mc_elbow_extend_v6.py`，未启动实机运动。无需重新编译Python脚本；旧版本保留。
+
+现场先切URS、确认姿态平稳后执行一次，正常结束回SD。不能自动连续循环或把程序完成当作物理完整跟踪。比较双向表现时必须核对summary中的起始实测角度、目标基准和增益，重力与运动历史可能影响比较。

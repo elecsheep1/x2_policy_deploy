@@ -1,0 +1,14 @@
+{
+  "archive_sha256": "3f8d0e7c463b6def148dd670a2da55fc80225825121527460cc42a1e7e0a3a26",
+  "rows": 351,
+  "elapsed_s": 7.000781318999998,
+  "max_observation_interval_ms": 25.929604000339168,
+  "actual_position_unique_values": 1,
+  "actual_position_min_rad": -1.1785597801208496,
+  "actual_position_max_rad": -1.1785597801208496,
+  "command_target_min_rad": -1.205000047683652,
+  "command_target_max_rad": -1.200000047683716,
+  "initial_position_minus_target_rad": 0.021440267562866433,
+  "max_any_joint_feedback_change_rad": 0.0030517578125,
+  "conclusion": "MC command path confirmed; left elbow measured position did not change. Physical tracking unverified; cause undetermined."
+}

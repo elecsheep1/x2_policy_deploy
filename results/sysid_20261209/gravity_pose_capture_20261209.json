@@ -1,0 +1,160 @@
+{
+  "counts": {
+    "arm": 4523,
+    "waist": 4465,
+    "chest": 4359,
+    "torso": 4379,
+    "mode": 100
+  },
+  "sample_stride": 25,
+  "mode_samples": [
+    "STAND_DEFAULT",
+    "STAND_DEFAULT",
+    "STAND_DEFAULT",
+    "STAND_DEFAULT"
+  ],
+  "joints": {
+    "left_shoulder_pitch_joint": {
+      "mean": 0.3563575744628906,
+      "min": 0.3563575744628906,
+      "max": 0.3563575744628906
+    },
+    "left_shoulder_roll_joint": {
+      "mean": -0.03154182434082031,
+      "min": -0.03154182434082031,
+      "max": -0.03154182434082031
+    },
+    "left_shoulder_yaw_joint": {
+      "mean": -0.01064157485961914,
+      "min": -0.01064157485961914,
+      "max": -0.01064157485961914
+    },
+    "left_elbow_joint": {
+      "mean": -1.178368091583252,
+      "min": -1.178368091583252,
+      "max": -1.178368091583252
+    },
+    "left_wrist_yaw_joint": {
+      "mean": -0.0020132064819335938,
+      "min": -0.0020132064819335938,
+      "max": -0.0020132064819335938
+    },
+    "left_wrist_pitch_joint": {
+      "mean": 0.003286962351087707,
+      "min": 0.001678466796875,
+      "max": 0.004730224609375
+    },
+    "left_wrist_roll_joint": {
+      "mean": -0.0020005031185255525,
+      "min": -0.003509521484375,
+      "max": -0.000152587890625
+    },
+    "right_shoulder_pitch_joint": {
+      "mean": 0.3576998710632324,
+      "min": 0.3576998710632324,
+      "max": 0.3576998710632324
+    },
+    "right_shoulder_roll_joint": {
+      "mean": 0.02847433090209961,
+      "min": 0.02847433090209961,
+      "max": 0.02847433090209961
+    },
+    "right_shoulder_yaw_joint": {
+      "mean": 0.013901233673095703,
+      "min": 0.013901233673095703,
+      "max": 0.013901233673095703
+    },
+    "right_elbow_joint": {
+      "mean": -1.1695475578308105,
+      "min": -1.1695475578308105,
+      "max": -1.1695475578308105
+    },
+    "right_wrist_yaw_joint": {
+      "mean": 0.004506111145019531,
+      "min": 0.004506111145019531,
+      "max": 0.004506111145019531
+    },
+    "right_wrist_pitch_joint": {
+      "mean": 0.004946039526502072,
+      "min": 0.003509521484375,
+      "max": 0.007171630859375
+    },
+    "right_wrist_roll_joint": {
+      "mean": 0.0021067245230490333,
+      "min": 0.000152587890625,
+      "max": 0.004119873046875
+    },
+    "waist_yaw_joint": {
+      "mean": 0.002780437469482422,
+      "min": 0.002780437469482422,
+      "max": 0.002780437469482422
+    },
+    "waist_pitch_joint": {
+      "mean": 0.20428250209259516,
+      "min": 0.20428250209259516,
+      "max": 0.20428250209259516
+    },
+    "waist_roll_joint": {
+      "mean": -0.0073238236768456665,
+      "min": -0.0073238236768456665,
+      "max": -0.0073238236768456665
+    }
+  },
+  "imu": {
+    "torso": {
+      "frame_id": "base_link",
+      "saved_sample_count": 176,
+      "q_mean": [
+        -0.006144955907736651,
+        -0.021365145242519,
+        0.07862762564962561,
+        -0.9966561398045584
+      ],
+      "a_mean": [
+        -0.4275837995284503,
+        0.08689998241180347,
+        9.808555571250702
+      ],
+      "gyro_mean": [
+        -6.586585856728765e-05,
+        -3.1573489477144706e-06,
+        -0.00021387170896145947
+      ],
+      "acceleration_norm_m_s2": 9.818255542960548,
+      "raw_acceleration_pitch_deg": 2.4960134343910787,
+      "mean_quaternion_norm": 0.9999999972198814
+    },
+    "chest": {
+      "frame_id": "base_link",
+      "saved_sample_count": 175,
+      "q_mean": [
+        -0.012206759426210608,
+        -0.1425501833643232,
+        0.056870342535631994,
+        -0.9880770029340471
+      ],
+      "a_mean": [
+        -2.769835933166802,
+        0.07775235657898436,
+        9.390591103282807
+      ],
+      "gyro_mean": [
+        7.560637319064364e-05,
+        0.00013497299469996868,
+        -0.00023690152969226493
+      ],
+      "acceleration_norm_m_s2": 9.79087523128907,
+      "raw_acceleration_pitch_deg": 16.43334599998129,
+      "mean_quaternion_norm": 0.99999997967007
+    }
+  },
+  "waist_pitch_deg": 11.70452519827811,
+  "raw_chest_minus_torso_pitch_deg": 13.937332565590212,
+  "interpretation": [
+    "10 second subscriber observation, stride25 samples used for joint and IMU summaries; counts are received callbacks, not a loss-free raw recorder.",
+    "Robot remained STAND_DEFAULT in observed mode samples.",
+    "Raw IMU acceleration tilt is sensor-axis dependent, not yet calibrated model-link attitude.",
+    "Difference between raw IMU pitch and waist encoder requires frame/extrinsic verification, not proof of encoder error.",
+    "Previous zero-waist/upright gravity estimate is hypothetical; do not apply it as compensation to this pose."
+  ]
+}

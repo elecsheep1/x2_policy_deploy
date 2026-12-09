@@ -1,0 +1,233 @@
+{
+  "capture": "elbow_extend_v6_20261209_203740",
+  "archive_sha256": "f9311e1ce6271a18a78b0a244ee0fca452debfd1bd8ed2483b52a8c022dbfd1a",
+  "rows": 951,
+  "stages": {
+    "baseline": {
+      "left_elbow_position": -1.1814360618591309,
+      "mc_left_elbow_target": -1.2000000476837158,
+      "left_elbow_effort": -0.8478591918945313,
+      "left_elbow_velocity": -0.012210845947265625
+    },
+    "peak_start": {
+      "left_elbow_position": -1.1616864204406738,
+      "mc_left_elbow_target": -1.1800000476837158,
+      "left_elbow_effort": -0.8421929931640625,
+      "left_elbow_velocity": -0.012210845947265625
+    },
+    "peak_end": {
+      "left_elbow_position": -1.1616864204406738,
+      "mc_left_elbow_target": -1.1800000476837158,
+      "left_elbow_effort": -0.8492266845703125,
+      "left_elbow_velocity": -0.012210845947265625
+    },
+    "return_start": {
+      "left_elbow_position": -1.1636037826538086,
+      "mc_left_elbow_target": -1.2000000476837158,
+      "left_elbow_effort": -1.556048583984375,
+      "left_elbow_velocity": -0.012210845947265625
+    },
+    "return_end": {
+      "left_elbow_position": -1.1637954711914062,
+      "mc_left_elbow_target": -1.2000000476837158,
+      "left_elbow_effort": -1.5505329206878065,
+      "left_elbow_velocity": -0.012210845947265625
+    }
+  },
+  "first_position_step": {
+    "elapsed_s": 4.782152550999854,
+    "mc_left_elbow_target": -1.1921762121744723,
+    "left_elbow_position": -1.1812443733215332,
+    "left_elbow_effort": -0.5714263916015625
+  },
+  "maximum_position_time_s": 6.6803549629999,
+  "max_position_excursion_rad": 0.01974964141845703,
+  "peak_change_rad": 0.01974964141845703,
+  "final_residual_rad": 0.01764059066772461,
+  "peak_hold_change_rad": 0.0,
+  "final_hold_change_rad": -0.00019168853759765625,
+  "max_state_age_ms": 15.837225000268518,
+  "max_mc_command_age_ms": 35.23395300044285,
+  "max_loop_gap_ms": 29.928123999980016,
+  "nonzero_error_samples": 0,
+  "max_any_arm_change_rad": 0.01974964141845703,
+  "second_bins": [
+    {
+      "s": 0,
+      "position_mean": -1.1814360618591309,
+      "effort_mean": -0.8492266845703125,
+      "target_mean": -1.2000000476837158
+    },
+    {
+      "s": 1,
+      "position_mean": -1.1814360618591309,
+      "effort_mean": -0.843951416015625,
+      "target_mean": -1.2000000476837158
+    },
+    {
+      "s": 2,
+      "position_mean": -1.1814360618591309,
+      "effort_mean": -0.8545022583007813,
+      "target_mean": -1.2000000476837158
+    },
+    {
+      "s": 3,
+      "position_mean": -1.1814360618591309,
+      "effort_mean": -0.84395263671875,
+      "target_mean": -1.1994909445154305
+    },
+    {
+      "s": 4,
+      "position_mean": -1.1813133811950685,
+      "effort_mean": -0.6487921142578125,
+      "target_mean": -1.1945468198882585
+    },
+    {
+      "s": 5,
+      "position_mean": -1.1789894962310792,
+      "effort_mean": -0.4008782958984375,
+      "target_mean": -1.185920267179804
+    },
+    {
+      "s": 6,
+      "position_mean": -1.1692142963409424,
+      "effort_mean": -0.603074951171875,
+      "target_mean": -1.180628232773643
+    },
+    {
+      "s": 7,
+      "position_mean": -1.1616864204406738,
+      "effort_mean": -0.8421929931640625,
+      "target_mean": -1.180000048063653
+    },
+    {
+      "s": 8,
+      "position_mean": -1.1616864204406738,
+      "effort_mean": -0.8351596069335937,
+      "target_mean": -1.1800000476837158
+    },
+    {
+      "s": 9,
+      "position_mean": -1.1616864204406738,
+      "effort_mean": -0.8492266845703125,
+      "target_mean": -1.1800000476837158
+    },
+    {
+      "s": 10,
+      "position_mean": -1.1616864204406738,
+      "effort_mean": -0.8632940673828124,
+      "target_mean": -1.1805073952145755
+    },
+    {
+      "s": 11,
+      "position_mean": -1.1616864204406738,
+      "effort_mean": -1.0567044067382811,
+      "target_mean": -1.1854529879587319
+    },
+    {
+      "s": 12,
+      "position_mean": -1.161924114227295,
+      "effort_mean": -1.3925262451171876,
+      "target_mean": -1.1940730666755432
+    },
+    {
+      "s": 13,
+      "position_mean": -1.163151216506958,
+      "effort_mean": -1.557806396484375,
+      "target_mean": -1.1993708681188513
+    },
+    {
+      "s": 14,
+      "position_mean": -1.1635922813415527,
+      "effort_mean": -1.5613229370117188,
+      "target_mean": -1.2000000472426757
+    },
+    {
+      "s": 15,
+      "position_mean": -1.1636306190490722,
+      "effort_mean": -1.556048583984375,
+      "target_mean": -1.2000000476837158
+    },
+    {
+      "s": 16,
+      "position_mean": -1.1637954711914062,
+      "effort_mean": -1.5472579956054688,
+      "target_mean": -1.2000000476837158
+    },
+    {
+      "s": 17,
+      "position_mean": -1.1637954711914062,
+      "effort_mean": -1.5507742309570312,
+      "target_mean": -1.2000000476837158
+    },
+    {
+      "s": 18,
+      "position_mean": -1.1637954711914062,
+      "effort_mean": -1.5507742309570312,
+      "target_mean": -1.2000000476837158
+    }
+  ],
+  "bend_repeat": {
+    "capture": "elbow_v5_repeat_20261209_203105",
+    "rows": 951,
+    "stages": {
+      "baseline": {
+        "left_elbow_position": -1.1814360618591309,
+        "mc_left_elbow_target": -1.2000000476837158,
+        "left_elbow_effort": -0.8586049397786458,
+        "left_elbow_velocity": -0.012210845947265625
+      },
+      "peak_start": {
+        "left_elbow_position": -1.186375389099121,
+        "mc_left_elbow_target": -1.2200000476837158,
+        "left_elbow_effort": -1.450546875,
+        "left_elbow_velocity": -0.012210845947265625
+      },
+      "peak_end": {
+        "left_elbow_position": -1.1869964599609375,
+        "mc_left_elbow_target": -1.2200000476837158,
+        "left_elbow_effort": -1.4435137939453124,
+        "left_elbow_velocity": -0.012210845947265625
+      },
+      "return_start": {
+        "left_elbow_position": -1.1849947547912598,
+        "mc_left_elbow_target": -1.2000000476837158,
+        "left_elbow_effort": -0.7226397705078125,
+        "left_elbow_velocity": -0.012210845947265625
+      },
+      "return_end": {
+        "left_elbow_position": -1.184646858888514,
+        "mc_left_elbow_target": -1.2000000476837158,
+        "left_elbow_effort": -0.7334642597273284,
+        "left_elbow_velocity": -0.012210845947265625
+      }
+    },
+    "first_position_step": {
+      "elapsed_s": 5.161039964000338,
+      "mc_left_elbow_target": -1.2113214846389395,
+      "left_elbow_position": -1.1816277503967285,
+      "left_elbow_effort": -1.27471923828125
+    },
+    "max_excursion_rad": 0.005560398101806641,
+    "peak_change_rad": -0.005560398101806641,
+    "final_residual_rad": -0.0032107970293830945,
+    "peak_hold_creep_rad": -0.0006210708618163974,
+    "final_hold_recovery_rad": 0.000347895902745865,
+    "min_position_time_s": 9.041040408000299,
+    "max_state_age_ms": 7.058441000026505,
+    "max_mc_command_age_ms": 32.43298999996114,
+    "max_loop_gap_ms": 32.618741000078444,
+    "nonzero_error_samples": 0,
+    "max_any_arm_change_rad": 0.005560398101806641
+  },
+  "returned_distance_from_peak_rad": 0.002109050750732422,
+  "final_residual_deg": 1.010731393378487,
+  "interpretation": [
+    "Identical initial left elbow position and MC baseline to the bend repeat; direction-dependent response observed.",
+    "Extension peak displacement is close to commanded increment, but the arm barely returns; this is not validated bidirectional tracking.",
+    "Effort remains negative while extending and its magnitude decreases initially; gravity/load assistance is plausible, not established.",
+    "Bend/return behavior and near-constant positions under varying effort support a friction/deadband/load hypothesis but do not identify motor fault, friction threshold, or torque saturation.",
+    "No further amplitude or PD increase recommended without checking posture/load and the expected gravity-compensation behavior of the MC upper-body interface.",
+    "Whole-arm posture and support conditions can differ across trials; equal elbow start angle alone does not control all load variables."
+  ]
+}

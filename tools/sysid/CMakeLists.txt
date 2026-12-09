@@ -36,6 +36,6 @@ target_link_libraries(joint_probe Threads::Threads)
 install(TARGETS joint_probe DESTINATION lib/${PROJECT_NAME})
 install(DIRECTORY config DESTINATION share/${PROJECT_NAME})
 
-install(PROGRAMS scripts/analyze.py scripts/make_config.py scripts/run_trial.py DESTINATION lib/${PROJECT_NAME})
+install(PROGRAMS scripts/analyze.py scripts/make_config.py scripts/run_trial.py scripts/diagnose_receive.py scripts/preview_mc_elbow.py scripts/check_mc_baseline.py scripts/trial_mc_elbow_small.py scripts/trial_mc_elbow_small_v3.py scripts/trial_mc_elbow_small_v4.py scripts/trial_mc_elbow_small_v5.py scripts/trial_mc_elbow_extend_v6.py DESTINATION lib/${PROJECT_NAME})
 
 ament_package()

@@ -1,0 +1,37 @@
+{
+  "manual_capture": "manual_elbow_20261209_201258",
+  "active_capture": "elbow_small_v3_20261209_195608",
+  "manual_velocity_comparison": {
+    "window_s": 0.1,
+    "moving_windows": 106,
+    "correlation": 0.9988441507966929,
+    "fit_position_rate_equals_a_velocity_plus_b": {
+      "a": 0.9999736329854713,
+      "b_rad_s": 0.020103591090767804
+    },
+    "rmse_rad_s": 0.05509430751566359,
+    "sign_agreement": 0.9905660377358491
+  },
+  "active_effort_vs_error": {
+    "slope_Nm_per_rad": 38.219278651960664,
+    "offset_Nm": -0.15265341756770953,
+    "correlation": 0.9671998357878305,
+    "fit_rmse_Nm": 0.0392451221023127,
+    "effort_min_Nm": -1.27471923828125,
+    "effort_max_Nm": -0.74725341796875,
+    "measured_position_range_rad": 0.0
+  },
+  "current_mode": "PASSIVE_DEFAULT",
+  "interpretation": [
+    "Manual feedback direction and dynamic scale are broadly consistent; no full calibration claim.",
+    "Active MC target and effort change without measurable elbow displacement.",
+    "Static friction, drive deadband and load remain hypotheses; not enough evidence to identify the cause.",
+    "Effort field not independently calibrated; regression does not validate physical torque.",
+    "Do not interpret accumulated velocity discrepancy alone as feedback freeze or scaling error."
+  ],
+  "scope": {
+    "motion_commands_sent": 0,
+    "mode_switches": 0,
+    "official_sdk_modified": false
+  }
+}

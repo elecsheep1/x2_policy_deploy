@@ -11,6 +11,11 @@
 #include <iostream>
 #include <mutex>
 #include <thread>
+#include <atomic>
+#include <array>
+#include <unistd.h>
+#include <sys/syscall.h>
+#include <sys/prctl.h>
 using State=aimdk_msgs::msg::JointStateArray;
 using Command=aimdk_msgs::msg::JointCommandArray;
 using Clock=std::chrono::steady_clock;
@@ -57,6 +62,63 @@ int64_t received_ns_=0;
 uint64_t received_count_=0;
 double received_max_gap_ms_=0.;
 std::string received_error_, receiver_error_;
+// Opt-in evidence collection is forbidden during active control.
+bool receive_diagnostics_=false;
+int64_t state_depth_=100;
+double diagnostic_pause_s_=4.;
+std::atomic<int64_t> receiver_tid_{0}, receiver_heartbeat_ns_{0};
+std::atomic<int64_t> callback_enter_ns_{0}, callback_exit_ns_{0};
+std::atomic<int> receiver_phase_{0}; // 0 not started, 1 spinning, 2 callback/lock, 3 exited
+rclcpp::TimerBase::SharedPtr receiver_heartbeat_;
+struct ReceiveEvent {
+ int64_t enter_ns, exit_ns, wall_ns, stamp_ns, meas_ns;
+ uint32_t sequence;
+};
+std::array<ReceiveEvent, 16384> receive_events_{};
+uint64_t event_count_=0;
+void save_receive_diagnostics(const char* label){
+ if (!receive_diagnostics_) return;
+ const auto detected_ns=ns();
+ const auto tid=receiver_tid_.load();
+ const auto heartbeat=receiver_heartbeat_ns_.load();
+ const auto enter=callback_enter_ns_.load(), leave=callback_exit_ns_.load();
+ const auto phase=receiver_phase_.load();
+ std::ofstream f(output_/(std::string(label)+"_receiver.txt"));
+ f << "pid=" << getpid() << "\nreceiver_tid=" << tid
+   << "\ndetected_steady_ns=" << detected_ns
+   << "\nreceiver_phase=" << phase
+   << "\nreceiver_heartbeat_steady_ns=" << heartbeat
+   << "\ncallback_enter_steady_ns=" << enter
+   << "\ncallback_exit_steady_ns=" << leave
+   << "\nstate_depth=" << state_depth_
+   << "\nfault_state_receive_steady_ns=" << fault_state_receive_ns_
+   << "\nfault_state_sequence=" << fault_state_sequence_ << "\n";
+ // Do not turn diagnostic capture into another unbounded wait on the receiver lock.
+ std::vector<ReceiveEvent> events; events.reserve(receive_events_.size());
+ std::unique_lock<std::mutex> lock(state_mutex_,std::try_to_lock);
+ f << "trace_lock_acquired=" << lock.owns_lock() << "\n";
+ if (lock.owns_lock()) {
+  const auto count=event_count_;
+  for (uint64_t i=count>receive_events_.size()?count-receive_events_.size():0;i<count;++i)
+   events.push_back(receive_events_[i%receive_events_.size()]);
+  lock.unlock();
+  std::ofstream csv(output_/(std::string(label)+"_receive.csv"));
+  csv << "callback_enter_steady_ns,callback_exit_steady_ns,receive_wall_ns,stamp_ns,meas_stamp_ns,sequence\n";
+  for (const auto& e:events) {
+   csv << e.enter_ns << ',' << e.exit_ns << ',' << e.wall_ns << ','
+       << e.stamp_ns << ',' << e.meas_ns << ',' << e.sequence << '\n';
+  }
+ }
+}
+void diagnostic_fault_pause(){
+ if (!receive_diagnostics_) return;
+ save_receive_diagnostics("fault");
+ // The parent collects /proc first, then attempts GDB while the reader remains alive.
+ std::ofstream marker(output_/"fault.ready.tmp");
+ marker << getpid() << "\n"; marker.close();
+ std::filesystem::rename(output_/"fault.ready.tmp",output_/"fault.ready");
+ std::this_thread::sleep_for(std::chrono::duration<double>(diagnostic_pause_s_));
+}
 void snapshot_state(){
 	State::ConstSharedPtr message;
 	{
@@ -103,6 +165,7 @@ void fault(const std::string&why){
 		       << ", tick_gap_ms=" << fault_tick_gap_ms_ << ", received=" << fault_received_count_
 		       << ", last_sequence=" << fault_state_sequence_;
 		RCLCPP_ERROR(get_logger(), "%s", timing.str().c_str());
+        diagnostic_fault_pause();
 	}
 }
 int64_t constructed_ns_=ns();
@@ -206,10 +269,21 @@ void capture(){
 }
 void state(const State::ConstSharedPtr msg){
 	const auto receive_ns=ns();
-	std::lock_guard<std::mutex> lock(state_mutex_);
+ if (receive_diagnostics_) { callback_enter_ns_=receive_ns; receiver_phase_=2; }
+ std::lock_guard<std::mutex> lock(state_mutex_);
 	if (received_ns_>0)
 		received_max_gap_ms_=std::max(received_max_gap_ms_,(receive_ns-received_ns_)*1e-6);
 	received_state_=msg; received_ns_=receive_ns; ++received_count_;
+ if (receive_diagnostics_) {
+  const auto wall=std::chrono::duration_cast<std::chrono::nanoseconds>(
+      std::chrono::system_clock::now().time_since_epoch()).count();
+  const auto leave=ns();
+  receive_events_[event_count_++%receive_events_.size()]={receive_ns,leave,wall,
+    int64_t(msg->header.stamp.sec)*1000000000LL+msg->header.stamp.nanosec,
+    int64_t(msg->header.meas_stamp.sec)*1000000000LL+msg->header.meas_stamp.nanosec,
+    msg->header.sequence};
+  callback_exit_ns_=leave; receiver_phase_=1;
+ }
 }
 void tick(){
 	snapshot_state();
@@ -354,6 +428,15 @@ Probe() : Node("x2_sysid_joint_probe"){
     group_=declare_parameter<std::string>("group", "arm");
 	joint_=declare_parameter<std::string>("joint", "");
 	execute_=declare_parameter<bool>("execute", false);
+ receive_diagnostics_=declare_parameter<bool>("receive_diagnostics",false);
+ state_depth_=declare_parameter<int64_t>("state_depth",100);
+ diagnostic_pause_s_=declare_parameter<double>("diagnostic_pause_s",4.);
+ if (state_depth_!=1 && state_depth_!=100)
+  throw std::runtime_error("state_depth must be 1 or 100");
+ if (execute_ && (receive_diagnostics_ || state_depth_!=100))
+  throw std::runtime_error("receive diagnostics / alternate depth are preview only");
+ if (!std::isfinite(diagnostic_pause_s_) || diagnostic_pause_s_<0 || diagnostic_pause_s_>10)
+  throw std::runtime_error("diagnostic_pause_s must be 0..10");
 	const bool preview_only = declare_parameter<bool>("preview_only", false);
 	if (preview_only && execute_)
 	{
@@ -399,7 +482,7 @@ Probe() : Node("x2_sysid_joint_probe"){
 	meta<<std::setprecision(17)<<"group="<<group_<<"\njoint="<<joint_<<"\nexecute="<<execute_<<
 	        "\namplitude="<<amp_<<"\nfrequency="<<freq_<<"\nramp_s="<<ramp_<<"\ntest_s="<<
 	        test_<<"\nwarmup_s="<<warm_<<"\n";
-	rclcpp::QoS qos(100); qos.best_effort().durability_volatile();
+	rclcpp::QoS qos(static_cast<size_t>(state_depth_)); qos.best_effort().durability_volatile();
 	// Do not auto-add this group to the executor that owns the control timer.
 	state_group_=create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive, false);
 	rclcpp::SubscriptionOptions state_options;
@@ -421,10 +504,21 @@ Probe() : Node("x2_sysid_joint_probe"){
 		});
 	RCLCPP_INFO(get_logger(), "Waiting for valid group state%s",
 	            execute_?" and command subscriber":"; preview only");
-	state_executor_.add_callback_group(state_group_, get_node_base_interface());
+	if (receive_diagnostics_) {
+  receiver_heartbeat_=create_wall_timer(std::chrono::milliseconds(10),[this]{
+    receiver_heartbeat_ns_=ns();
+  },state_group_);
+  // Permit only the launching parent (and its descendants) to inspect this preview.
+  const int rc=prctl(PR_SET_PTRACER,static_cast<unsigned long>(getppid()),0UL,0UL,0UL);
+  std::ofstream info(output_/"diagnostic_process.txt");
+  info << "pid=" << getpid() << "\nparent_pid=" << getppid()
+       << "\nptracer_permission_result=" << rc << "\n";
+ }
+ state_executor_.add_callback_group(state_group_, get_node_base_interface());
 	// Start last so a constructor exception cannot leave a joinable worker behind.
 	state_thread_=std::thread([this]{
-		try { state_executor_.spin(); }
+		receiver_tid_=syscall(SYS_gettid); receiver_phase_=1;
+  try { state_executor_.spin(); }
 		catch (const std::exception& error) {
 			std::lock_guard<std::mutex> lock(state_mutex_);
 			received_error_=error.what();
@@ -433,14 +527,17 @@ Probe() : Node("x2_sysid_joint_probe"){
 			std::lock_guard<std::mutex> lock(state_mutex_);
 			received_error_="unknown exception";
 		}
+        receiver_phase_=3;
 	});
 }
 ~Probe()override {
 	stop_receiver();
+    save_receive_diagnostics("final");
 	if (log_)
 	{
 		log_->close(); std::ofstream f(output_/"result.txt");
 		f<<"state_execution=dedicated_executor\n";
+        f<<"receive_diagnostics="<<receive_diagnostics_<<"\nstate_depth="<<state_depth_<<"\n";
 		f<<"execute="<<execute_<<"\ncommand_messages_published="<<published_commands_<<"\n";
 		f<<std::setprecision(17)
 		 <<"state_messages_received="<<state_messages_received_

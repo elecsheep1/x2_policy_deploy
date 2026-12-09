@@ -1,0 +1,215 @@
+{
+  "mode": [
+    "PASSIVE_DEFAULT"
+  ],
+  "topic_messages": 909,
+  "publisher_nodes": [
+    "hal_ethercat_x22794"
+  ],
+  "first_sequence": 671050,
+  "last_sequence": 672025,
+  "topic": [
+    {
+      "name": "left_shoulder_pitch_joint",
+      "position": -0.5373649597167969,
+      "velocity": -0.012210845947265625,
+      "effort": -0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "left_shoulder_roll_joint",
+      "position": -0.12760639190673828,
+      "velocity": -0.012210845947265625,
+      "effort": -0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "left_shoulder_yaw_joint",
+      "position": -0.4643101692199707,
+      "velocity": 0.012210845947265625,
+      "effort": 0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "left_elbow_joint",
+      "position": -0.3596172332763672,
+      "velocity": -0.012210845947265625,
+      "effort": -0.131866455078125,
+      "error_code": 0
+    },
+    {
+      "name": "left_wrist_yaw_joint",
+      "position": -0.0033555030822753906,
+      "velocity": 0.012210845947265625,
+      "effort": 0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "left_wrist_pitch_joint",
+      "position": 0.45090389251708984,
+      "velocity": -0.0073261260986328125,
+      "effort": -0.03662872314453125,
+      "error_code": 0
+    },
+    {
+      "name": "left_wrist_roll_joint",
+      "position": -0.22079849243164062,
+      "velocity": -0.0073261260986328125,
+      "effort": -0.03662872314453125,
+      "error_code": 0
+    },
+    {
+      "name": "right_shoulder_pitch_joint",
+      "position": -0.5318045616149902,
+      "velocity": 0.012210845947265625,
+      "effort": 0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "right_shoulder_roll_joint",
+      "position": 0.10095357894897461,
+      "velocity": -0.012210845947265625,
+      "effort": -0.131866455078125,
+      "error_code": 0
+    },
+    {
+      "name": "right_shoulder_yaw_joint",
+      "position": 0.01639413833618164,
+      "velocity": 0.012210845947265625,
+      "effort": 0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "right_elbow_joint",
+      "position": -0.18800592422485352,
+      "velocity": 0.012210845947265625,
+      "effort": 0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "right_wrist_yaw_joint",
+      "position": 0.0033555030822753906,
+      "velocity": 0.012210845947265625,
+      "effort": 0.131866455078125,
+      "error_code": 0
+    },
+    {
+      "name": "right_wrist_pitch_joint",
+      "position": 0.22995376586914062,
+      "velocity": 0.0073261260986328125,
+      "effort": 0.012210845947265625,
+      "error_code": 0
+    },
+    {
+      "name": "right_wrist_roll_joint",
+      "position": -0.003204345703125,
+      "velocity": -0.0073261260986328125,
+      "effort": -0.012210845947265625,
+      "error_code": 0
+    }
+  ],
+  "service_available": true,
+  "service_arm": [
+    {
+      "name": "left_shoulder_pitch_joint",
+      "position": -0.5373649597167969,
+      "velocity": -0.012210845947265625,
+      "effort": -0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "left_shoulder_roll_joint",
+      "position": -0.12760639190673828,
+      "velocity": -0.012210845947265625,
+      "effort": -0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "left_shoulder_yaw_joint",
+      "position": -0.4643101692199707,
+      "velocity": 0.012210845947265625,
+      "effort": 0.131866455078125,
+      "error_code": 0
+    },
+    {
+      "name": "left_elbow_joint",
+      "position": -0.3596172332763672,
+      "velocity": -0.012210845947265625,
+      "effort": -0.131866455078125,
+      "error_code": 0
+    },
+    {
+      "name": "left_wrist_yaw_joint",
+      "position": -0.0033555030822753906,
+      "velocity": 0.012210845947265625,
+      "effort": 0.131866455078125,
+      "error_code": 0
+    },
+    {
+      "name": "left_wrist_pitch_joint",
+      "position": 0.44968318939208984,
+      "velocity": -0.0073261260986328125,
+      "effort": -0.03662872314453125,
+      "error_code": 0
+    },
+    {
+      "name": "left_wrist_roll_joint",
+      "position": -0.22018814086914062,
+      "velocity": -0.0073261260986328125,
+      "effort": -0.03662872314453125,
+      "error_code": 0
+    },
+    {
+      "name": "right_shoulder_pitch_joint",
+      "position": -0.5318045616149902,
+      "velocity": 0.012210845947265625,
+      "effort": 0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "right_shoulder_roll_joint",
+      "position": 0.10095357894897461,
+      "velocity": -0.012210845947265625,
+      "effort": -0.131866455078125,
+      "error_code": 0
+    },
+    {
+      "name": "right_shoulder_yaw_joint",
+      "position": 0.01639413833618164,
+      "velocity": 0.012210845947265625,
+      "effort": 0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "right_elbow_joint",
+      "position": -0.18800592422485352,
+      "velocity": 0.012210845947265625,
+      "effort": 0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "right_wrist_yaw_joint",
+      "position": 0.0033555030822753906,
+      "velocity": 0.012210845947265625,
+      "effort": 0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "right_wrist_pitch_joint",
+      "position": 0.23056411743164062,
+      "velocity": 0.0073261260986328125,
+      "effort": 0.012210845947265625,
+      "error_code": 0
+    },
+    {
+      "name": "right_wrist_roll_joint",
+      "position": -0.003204345703125,
+      "velocity": -0.0073261260986328125,
+      "effort": -0.012210845947265625,
+      "error_code": 0
+    }
+  ],
+  "operator_observation": "User confirmed manually bending and returning the left elbow while ROS output was streaming; 333 pasted left elbow samples identical.",
+  "superseding_evidence": "manual_elbow_20261209_201258_analysis.json",
+  "interpretation_correction": "Full manual recording shows elbow position changes. Earlier pasted samples were static; matching service/topic static values do not establish a feedback fault."
+}

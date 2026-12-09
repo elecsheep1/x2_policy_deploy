@@ -1,0 +1,114 @@
+{
+  "execute": true,
+  "command_messages_published": 351,
+  "completed": true,
+  "acceptance_confirmed_by_gain_transition": false,
+  "acceptance_confirmed_by_target_tracking": true,
+  "script_revision": "mc_elbow_v2",
+  "trajectory_amplitude_rad": 0.005,
+  "expected_mc_gain": [
+    40.0,
+    2.0
+  ],
+  "reason": "elbow bend-and-return complete; operator should return to SD",
+  "official_sdk_modified": false,
+  "baseline_arm_targets": [
+    0.4000000059604645,
+    -4.806413622316014e-18,
+    -1.6710275272117788e-19,
+    -1.200000047683716,
+    5.2775681037867436e-18,
+    8.105658100311072e-18,
+    -2.0957785471457818e-18,
+    0.40000000596046453,
+    3.743022845014048e-18,
+    -3.757636138440356e-20,
+    -1.2000000476837158,
+    7.696062768843307e-18,
+    5.082938376009427e-18,
+    1.1518505175055284e-17
+  ],
+  "initial_mc_gains": [
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ]
+  ],
+  "initial_measured_arm_positions": [
+    0.3552069664001465,
+    -0.03173398971557617,
+    -0.011600494384765625,
+    -1.1785597801208496,
+    -0.002972126007080078,
+    0.004425048828125,
+    -0.001373291015625,
+    0.3552074432373047,
+    0.027898788452148438,
+    0.013709545135498047,
+    -1.1737666130065918,
+    9.584426879882812e-05,
+    0.004119873046875,
+    0.000152587890625
+  ],
+  "hand_policy": "both runtime hand types NONE only",
+  "hand_sub_mode": 1,
+  "hand_pos": [
+    0.0,
+    0.0
+  ],
+  "duration_s": 7.0,
+  "process_exit_does_not_restore_mc_gains": true,
+  "mc_gain_ready": true
+}

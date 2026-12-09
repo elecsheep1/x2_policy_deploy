@@ -1,0 +1,23 @@
+{
+  "capture": "/home/agi/x2_sysid_ws/data/manual_elbow_20261209_201258",
+  "messages": 9956,
+  "written": 9956,
+  "queue_dropped": 0,
+  "position_min_rad": -2.196533203125,
+  "position_max_rad": -0.3241443634033203,
+  "position_unique_values": 4325,
+  "net_position_change_rad": -1.3071250915527344,
+  "velocity_integral_rad": -1.5446524351209518,
+  "velocity_integral_minus_position_change_rad": -0.23752734356821747,
+  "nonzero_joint_errors": 0,
+  "nonzero_group_state": 0,
+  "static_interval_approx_s": [
+    0,
+    7
+  ],
+  "moving_interval_approx_s": [
+    7,
+    20
+  ],
+  "conclusion": "Manual motion visible in position and velocity. Earlier pasted static segment does not establish a HAL/encoder fault. Small active trials still show no measured elbow motion; cause unresolved. Velocity integral discrepancy remains; this is not a full feedback calibration validation."
+}

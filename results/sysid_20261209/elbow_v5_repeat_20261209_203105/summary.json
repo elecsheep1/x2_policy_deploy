@@ -1,0 +1,142 @@
+{
+  "execute": true,
+  "command_messages_published": 951,
+  "completed": true,
+  "acceptance_confirmed_by_gain_transition": false,
+  "acceptance_confirmed_by_target_tracking": true,
+  "feedback_sequence_advanced": true,
+  "script_revision": "mc_elbow_v5",
+  "trajectory_amplitude_rad": 0.02,
+  "expected_mc_gain": [
+    40.0,
+    2.0
+  ],
+  "reason": "elbow bend-and-return complete; operator should return to SD",
+  "official_sdk_modified": false,
+  "baseline_arm_targets": [
+    0.4000000059604645,
+    1.4051263321107962e-18,
+    2.2635894479149115e-18,
+    -1.2000000476837158,
+    2.9324393024033566e-19,
+    -3.7149392034654055e-18,
+    3.1142531207562754e-18,
+    0.40000000596046453,
+    -2.961369348718e-19,
+    -1.5571258695944195e-18,
+    -1.200000047683716,
+    -1.2004374448572222e-19,
+    4.573171052428934e-18,
+    -3.1142531207562754e-18
+  ],
+  "initial_mc_gains": [
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ],
+    [
+      40.0,
+      2.0
+    ]
+  ],
+  "initial_measured_arm_positions": [
+    0.3565492630004883,
+    -0.03192567825317383,
+    -0.010833263397216797,
+    -1.1814360618591309,
+    -0.0020132064819335938,
+    0.002899169921875,
+    -0.002593994140625,
+    0.35885047912597656,
+    0.02847433090209961,
+    0.013901233673095703,
+    -1.1726160049438477,
+    0.004506111145019531,
+    0.005645751953125,
+    0.002288818359375
+  ],
+  "hand_policy": "both runtime hand types NONE only",
+  "hand_sub_mode": 1,
+  "hand_pos": [
+    0.0,
+    0.0
+  ],
+  "duration_s": 19.0,
+  "process_exit_does_not_restore_mc_gains": true,
+  "schedule_s": {
+    "baseline": [
+      0,
+      3
+    ],
+    "bend": [
+      3,
+      7
+    ],
+    "peak_hold": [
+      7,
+      10
+    ],
+    "return": [
+      10,
+      14
+    ],
+    "baseline_hold": [
+      14,
+      19
+    ]
+  },
+  "mc_gain_ready": true,
+  "elbow_position_range_rad": [
+    -1.1869964599609375,
+    -1.1814360618591309
+  ],
+  "elbow_position_changed": true
+}

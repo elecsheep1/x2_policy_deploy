@@ -1,0 +1,51 @@
+{
+  "method": "sum joint_axis dot ((COM - elbow_origin) cross mass*gravity); holding torque = negative external gravity torque",
+  "joint_pose_source": "/home/esheep/project/x2_policy_deploy/results/sysid_20261209/gravity_pose_capture_20261209.json",
+  "mode": "STAND_DEFAULT",
+  "downstream_mass_kg": 1.7269999999999999,
+  "gravity_estimates": {
+    "torso_raw_assumed_link": {
+      "root_gravity_m_s2": [
+        0.42707837958567646,
+        -0.08679726340283714,
+        -9.796961494017227
+      ],
+      "external_gravity_torque_Nm": 1.2550198476364043,
+      "holding_torque_Nm": -1.2550198476364043
+    },
+    "torso_factory_R_assumed_local": {
+      "root_gravity_m_s2": [
+        0.5376498220964601,
+        -0.03230235541034898,
+        -9.791847295027358
+      ],
+      "external_gravity_torque_Nm": 1.229758222114737,
+      "holding_torque_Nm": -1.229758222114737
+    },
+    "chest_raw_assumed_link": {
+      "root_gravity_m_s2": [
+        0.8090957213912991,
+        -0.1445116876500951,
+        -9.772147394931109
+      ],
+      "external_gravity_torque_Nm": 1.1592541510597136,
+      "holding_torque_Nm": -1.1592541510597136
+    },
+    "chest_factory_R_assumed_local": {
+      "root_gravity_m_s2": [
+        0.6585477538038067,
+        -0.07920754033281013,
+        -9.784192620958278
+      ],
+      "external_gravity_torque_Nm": 1.1986056343171732,
+      "holding_torque_Nm": -1.1986056343171732
+    }
+  },
+  "assumptions": [
+    "Static accelerometer measures opposite gravity.",
+    "torso sensor is mapped to pelvis/root; chest sensor mapped to link above waist.",
+    "Factory R matrices from user pasted calibration; whether published IMU is already rotated has not been verified.",
+    "No verified joint-zero, model inertial calibration or drive torque calibration. These are sensitivity scenarios, not compensation commands."
+  ],
+  "gravity_direction_disagreement_deg": 0.7589742238491411
+}

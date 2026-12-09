@@ -1,0 +1,99 @@
+{
+  "capture": "elbow_small_v5_20261209_202659",
+  "archive_sha256": "88a21afbd091ae6beebef272094588b18b4ec589736bf83b9f36d5094d5106eb",
+  "rows": 951,
+  "stages": {
+    "baseline": {
+      "left_elbow_position": -1.1812443733215332,
+      "mc_left_elbow_target": -1.2000000476837156,
+      "left_elbow_effort": -0.852550296993046,
+      "left_elbow_velocity": -0.012210845947265625
+    },
+    "peak_hold_start": {
+      "left_elbow_position": -1.185654640197754,
+      "mc_left_elbow_target": -1.2200000476837156,
+      "left_elbow_effort": -1.4681304931640624,
+      "left_elbow_velocity": -0.012210845947265625
+    },
+    "peak_hold_end": {
+      "left_elbow_position": -1.1858463287353516,
+      "mc_left_elbow_target": -1.2200000476837156,
+      "left_elbow_effort": -1.4821978759765626,
+      "left_elbow_velocity": -0.012210845947265625
+    },
+    "return_hold_start": {
+      "left_elbow_position": -1.1845040321350098,
+      "mc_left_elbow_target": -1.2000000476837156,
+      "left_elbow_effort": -0.7331884765625,
+      "left_elbow_velocity": -0.012210845947265625
+    },
+    "return_hold_end": {
+      "left_elbow_position": -1.1842522060169893,
+      "mc_left_elbow_target": -1.2000000476837156,
+      "left_elbow_effort": -0.7507007075291053,
+      "left_elbow_velocity": -0.012210845947265625
+    }
+  },
+  "position_range_rad": [
+    -1.1860380172729492,
+    -1.1812443733215332
+  ],
+  "max_excursion_rad": 0.004793643951416016,
+  "peak_change_from_baseline_rad": -0.004601955413818359,
+  "final_residual_rad": -0.003007832695456125,
+  "creep_during_peak_hold_rad": -0.00019168853759765625,
+  "return_change_during_final_hold_rad": 0.0002518261180204373,
+  "minimum_position_time_s": 10.72741374899988,
+  "first_position_step": {
+    "elapsed_s": 5.109231340999941,
+    "left_elbow_position": -1.1814360618591309,
+    "mc_left_elbow_target": -1.210818246973078,
+    "left_elbow_effort": -1.27471923828125
+  },
+  "max_state_receive_age_ms": 31.555794999803766,
+  "max_command_receive_age_ms": 41.52444400006061,
+  "max_loop_gap_ms": 41.735939999853144,
+  "nonzero_errors": 0,
+  "max_any_arm_feedback_delta_rad": 0.004793643951416016,
+  "v4_comparison": {
+    "capture": "elbow_small_v4_20261209_202052",
+    "rows": 501,
+    "initial_settled_position_rad": -1.1829700469970703,
+    "first_detectable_position_change": {
+      "elapsed_s": 3.660604483000043,
+      "mc_target_rad": -1.2156167766638544,
+      "position_rad": -1.183161735534668,
+      "effort_Nm": -1.4505462646484375,
+      "note": "First observed quantized position step, not an identified physical friction threshold."
+    },
+    "peak_window_mean_position_rad": -1.1853538513183595,
+    "peak_window_change_rad": -0.0023838043212891513,
+    "max_position_excursion_rad": 0.0026845932006835938,
+    "end_mean_position_rad": -1.1841898759206135,
+    "end_residual_rad": -0.0012198289235432203,
+    "settled_effort_mean_Nm": -0.80351318359375,
+    "peak_effort_mean_Nm": -1.5003682454427083,
+    "end_effort_mean_Nm": -0.7521370781792535,
+    "max_feedback_delta_all_arm_joints_rad": 0.023776531219482422,
+    "max_state_receive_age_ms": 8.044298999948296,
+    "max_command_receive_age_ms": 27.56009500012624,
+    "nonzero_elbow_error_samples": 0,
+    "interpretation": [
+      "Motion began during the elbow trajectory, not the initial gain handover.",
+      "Elbow moved in commanded direction and partially returned, with residual offset.",
+      "Behavior consistent with stiction/low-speed hysteresis; root cause and physical torque calibration unverified.",
+      "Do not treat peak displacement / commanded amplitude as general tracking gain or bandwidth."
+    ],
+    "next_check": "Repeat the same 0.02rad motion with longer settling/hold, same MC gains, before changing amplitude or PD."
+  },
+  "interpretation": [
+    "Small additional motion during the 3s peak hold; only partial recovery during the 5s baseline hold.",
+    "v4/v5 initial measured positions differ despite equal command baseline; do not attribute response difference solely to hold time.",
+    "End-window mean positions differ by only about 0.00006233rad, below one observed elbow position increment; this is consistent with similar final equilibrium but does not prove a repeatable friction model.",
+    "Velocity remains at -0.012210845947265625rad/s throughout this low-speed trial despite position reversal; unsuitable as sole low-speed motion detector.",
+    "Receive-age maxima increased to about 32ms state and 42ms MC command; passed 100ms guards but not evidence of guaranteed realtime.",
+    "No PD or amplitude increase justified by these two trials alone."
+  ],
+  "initial_measured_position_difference_v5_minus_v4_rad": 0.0017256736755371094,
+  "final_mean_position_difference_v5_minus_v4_rad": -6.233009637579556e-05
+}

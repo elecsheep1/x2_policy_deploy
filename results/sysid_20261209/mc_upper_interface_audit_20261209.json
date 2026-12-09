@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "hand_state": 1170,
+    "head_command": 574,
+    "mode": 58
+  },
+  "hand_command_ranges": {},
+  "upper_fields": {
+    "header": "aimdk_msgs/MessageHeader",
+    "source": "string",
+    "hand_sub_mode": "uint8",
+    "head_pos": "double[2]",
+    "arm_pos": "double[14]",
+    "hand_pos": "sequence<double>"
+  },
+  "hand_state": {
+    "left_type": 0,
+    "right_type": 0,
+    "left": [],
+    "right": []
+  },
+  "mode": {
+    "action": "JOINT_DEFAULT",
+    "status": 100,
+    "input_source": ""
+  },
+  "head_command": [
+    {
+      "name": "head_yaw_joint",
+      "position": 0
+    },
+    {
+      "name": "head_pitch_joint",
+      "position": 0
+    }
+  ],
+  "/mc/upper_body_command": {
+    "publishers": [],
+    "subscribers": [
+      "mc_ros2_node3382"
+    ]
+  },
+  "/aima/hal/joint/hand/command": {
+    "publishers": [
+      "mc_ros2_node3382"
+    ],
+    "subscribers": [
+      "x2_upper_interface_READ_ONLY_audit",
+      "hal_ethercat_x22605",
+      "soc0_drp_ros2_node2261"
+    ]
+  },
+  "hand_type_service": {
+    "service_available": true,
+    "left_type": 0,
+    "right_type": 0
+  },
+  "documentation": {
+    "upper_body": "https://x2-aimdk.agibot.com/zh-cn/latest/Interface/control_mod/upper_body_control.html",
+    "modes": "https://x2-aimdk.agibot.com/zh-cn/latest/Interface/control_mod/modeswitch.html",
+    "hands": "https://x2-aimdk.agibot.com/zh-cn/latest/Interface/control_mod/endeffector.html"
+  },
+  "scope": {
+    "motion_commands_sent": 0,
+    "mode_switches": 0,
+    "official_sdk_modified": false
+  },
+  "conclusion": {
+    "upper_body_interface_present": true,
+    "documented_mode_sequence": [
+      "STAND_DEFAULT",
+      "UPPERBODY_REMOTE_SPLIT"
+    ],
+    "arm_only_hand_mode_zero_verified": false,
+    "hand_target_preservation_verified": false,
+    "next_test": "operator-controlled mode transition, no upper-body commands"
+  }
+}

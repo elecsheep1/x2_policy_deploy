@@ -1,0 +1,287 @@
+{
+  "command_messages": 1237,
+  "state_messages": 1222,
+  "mode": [
+    "STAND_DEFAULT"
+  ],
+  "feedforward_effort_range_by_joint": {
+    "left_shoulder_pitch_joint": [
+      0,
+      0
+    ],
+    "left_shoulder_roll_joint": [
+      0,
+      0
+    ],
+    "left_shoulder_yaw_joint": [
+      0,
+      0
+    ],
+    "left_elbow_joint": [
+      0,
+      0
+    ],
+    "left_wrist_yaw_joint": [
+      0,
+      0
+    ],
+    "left_wrist_pitch_joint": [
+      0,
+      0
+    ],
+    "left_wrist_roll_joint": [
+      0,
+      0
+    ],
+    "right_shoulder_pitch_joint": [
+      0,
+      0
+    ],
+    "right_shoulder_roll_joint": [
+      0,
+      0
+    ],
+    "right_shoulder_yaw_joint": [
+      0,
+      0
+    ],
+    "right_elbow_joint": [
+      0,
+      0
+    ],
+    "right_wrist_yaw_joint": [
+      0,
+      0
+    ],
+    "right_wrist_pitch_joint": [
+      0,
+      0
+    ],
+    "right_wrist_roll_joint": [
+      0,
+      0
+    ]
+  },
+  "last_command": [
+    {
+      "name": "left_shoulder_pitch_joint",
+      "position": 0.4000000059604645,
+      "velocity": 0,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    },
+    {
+      "name": "left_shoulder_roll_joint",
+      "position": -9.584579085088488e-18,
+      "velocity": -5.551115123125783e-17,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    },
+    {
+      "name": "left_shoulder_yaw_joint",
+      "position": 1.2390498516944955e-18,
+      "velocity": 0,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    },
+    {
+      "name": "left_elbow_joint",
+      "position": -1.2000000476837158,
+      "velocity": 0,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    },
+    {
+      "name": "left_wrist_yaw_joint",
+      "position": 4.428405673066727e-18,
+      "velocity": -1.3877787807814457e-16,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    },
+    {
+      "name": "left_wrist_pitch_joint",
+      "position": 3.922844722341927e-18,
+      "velocity": 0,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    },
+    {
+      "name": "left_wrist_roll_joint",
+      "position": 1.1020324867467638e-17,
+      "velocity": 0,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    },
+    {
+      "name": "right_shoulder_pitch_joint",
+      "position": 0.4000000059604644,
+      "velocity": -1.1102230246251565e-16,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    },
+    {
+      "name": "right_shoulder_roll_joint",
+      "position": 7.430497992872782e-18,
+      "velocity": 1.1102230246251565e-16,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    },
+    {
+      "name": "right_shoulder_yaw_joint",
+      "position": 2.461899950142803e-18,
+      "velocity": 6.938893903907228e-17,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    },
+    {
+      "name": "right_elbow_joint",
+      "position": -1.2000000476837158,
+      "velocity": 0,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    },
+    {
+      "name": "right_wrist_yaw_joint",
+      "position": -3.1739274361677947e-18,
+      "velocity": 0,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    },
+    {
+      "name": "right_wrist_pitch_joint",
+      "position": -4.987284365930963e-20,
+      "velocity": 0,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    },
+    {
+      "name": "right_wrist_roll_joint",
+      "position": -1.1020324867467638e-17,
+      "velocity": 0,
+      "effort": 0,
+      "kp": 40,
+      "kd": 2
+    }
+  ],
+  "last_state": [
+    {
+      "name": "left_shoulder_pitch_joint",
+      "position": 0.3563575744628906,
+      "velocity": -0.012210845947265625,
+      "effort": 1.626373291015625,
+      "error_code": 0
+    },
+    {
+      "name": "left_shoulder_roll_joint",
+      "position": -0.03154182434082031,
+      "velocity": -0.012210845947265625,
+      "effort": 1.098907470703125,
+      "error_code": 0
+    },
+    {
+      "name": "left_shoulder_yaw_joint",
+      "position": -0.01064157485961914,
+      "velocity": 0.012210845947265625,
+      "effort": 0.5714263916015625,
+      "error_code": 0
+    },
+    {
+      "name": "left_elbow_joint",
+      "position": -1.178368091583252,
+      "velocity": -0.012210845947265625,
+      "effort": -0.9230804443359375,
+      "error_code": 0
+    },
+    {
+      "name": "left_wrist_yaw_joint",
+      "position": -0.0020132064819335938,
+      "velocity": 0.012210845947265625,
+      "effort": 0.21978759765625,
+      "error_code": 0
+    },
+    {
+      "name": "left_wrist_pitch_joint",
+      "position": 0.002899169921875,
+      "velocity": -0.0073261260986328125,
+      "effort": -0.15872955322265625,
+      "error_code": 0
+    },
+    {
+      "name": "left_wrist_roll_joint",
+      "position": -0.001983642578125,
+      "velocity": -0.0073261260986328125,
+      "effort": 0.012210845947265625,
+      "error_code": 0
+    },
+    {
+      "name": "right_shoulder_pitch_joint",
+      "position": 0.3576998710632324,
+      "velocity": 0.012210845947265625,
+      "effort": 1.8022003173828125,
+      "error_code": 0
+    },
+    {
+      "name": "right_shoulder_roll_joint",
+      "position": 0.02847433090209961,
+      "velocity": -0.012210845947265625,
+      "effort": -1.27471923828125,
+      "error_code": 0
+    },
+    {
+      "name": "right_shoulder_yaw_joint",
+      "position": 0.013901233673095703,
+      "velocity": 0.012210845947265625,
+      "effort": -0.395599365234375,
+      "error_code": 0
+    },
+    {
+      "name": "right_elbow_joint",
+      "position": -1.1695475578308105,
+      "velocity": 0.012210845947265625,
+      "effort": -1.098907470703125,
+      "error_code": 0
+    },
+    {
+      "name": "right_wrist_yaw_joint",
+      "position": 0.004506111145019531,
+      "velocity": 0.012210845947265625,
+      "effort": -0.0439605712890625,
+      "error_code": 0
+    },
+    {
+      "name": "right_wrist_pitch_joint",
+      "position": 0.004119873046875,
+      "velocity": 0.0073261260986328125,
+      "effort": -0.13431167602539062,
+      "error_code": 0
+    },
+    {
+      "name": "right_wrist_roll_joint",
+      "position": 0.002288818359375,
+      "velocity": -0.0073261260986328125,
+      "effort": -0.13431167602539062,
+      "error_code": 0
+    }
+  ],
+  "implementation_evidence": {
+    "runner_sha256": "5e8f6e0b812df3ddba89689b6c20443bec8a7ed036e46503886e47073a89d10f",
+    "function": "UpperBodyExternalController::WriteArmsFromCommand",
+    "address": "0x31150",
+    "operation": "stp xzr,xzr,[x20,#40]: zero velocity and effort; position at +32, kp/kd at +56/+64",
+    "scope": "Upper-body runner output, not evidence about drive-internal compensation."
+  },
+  "conclusion": "Current SD arm command feedforward effort is zero for all 14 joints. Upper runner static output also zeroes effort; no evidence of explicit gravity feedforward at these layers. This does not prove absence of drive-internal compensation."
+}

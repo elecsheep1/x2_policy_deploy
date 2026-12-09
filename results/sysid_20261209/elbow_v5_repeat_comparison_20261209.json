@@ -1,0 +1,115 @@
+{
+  "previous": {
+    "capture": "elbow_small_v5_20261209_202659",
+    "rows": 951,
+    "stages": {
+      "baseline": {
+        "left_elbow_position": -1.1812443733215332,
+        "mc_left_elbow_target": -1.2000000476837156,
+        "left_elbow_effort": -0.852550296993046,
+        "left_elbow_velocity": -0.012210845947265625
+      },
+      "peak_start": {
+        "left_elbow_position": -1.185654640197754,
+        "mc_left_elbow_target": -1.2200000476837156,
+        "left_elbow_effort": -1.4681304931640624,
+        "left_elbow_velocity": -0.012210845947265625
+      },
+      "peak_end": {
+        "left_elbow_position": -1.1858463287353516,
+        "mc_left_elbow_target": -1.2200000476837156,
+        "left_elbow_effort": -1.4821978759765626,
+        "left_elbow_velocity": -0.012210845947265625
+      },
+      "return_start": {
+        "left_elbow_position": -1.1845040321350098,
+        "mc_left_elbow_target": -1.2000000476837156,
+        "left_elbow_effort": -0.7331884765625,
+        "left_elbow_velocity": -0.012210845947265625
+      },
+      "return_end": {
+        "left_elbow_position": -1.1842522060169893,
+        "mc_left_elbow_target": -1.2000000476837156,
+        "left_elbow_effort": -0.7507007075291053,
+        "left_elbow_velocity": -0.012210845947265625
+      }
+    },
+    "first_position_step": {
+      "elapsed_s": 5.109231340999941,
+      "mc_left_elbow_target": -1.210818246973078,
+      "left_elbow_position": -1.1814360618591309,
+      "left_elbow_effort": -1.27471923828125
+    },
+    "max_excursion_rad": 0.004793643951416016,
+    "peak_change_rad": -0.004601955413818359,
+    "final_residual_rad": -0.003007832695456125,
+    "peak_hold_creep_rad": -0.00019168853759765625,
+    "final_hold_recovery_rad": 0.0002518261180204373,
+    "min_position_time_s": 10.72741374899988,
+    "max_state_age_ms": 31.555794999803766,
+    "max_mc_command_age_ms": 41.52444400006061,
+    "max_loop_gap_ms": 41.735939999853144,
+    "nonzero_error_samples": 0,
+    "max_any_arm_change_rad": 0.004793643951416016
+  },
+  "repeat": {
+    "capture": "elbow_v5_repeat_20261209_203105",
+    "rows": 951,
+    "stages": {
+      "baseline": {
+        "left_elbow_position": -1.1814360618591309,
+        "mc_left_elbow_target": -1.2000000476837158,
+        "left_elbow_effort": -0.8586049397786458,
+        "left_elbow_velocity": -0.012210845947265625
+      },
+      "peak_start": {
+        "left_elbow_position": -1.186375389099121,
+        "mc_left_elbow_target": -1.2200000476837158,
+        "left_elbow_effort": -1.450546875,
+        "left_elbow_velocity": -0.012210845947265625
+      },
+      "peak_end": {
+        "left_elbow_position": -1.1869964599609375,
+        "mc_left_elbow_target": -1.2200000476837158,
+        "left_elbow_effort": -1.4435137939453124,
+        "left_elbow_velocity": -0.012210845947265625
+      },
+      "return_start": {
+        "left_elbow_position": -1.1849947547912598,
+        "mc_left_elbow_target": -1.2000000476837158,
+        "left_elbow_effort": -0.7226397705078125,
+        "left_elbow_velocity": -0.012210845947265625
+      },
+      "return_end": {
+        "left_elbow_position": -1.184646858888514,
+        "mc_left_elbow_target": -1.2000000476837158,
+        "left_elbow_effort": -0.7334642597273284,
+        "left_elbow_velocity": -0.012210845947265625
+      }
+    },
+    "first_position_step": {
+      "elapsed_s": 5.161039964000338,
+      "mc_left_elbow_target": -1.2113214846389395,
+      "left_elbow_position": -1.1816277503967285,
+      "left_elbow_effort": -1.27471923828125
+    },
+    "max_excursion_rad": 0.005560398101806641,
+    "peak_change_rad": -0.005560398101806641,
+    "final_residual_rad": -0.0032107970293830945,
+    "peak_hold_creep_rad": -0.0006210708618163974,
+    "final_hold_recovery_rad": 0.000347895902745865,
+    "min_position_time_s": 9.041040408000299,
+    "max_state_age_ms": 7.058441000026505,
+    "max_mc_command_age_ms": 32.43298999996114,
+    "max_loop_gap_ms": 32.618741000078444,
+    "nonzero_error_samples": 0,
+    "max_any_arm_change_rad": 0.005560398101806641
+  },
+  "repeat_archive_sha256": "6ce90f3b6765d6c75d82e8b274f2df17f7f0cd221cbd1a872982f69af845d721",
+  "comparison": {
+    "baseline_difference_rad": -0.00019168853759765625,
+    "peak_change_difference_rad": -0.0009584426879882812,
+    "final_residual_difference_rad": -0.00020296433392696933,
+    "first_step_time_difference_s": 0.05180862300039735
+  }
+}
