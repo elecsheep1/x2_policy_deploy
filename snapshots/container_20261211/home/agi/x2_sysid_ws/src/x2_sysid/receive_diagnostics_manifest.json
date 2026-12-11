@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-09",
+  "scope": "custom x2_sysid source only; no SDK files",
+  "robot_deployed": false,
+  "validation": [
+    "Humble RelWithDebInfo build passed",
+    "standalone depth100 passed",
+    "combined depth100/depth1 passed",
+    "injected state timeout: proc snapshot and GDB backtrace observed",
+    "zero command publishers/messages in diagnostic cases",
+    "diagnostic/depth active-control guards passed",
+    "existing mock integration passed"
+  ],
+  "files": {
+    "CMakeLists.txt": "32f400c02881d0673ccc52b4f7cc4fc956ca749c0f5a185ceaa8069ea9ee2d4d",
+    "README.md": "8340688dec6df9eeeb3956ad694c6f3a9791e6deab80806bd5248cb5f7fef494",
+    "src/joint_probe.cpp": "425f231510a67542f3976cd99c35c2c32b7a87a79ece0d3b801400d851416d2c",
+    "scripts/diagnose_receive.py": "9b36a76c7ade32303aced655347b9d4f2b40dc3444952dff03fbf57ca1fedbd7",
+    "tests/test_receive_diag.py": "90e66f967af4fb2d288589a42418dcf13eadd0810f0f4d4411fc45d76fb5a7f6",
+    "config/arm_v140_mc_preview_only.yaml": "d71407e2e34c261f071d5e8c2d651597e5fa2b83fa04f6baf5b77e8a6ec566eb"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "mode": "identify",
+  "selected": [
+    4
+  ],
+  "profiles": {
+    "4": {
+      "kp": 60.0,
+      "kd": 2.0,
+      "profile": "static",
+      "amplitude": 0.01,
+      "direction": "both",
+      "ramp_time": 3.0,
+      "hold_time": 2.0,
+      "settle_time": 2.0,
+      "repeats": 1.0
+    }
+  },
+  "support": "fully_weight_bearing_hoist",
+  "pd_joint_index": 4,
+  "pd_settings": {
+    "test_kp": 60.0,
+    "test_kd": 2.0,
+    "offset_rad": 0.02
+  }
+}

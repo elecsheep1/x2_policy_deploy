@@ -1,0 +1,854 @@
+{
+  "session": "backups/container_20261211_full/x2_migration_export_20261211/expanded/home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959",
+  "count": 13,
+  "error_convention": "q_measured - q_command",
+  "static_window": "last 2 seconds of baseline_settle, at test PD before chirp; finite-window hold error, not proven equilibrium",
+  "inertia_conclusion": "Not identified: uncalibrated effort, gravity/friction/coupling unknown, narrow low-frequency closed-loop data; derivative regression coefficients are diagnostic only.",
+  "joints": [
+    {
+      "trial": "trial_001",
+      "joint_index": 9,
+      "joint": "right_shoulder_roll_joint",
+      "kp": 50.0,
+      "kd": 3.0,
+      "hold_error_q_minus_target_rad": 0.03475646972656249,
+      "hold_error_deg": 1.991399026106245,
+      "hold_position_range_rad": 0.0,
+      "hold_drift_rad_s": 7.672089368890688e-18,
+      "hold_effort_mean": -1.8748185530952786,
+      "chirp_position_range_rad": 0.020708560943603516,
+      "chirp_net_drift_rad": -0.009395599365234375,
+      "chirp_rmse_rad": 0.03055009147231897,
+      "max_receive_age_ms": 8.348174000275321,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.020708560943603516,
+          "target_peak_to_peak": 0.03999839267293947,
+          "net_drift": 0.00019168853759765625,
+          "up_steps": 47,
+          "down_steps": 38
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "right_shoulder_yaw_joint",
+          0.009203910827636719
+        ],
+        [
+          "left_wrist_pitch_joint",
+          0.0042724609375
+        ],
+        [
+          "right_wrist_roll_joint",
+          0.003662109375
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 0.8368360908385196,
+          "acceleration_rms": 0.08169400818041624,
+          "normalized_condition_number": 2.19002606823082,
+          "regression_r2": 0.5722390452734007
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 2.9795508024734882,
+          "acceleration_rms": 0.03575650826009457,
+          "normalized_condition_number": 2.505595370626364,
+          "regression_r2": 0.6814833774476883
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 5.749250387875986,
+          "acceleration_rms": 0.022236705603680084,
+          "normalized_condition_number": 2.7553523978745202,
+          "regression_r2": 0.7637480917708241
+        }
+      ],
+      "inertia_identified": false
+    },
+    {
+      "trial": "trial_002",
+      "joint_index": 15,
+      "joint": "left_hip_pitch_joint",
+      "kp": 120.0,
+      "kd": 5.0,
+      "hold_error_q_minus_target_rad": -0.033747196197509766,
+      "hold_error_deg": -1.9335719125172497,
+      "hold_position_range_rad": 0.0,
+      "hold_drift_rad_s": 6.927998258173778e-17,
+      "hold_effort_mean": 3.8868383853993516,
+      "chirp_position_range_rad": 0.025310039520263672,
+      "chirp_net_drift_rad": 0.00728607177734375,
+      "chirp_rmse_rad": 0.029306976334824392,
+      "max_receive_age_ms": 6.208738000168523,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.025118350982666016,
+          "target_peak_to_peak": 0.03999920723272696,
+          "net_drift": -0.0017256736755371094,
+          "up_steps": 52,
+          "down_steps": 57
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "left_wrist_roll_joint",
+          0.0042724609375
+        ],
+        [
+          "right_wrist_pitch_joint",
+          0.00396728515625
+        ],
+        [
+          "right_wrist_roll_joint",
+          0.00396728515625
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 1.9166119585029902,
+          "acceleration_rms": 0.08255887412950223,
+          "normalized_condition_number": 2.209405049555325,
+          "regression_r2": 0.7693771923364838
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 5.80833766881207,
+          "acceleration_rms": 0.037275011397209894,
+          "normalized_condition_number": 2.4921823774660976,
+          "regression_r2": 0.8484156403291262
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 8.694010695870599,
+          "acceleration_rms": 0.023681260784531595,
+          "normalized_condition_number": 3.2344417702353114,
+          "regression_r2": 0.8972875873745906
+        }
+      ],
+      "inertia_identified": false
+    },
+    {
+      "trial": "trial_003",
+      "joint_index": 16,
+      "joint": "left_hip_roll_joint",
+      "kp": 100.0,
+      "kd": 4.0,
+      "hold_error_q_minus_target_rad": 0.003643035888671875,
+      "hold_error_deg": 0.20873058103558967,
+      "hold_position_range_rad": 0.0,
+      "hold_drift_rad_s": -4.954646823010674e-18,
+      "hold_effort_mean": -0.5149799547697368,
+      "chirp_position_range_rad": 0.0260772705078125,
+      "chirp_net_drift_rad": 0.000766754150390625,
+      "chirp_rmse_rad": 0.007834874252388092,
+      "max_receive_age_ms": 9.214213999257481,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.025118350982666016,
+          "target_peak_to_peak": 0.039998365055525356,
+          "net_drift": -0.0003833770751953125,
+          "up_steps": 58,
+          "down_steps": 56
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "right_wrist_roll_joint",
+          0.00396728515625
+        ],
+        [
+          "left_wrist_pitch_joint",
+          0.003662109375
+        ],
+        [
+          "right_wrist_pitch_joint",
+          0.00335693359375
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 2.0995306074299678,
+          "acceleration_rms": 0.0700261903677395,
+          "normalized_condition_number": 2.26222271720109,
+          "regression_r2": 0.7690957664937025
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 4.2382600487463185,
+          "acceleration_rms": 0.041655104253265976,
+          "normalized_condition_number": 2.398462642820262,
+          "regression_r2": 0.810139466044681
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 9.113638517203558,
+          "acceleration_rms": 0.024322410259983458,
+          "normalized_condition_number": 2.87856510057957,
+          "regression_r2": 0.874593403725253
+        }
+      ],
+      "inertia_identified": false
+    },
+    {
+      "trial": "trial_004",
+      "joint_index": 17,
+      "joint": "left_hip_yaw_joint",
+      "kp": 100.0,
+      "kd": 4.0,
+      "hold_error_q_minus_target_rad": 9.380502903715093e-05,
+      "hold_error_deg": 0.005374632260930884,
+      "hold_position_range_rad": 0.00019168853759765625,
+      "hold_drift_rad_s": 0.00014247185583770723,
+      "hold_effort_mean": 0.1412230146692154,
+      "chirp_position_range_rad": 0.02224254608154297,
+      "chirp_net_drift_rad": -0.0009589195251464844,
+      "chirp_rmse_rad": 0.007091391509128275,
+      "max_receive_age_ms": 8.129253999868524,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.02224254608154297,
+          "target_peak_to_peak": 0.03999877326307341,
+          "net_drift": -0.00019168853759765625,
+          "up_steps": 51,
+          "down_steps": 48
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "right_wrist_pitch_joint",
+          0.0048828125
+        ],
+        [
+          "left_wrist_pitch_joint",
+          0.00396728515625
+        ],
+        [
+          "left_wrist_roll_joint",
+          0.003662109375
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 1.4432940084002193,
+          "acceleration_rms": 0.08354926575506733,
+          "normalized_condition_number": 2.155954473377001,
+          "regression_r2": 0.7230448244187635
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 3.8102046763017756,
+          "acceleration_rms": 0.03648611170913614,
+          "normalized_condition_number": 2.319256250419085,
+          "regression_r2": 0.8129904327655525
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 8.785984342861477,
+          "acceleration_rms": 0.02093883015024952,
+          "normalized_condition_number": 2.9080276378367316,
+          "regression_r2": 0.8427611099500808
+        }
+      ],
+      "inertia_identified": false
+    },
+    {
+      "trial": "trial_005",
+      "joint_index": 18,
+      "joint": "left_knee_joint",
+      "kp": 150.0,
+      "kd": 5.0,
+      "hold_error_q_minus_target_rad": -0.004410743713378906,
+      "hold_error_deg": -0.2527169992904718,
+      "hold_position_range_rad": 0.0,
+      "hold_drift_rad_s": -9.973168952708088e-18,
+      "hold_effort_mean": 0.49116184400475543,
+      "chirp_position_range_rad": 0.025693893432617188,
+      "chirp_net_drift_rad": -0.0011501312255859375,
+      "chirp_rmse_rad": 0.009052364091839064,
+      "max_receive_age_ms": 5.343278999134782,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.025693893432617188,
+          "target_peak_to_peak": 0.03999820374867278,
+          "net_drift": -0.00019168853759765625,
+          "up_steps": 61,
+          "down_steps": 65
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "left_wrist_pitch_joint",
+          0.00396728515625
+        ],
+        [
+          "right_wrist_pitch_joint",
+          0.00396728515625
+        ],
+        [
+          "right_wrist_roll_joint",
+          0.003662109375
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 2.2633398096803585,
+          "acceleration_rms": 0.07772240220529987,
+          "normalized_condition_number": 2.2321502829695743,
+          "regression_r2": 0.785935919407397
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 6.887080069193377,
+          "acceleration_rms": 0.03718025964289072,
+          "normalized_condition_number": 2.461943615615968,
+          "regression_r2": 0.862636096677244
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 12.902291033307455,
+          "acceleration_rms": 0.02409298333303217,
+          "normalized_condition_number": 3.191557763959294,
+          "regression_r2": 0.9203577114595807
+        }
+      ],
+      "inertia_identified": false
+    },
+    {
+      "trial": "trial_006",
+      "joint_index": 19,
+      "joint": "left_ankle_pitch_joint",
+      "kp": 40.0,
+      "kd": 2.0,
+      "hold_error_q_minus_target_rad": 0.002109050750732422,
+      "hold_error_deg": 0.12083970679586559,
+      "hold_position_range_rad": 0.0,
+      "hold_drift_rad_s": 5.006729778958007e-18,
+      "hold_effort_mean": 0.03712192111545139,
+      "chirp_position_range_rad": 0.01764059066772461,
+      "chirp_net_drift_rad": 0.004218578338623047,
+      "chirp_rmse_rad": 0.01132801957987001,
+      "max_receive_age_ms": 7.091390999448777,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.01764059066772461,
+          "target_peak_to_peak": 0.039999634348851586,
+          "net_drift": -0.00019168853759765625,
+          "up_steps": 43,
+          "down_steps": 38
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "left_wrist_roll_joint",
+          0.0042724609375
+        ],
+        [
+          "left_wrist_pitch_joint",
+          0.00396728515625
+        ],
+        [
+          "right_wrist_roll_joint",
+          0.003662109375
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 0.8115902896733632,
+          "acceleration_rms": 0.08240279783325818,
+          "normalized_condition_number": 1.8845931609112778,
+          "regression_r2": 0.6388974268412434
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 2.322655725038523,
+          "acceleration_rms": 0.042125961253017805,
+          "normalized_condition_number": 1.936645799572258,
+          "regression_r2": 0.6959782388080283
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 4.945190866109672,
+          "acceleration_rms": 0.02432331926189749,
+          "normalized_condition_number": 2.3412551325047573,
+          "regression_r2": 0.7310603912416862
+        }
+      ],
+      "inertia_identified": false
+    },
+    {
+      "trial": "trial_007",
+      "joint_index": 20,
+      "joint": "left_ankle_roll_joint",
+      "kp": 40.0,
+      "kd": 2.0,
+      "hold_error_q_minus_target_rad": 0.0,
+      "hold_error_deg": 0.0,
+      "hold_position_range_rad": 0.0,
+      "hold_drift_rad_s": -6.254389875459432e-19,
+      "hold_effort_mean": 0.12714180895077284,
+      "chirp_position_range_rad": 0.031062602996826172,
+      "chirp_net_drift_rad": 0.0032596588134765625,
+      "chirp_rmse_rad": 0.005143683244313769,
+      "max_receive_age_ms": 6.095493000429997,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.030870914459228516,
+          "target_peak_to_peak": 0.03999777184438573,
+          "net_drift": -0.0007672309875488281,
+          "up_steps": 75,
+          "down_steps": 71
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "right_wrist_pitch_joint",
+          0.00396728515625
+        ],
+        [
+          "right_wrist_roll_joint",
+          0.003662109375
+        ],
+        [
+          "left_wrist_pitch_joint",
+          0.00335693359375
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 0.838288743647491,
+          "acceleration_rms": 0.04631271808584791,
+          "normalized_condition_number": 2.6947613029300155,
+          "regression_r2": 0.8195221295327249
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 1.7358079889661204,
+          "acceleration_rms": 0.03020677035138908,
+          "normalized_condition_number": 3.541203487795945,
+          "regression_r2": 0.8605473137938825
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 2.66566380680308,
+          "acceleration_rms": 0.024673286865077592,
+          "normalized_condition_number": 4.2993917448868135,
+          "regression_r2": 0.8851804840169537
+        }
+      ],
+      "inertia_identified": false
+    },
+    {
+      "trial": "trial_008",
+      "joint_index": 21,
+      "joint": "right_hip_pitch_joint",
+      "kp": 120.0,
+      "kd": 5.0,
+      "hold_error_q_minus_target_rad": -0.02952861785888672,
+      "hold_error_deg": -1.6918651781688385,
+      "hold_position_range_rad": 0.0,
+      "hold_drift_rad_s": 3.93829222696903e-17,
+      "hold_effort_mean": 3.712203015779194,
+      "chirp_position_range_rad": 0.02415943145751953,
+      "chirp_net_drift_rad": 0.004218101501464844,
+      "chirp_rmse_rad": 0.028401498286158646,
+      "max_receive_age_ms": 5.3574539997498505,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.023584365844726562,
+          "target_peak_to_peak": 0.03999952410074453,
+          "net_drift": -0.0009584426879882812,
+          "up_steps": 51,
+          "down_steps": 58
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "left_wrist_roll_joint",
+          0.0042724609375
+        ],
+        [
+          "right_wrist_pitch_joint",
+          0.0042724609375
+        ],
+        [
+          "right_wrist_roll_joint",
+          0.0042724609375
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 2.1741167538297157,
+          "acceleration_rms": 0.07571549779994835,
+          "normalized_condition_number": 2.2125562085969315,
+          "regression_r2": 0.797345156304578
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 5.565928335272094,
+          "acceleration_rms": 0.03675775749396304,
+          "normalized_condition_number": 2.4512078289891,
+          "regression_r2": 0.8246391159829671
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 13.563498267789742,
+          "acceleration_rms": 0.021091780609824327,
+          "normalized_condition_number": 3.391193309109737,
+          "regression_r2": 0.8517181550194866
+        }
+      ],
+      "inertia_identified": false
+    },
+    {
+      "trial": "trial_009",
+      "joint_index": 22,
+      "joint": "right_hip_roll_joint",
+      "kp": 100.0,
+      "kd": 4.0,
+      "hold_error_q_minus_target_rad": 0.009778976440429688,
+      "hold_error_deg": 0.5602940779944859,
+      "hold_position_range_rad": 0.0,
+      "hold_drift_rad_s": -4.933902834836012e-18,
+      "hold_effort_mean": -1.118334318462171,
+      "chirp_position_range_rad": 0.023968219757080078,
+      "chirp_net_drift_rad": -0.00287628173828125,
+      "chirp_rmse_rad": 0.009056347268009838,
+      "max_receive_age_ms": 7.820124999852851,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.023776531219482422,
+          "target_peak_to_peak": 0.03999661010468333,
+          "net_drift": -0.0009589195251464844,
+          "up_steps": 61,
+          "down_steps": 56
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "left_wrist_pitch_joint",
+          0.00457763671875
+        ],
+        [
+          "right_wrist_roll_joint",
+          0.0042724609375
+        ],
+        [
+          "left_wrist_roll_joint",
+          0.00335693359375
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 1.8745384205478277,
+          "acceleration_rms": 0.06022833417453891,
+          "normalized_condition_number": 2.452729904566435,
+          "regression_r2": 0.8120303751516136
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 4.784548997224793,
+          "acceleration_rms": 0.03393345637905342,
+          "normalized_condition_number": 2.6176257477198575,
+          "regression_r2": 0.8466469813939904
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 10.015898687634067,
+          "acceleration_rms": 0.021014981591006572,
+          "normalized_condition_number": 3.4591096399285033,
+          "regression_r2": 0.8927973174646524
+        }
+      ],
+      "inertia_identified": false
+    },
+    {
+      "trial": "trial_010",
+      "joint_index": 23,
+      "joint": "right_hip_yaw_joint",
+      "kp": 100.0,
+      "kd": 4.0,
+      "hold_error_q_minus_target_rad": -0.0003833770751953125,
+      "hold_error_deg": -0.021965888370761008,
+      "hold_position_range_rad": 0.0,
+      "hold_drift_rad_s": -3.91997897892245e-18,
+      "hold_effort_mean": 0.1743460665927844,
+      "chirp_position_range_rad": 0.027994632720947266,
+      "chirp_net_drift_rad": -0.00019216537475585938,
+      "chirp_rmse_rad": 0.0060938625406311234,
+      "max_receive_age_ms": 6.123653999566159,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.027994632720947266,
+          "target_peak_to_peak": 0.03999978056165353,
+          "net_drift": -0.002109050750732422,
+          "up_steps": 53,
+          "down_steps": 59
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "left_wrist_pitch_joint",
+          0.003662109375
+        ],
+        [
+          "left_wrist_roll_joint",
+          0.003662109375
+        ],
+        [
+          "right_wrist_roll_joint",
+          0.003662109375
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 1.297618715891483,
+          "acceleration_rms": 0.10249734176778835,
+          "normalized_condition_number": 2.1139707609841447,
+          "regression_r2": 0.6925415051290389
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 3.1406189346686157,
+          "acceleration_rms": 0.04564342043117328,
+          "normalized_condition_number": 2.50643452477583,
+          "regression_r2": 0.729316792367144
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 6.334632520109155,
+          "acceleration_rms": 0.025829615142149112,
+          "normalized_condition_number": 3.2202865456639542,
+          "regression_r2": 0.7891945693282191
+        }
+      ],
+      "inertia_identified": false
+    },
+    {
+      "trial": "trial_011",
+      "joint_index": 24,
+      "joint": "right_knee_joint",
+      "kp": 150.0,
+      "kd": 5.0,
+      "hold_error_q_minus_target_rad": -0.00862884521484375,
+      "hold_error_deg": -0.494396412882203,
+      "hold_position_range_rad": 0.0,
+      "hold_drift_rad_s": 9.955467143776026e-18,
+      "hold_effort_mean": 1.5029241683635306,
+      "chirp_position_range_rad": 0.02991199493408203,
+      "chirp_net_drift_rad": 0.000766754150390625,
+      "chirp_rmse_rad": 0.008220244913092829,
+      "max_receive_age_ms": 7.965087000229687,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.029720306396484375,
+          "target_peak_to_peak": 0.039999691232495804,
+          "net_drift": -0.0005750656127929688,
+          "up_steps": 67,
+          "down_steps": 59
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "left_wrist_roll_joint",
+          0.003662109375
+        ],
+        [
+          "right_wrist_roll_joint",
+          0.003662109375
+        ],
+        [
+          "left_wrist_pitch_joint",
+          0.00335693359375
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 1.342104389305587,
+          "acceleration_rms": 0.08597212559884895,
+          "normalized_condition_number": 2.477008445123456,
+          "regression_r2": 0.8199713225330356
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 4.603493876914816,
+          "acceleration_rms": 0.03342819270921649,
+          "normalized_condition_number": 2.8984854037248926,
+          "regression_r2": 0.8861955445886132
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 3.7699829009346284,
+          "acceleration_rms": 0.02192400135774591,
+          "normalized_condition_number": 5.345709175452056,
+          "regression_r2": 0.9232523391605858
+        }
+      ],
+      "inertia_identified": false
+    },
+    {
+      "trial": "trial_012",
+      "joint_index": 25,
+      "joint": "right_ankle_pitch_joint",
+      "kp": 40.0,
+      "kd": 2.0,
+      "hold_error_q_minus_target_rad": 0.0015339851379394531,
+      "hold_error_deg": 0.08789087423972408,
+      "hold_position_range_rad": 0.0,
+      "hold_drift_rad_s": 1.5164193380121086e-17,
+      "hold_effort_mean": -0.17009303880774457,
+      "chirp_position_range_rad": 0.022242069244384766,
+      "chirp_net_drift_rad": 0.0030679702758789062,
+      "chirp_rmse_rad": 0.009481232839948377,
+      "max_receive_age_ms": 4.00787400030822,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.021858692169189453,
+          "target_peak_to_peak": 0.039998743075780066,
+          "net_drift": 0.00019168853759765625,
+          "up_steps": 47,
+          "down_steps": 46
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "left_wrist_pitch_joint",
+          0.00457763671875
+        ],
+        [
+          "right_wrist_pitch_joint",
+          0.00396728515625
+        ],
+        [
+          "right_wrist_roll_joint",
+          0.00396728515625
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 0.39328912110093517,
+          "acceleration_rms": 0.10069607559482831,
+          "normalized_condition_number": 2.080679816805299,
+          "regression_r2": 0.6510333537417321
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 1.5486089357531412,
+          "acceleration_rms": 0.03589246357324758,
+          "normalized_condition_number": 2.4476299330706612,
+          "regression_r2": 0.7674436049948249
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 3.1255131920785755,
+          "acceleration_rms": 0.019920830648786112,
+          "normalized_condition_number": 2.7778248904294864,
+          "regression_r2": 0.8465404956151739
+        }
+      ],
+      "inertia_identified": false
+    },
+    {
+      "trial": "trial_013",
+      "joint_index": 26,
+      "joint": "right_ankle_roll_joint",
+      "kp": 40.0,
+      "kd": 2.0,
+      "hold_error_q_minus_target_rad": 0.00019168853759765625,
+      "hold_error_deg": 0.010982944185380504,
+      "hold_position_range_rad": 0.0,
+      "hold_drift_rad_s": 5.153474067534102e-18,
+      "hold_effort_mean": 0.1238751844926314,
+      "chirp_position_range_rad": 0.031062602996826172,
+      "chirp_net_drift_rad": 0.0011506080627441406,
+      "chirp_rmse_rad": 0.005967994094510719,
+      "max_receive_age_ms": 6.7826200001945836,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.03067922592163086,
+          "target_peak_to_peak": 0.03999953210327349,
+          "net_drift": -0.00019168853759765625,
+          "up_steps": 61,
+          "down_steps": 59
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "left_wrist_pitch_joint",
+          0.0042724609375
+        ],
+        [
+          "right_wrist_pitch_joint",
+          0.0042724609375
+        ],
+        [
+          "left_wrist_roll_joint",
+          0.003662109375
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 0.3036176990992492,
+          "acceleration_rms": 0.08944955639639579,
+          "normalized_condition_number": 2.630111358314149,
+          "regression_r2": 0.6779296039126821
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 1.1310363757115969,
+          "acceleration_rms": 0.03562791280028609,
+          "normalized_condition_number": 3.353948541397047,
+          "regression_r2": 0.7573624851570538
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 2.950413491122669,
+          "acceleration_rms": 0.02342600758614619,
+          "normalized_condition_number": 3.656017682705033,
+          "regression_r2": 0.835268899896112
+        }
+      ],
+      "inertia_identified": false
+    }
+  ]
+}

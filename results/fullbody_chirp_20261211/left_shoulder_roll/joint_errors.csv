@@ -1,0 +1,2 @@
+joint_index,joint,kp,kd,hold_error_q_minus_target_rad,hold_error_deg,hold_position_range_rad,hold_drift_rad_s,chirp_position_range_rad,chirp_net_drift_rad,chirp_rmse_rad,max_receive_age_ms
+2,left_shoulder_roll_joint,50.0,3.0,-0.02701440318938223,-1.5478112888163522,0.00019168853759765625,0.00013161250322653547,0.02185821533203125,0.004218578338623047,0.021742425500204027,7.809558999724686

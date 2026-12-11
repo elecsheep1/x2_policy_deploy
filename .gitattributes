@@ -1,3 +1,11 @@
 
 # Preserve original ROS CSV line endings and accept CRLF in whitespace checks
 results/sysid_20261209/**/*.csv -text whitespace=cr-at-eol
+
+# Preserve raw capture bytes and treat split archives as binary
+*.csv -text whitespace=cr-at-eol
+*.part[0-9]* -text -diff
+
+# Keep byte-exact captured and upstream source snapshots, including original spacing
+snapshots/container_20261211/** whitespace=-blank-at-eol
+tools/x2_pd_deploy/upstream_snapshot/** whitespace=-blank-at-eol

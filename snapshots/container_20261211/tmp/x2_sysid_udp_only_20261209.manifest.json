@@ -1,0 +1,12 @@
+{
+  "original": "/etc/ros_dds_configuration.xml",
+  "original_sha256": "6bd06d226e4c7a5e72caf9cc44613ab26a469940f286dd887d5a2b1d81af2a0b",
+  "profile_sha256": "83c33a8e659d9df4be8803a79a05cbb70cc6428ad46e7c3867177e4dd6206a14",
+  "removed_transport_ids": [
+    "SHM_transport"
+  ],
+  "remaining": [
+    "UDPv4_transport"
+  ],
+  "process_only": true
+}

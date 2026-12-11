@@ -27,3 +27,38 @@ __pycache__/
 
 # Full local snapshot is tracked remotely as verified size-limited parts
 /backups/container_20261209_full/container_custom_full.tar.gz
+
+# Expanded evidence remains local; verified numbered archives are committed
+/passive_20261208_155453/
+/preview_timing_20261208_213511/
+/reference/
+/results/configs/
+/results/identify_local_20261210_01/
+/results/keyboard_20261210_01/
+/results/keyboard_20261210_02/
+/results/keyboard_20261210_03/
+/results/keyboard_20261210_epoch_01/
+/results/keyboard_20261210_keep_gains_01/
+/results/keyboard_20261210_stamp_01/
+/results/keyboard_20261210_waist_01/
+/results/keyboard_20261210_waist_02/
+/results/keyboard_console_20261210_01/
+/results/locomujoco_real_audit_20261210/
+/results/official_fullbody_20261210_01/
+/results/pd_baseline_process_20261210_01/
+/results/pd_mujoco_ros_20261210_01/
+/results/pd_offline_20261210_01/
+/results/pd_process_checks_20261210_02/
+/results/pd_process_checks_20261210_baseline_regression/
+/results/pd_process_checks_20261210_sigkill/
+/results/sysid_summary_20261211/
+/results/upper_chirp_20261211_113112/
+/backups/local_evidence_20261211/local_evidence.tar.gz
+/backups/container_20261211_full/**/container_custom.tar.gz
+/backups/container_20261211_full/**/expanded/
+/backups/container_20261211_full/**/private_tokens.json
+**/token
+
+# Complete historical evidence is local-only; publish recent key trial archive instead
+/backups/container_20261211_full/**/*.part*
+/backups/local_evidence_20261211/*.part*

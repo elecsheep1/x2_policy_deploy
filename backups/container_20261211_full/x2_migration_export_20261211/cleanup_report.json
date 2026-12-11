@@ -1,0 +1,32 @@
+{
+  "archive_sha256": "f4c7900b288455b85711ca31a252f82ec9438bb32b242a414ebb99529d9725d3",
+  "removed_roots": [
+    "/home/agi/x2_keyboard_trial_20261210/data",
+    "/home/agi/x2_keyboard_trial_20261210/sweeps",
+    "/home/agi/x2_sysid_backups",
+    "/home/agi/x2_sysid_ws/data",
+    "/home/agi/x2_sysid_ws/log",
+    "/home/agi/x2_sysid_ws/build",
+    "/home/agi/x2_pd_lab_ws_20261210/log",
+    "/home/agi/x2_pd_lab_ws_20261210/build",
+    "/home/agi/x2_official_fullbody_ws_20261210/results",
+    "/home/agi/x2_official_fullbody_ws_20261210/log",
+    "/home/agi/x2_official_fullbody_ws_20261210/build",
+    "/tmp/x2_sysid_preview_diagnostics_20261208.tar.gz",
+    "/tmp/x2_sysid_receive_diagnostics_20261209.tar.gz",
+    "/tmp/x2_udp_diag_fxbf0_os",
+    "/tmp/x2_sysid_timing_diag_20261208.tar.gz",
+    "/tmp/x2_handoff_export_20261209",
+    "/tmp/x2_sysid_preview_mc_20261208.tar.gz",
+    "/tmp/x2_sysid_readonly_preview_20261208.tar.gz"
+  ],
+  "verified_files_before_removal": 1231,
+  "removed_regular_bytes": 3093067167,
+  "official_sdk_modified": false,
+  "retained": "Custom scripts, source, configuration, UDP profile, and installed test executables/dependencies; data/sweeps empty.",
+  "remaining_capture_files": [],
+  "broken_custom_symlinks": [],
+  "runtime_sources_compile": true,
+  "installed_executables_retained": true,
+  "data_directories_empty": true
+}

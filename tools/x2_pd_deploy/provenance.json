@@ -1,0 +1,71 @@
+{
+  "reference_chain": "X2 RL Deployment",
+  "manual": "https://x2-aimdk.agibot.com/zh-cn/latest/rl_contents.html",
+  "files": [
+    {
+      "source": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller/package.xml",
+      "snapshot": "tools/x2_pd_deploy/upstream_snapshot/package.xml",
+      "sha256": "5ab8844bad902ef4f827765915b9157fd185e1f00cd3b812a18a867a454b371f"
+    },
+    {
+      "source": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller/CMakeLists.txt",
+      "snapshot": "tools/x2_pd_deploy/upstream_snapshot/CMakeLists.txt",
+      "sha256": "5c3513824f94b13a765c85704d8ac343f63a6765a82342925644ff9e3c838bb6"
+    },
+    {
+      "source": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller/src/motion_control_node.cc",
+      "snapshot": "tools/x2_pd_deploy/upstream_snapshot/src/motion_control_node.cc",
+      "sha256": "1c90388c1a572974270584310a7c394ef7495223b0d4c7ed244e55ff64a1d746"
+    },
+    {
+      "source": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller/src/main.cc",
+      "snapshot": "tools/x2_pd_deploy/upstream_snapshot/src/main.cc",
+      "sha256": "2d403175c3cde391883aaa6a0815435d031ddf585c2a85d633c6ccb8cc179544"
+    },
+    {
+      "source": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller/src/predictor/onnx/onnx_predictor.cc",
+      "snapshot": "tools/x2_pd_deploy/upstream_snapshot/src/predictor/onnx/onnx_predictor.cc",
+      "sha256": "a3f5c455f327a17d4c591ec445690dbaa07cbf29db1568609350ac436a811e4e"
+    },
+    {
+      "source": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller/config/motion_control.yaml",
+      "snapshot": "tools/x2_pd_deploy/upstream_snapshot/config/motion_control.yaml",
+      "sha256": "07fa8a0151d14c2b0b9f8659302f96dec21fe3b3921f9dbcaab1150dc1c2e400"
+    },
+    {
+      "source": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller/include/x2_rl_deploy_controller/robot_model.h",
+      "snapshot": "tools/x2_pd_deploy/upstream_snapshot/include/x2_rl_deploy_controller/robot_model.h",
+      "sha256": "192043d80a6b997920671db7dcb812df64123e8c65b5841419e551b007c2202e"
+    },
+    {
+      "source": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller/include/x2_rl_deploy_controller/data_board.h",
+      "snapshot": "tools/x2_pd_deploy/upstream_snapshot/include/x2_rl_deploy_controller/data_board.h",
+      "sha256": "7bff0f25ddb2b4a4f2ef15ca1ebee11bb0de15f08ee277eb4d9f552f795c6c71"
+    },
+    {
+      "source": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller/include/x2_rl_deploy_controller/motion_control_node.h",
+      "snapshot": "tools/x2_pd_deploy/upstream_snapshot/include/x2_rl_deploy_controller/motion_control_node.h",
+      "sha256": "14eae79a00c1adf174a6e1ae17e0c430ff174c3fbf7370877f418510502c88c9"
+    },
+    {
+      "source": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller/include/x2_rl_deploy_controller/atomic_lock.h",
+      "snapshot": "tools/x2_pd_deploy/upstream_snapshot/include/x2_rl_deploy_controller/atomic_lock.h",
+      "sha256": "2ee1bb320e8ad804826ad470765ed583d5ff597c11194ae31ce865f62a3850b8"
+    },
+    {
+      "source": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller/include/x2_rl_deploy_controller/predictor/interface/i_predictor.h",
+      "snapshot": "tools/x2_pd_deploy/upstream_snapshot/include/x2_rl_deploy_controller/predictor/interface/i_predictor.h",
+      "sha256": "383b3bdedb17eb16bbdc5ebbc8417ecaa3fcd6f718224533d8727dd726742ad5"
+    },
+    {
+      "source": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller/include/x2_rl_deploy_controller/predictor/factory/predictor_factory.h",
+      "snapshot": "tools/x2_pd_deploy/upstream_snapshot/include/x2_rl_deploy_controller/predictor/factory/predictor_factory.h",
+      "sha256": "7fb325b8a562c1436ec9c36797f2248e31d5892c5b2a2172fab4478f01edb760"
+    },
+    {
+      "source": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller/include/x2_rl_deploy_controller/predictor/onnx/onnx_predictor.h",
+      "snapshot": "tools/x2_pd_deploy/upstream_snapshot/include/x2_rl_deploy_controller/predictor/onnx/onnx_predictor.h",
+      "sha256": "217113296e0ea24e3daacb2632f14a8ef49a31e33c1623a24cd4ea2543bb7d28"
+    }
+  ]
+}

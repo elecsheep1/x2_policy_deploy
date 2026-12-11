@@ -1,0 +1,1159 @@
+{
+  "schema_version": 1,
+  "sessions": [
+    "session_20261211_113112",
+    "session_20261211_121522",
+    "session_20261211_121959"
+  ],
+  "all31_covered": true,
+  "archive": "key_chirp_trials.tar.gz",
+  "archive_size": 43206479,
+  "archive_sha256": "f0e3aaf403d5fd5f1d7d6e966406fd9cc1c77ea6a24940e3c9aea5d77587b0c7",
+  "source_archive_sha256": "f4c7900b288455b85711ca31a252f82ec9438bb32b242a414ebb99529d9725d3",
+  "raw_file_bytes": 472938513,
+  "verified_files": 161,
+  "entries": [
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/baseline.json",
+      "type": "file",
+      "size": 4871,
+      "sha256": "92446438bfcce2a3b4aba01ca68c614cd3d5a5befa9fb6e36c6a2d1a97d6d2a1",
+      "archive_path": "session_20261211_113112/baseline.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/batch_001/manifest.json",
+      "type": "file",
+      "size": 53280,
+      "sha256": "74288eb00d7c2da8dbae2e0ce1d12e0bde492fd28b87f90c2be6cf432cac5b0f",
+      "archive_path": "session_20261211_113112/batch_001/manifest.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/batch_001/summary.json",
+      "type": "file",
+      "size": 30489,
+      "sha256": "02b4075d3a8a00dcc02c28f0e5814124797cb4acf455ce6d2b5c0f650946a2e9",
+      "archive_path": "session_20261211_113112/batch_001/summary.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/effective_baseline.json",
+      "type": "file",
+      "size": 6975,
+      "sha256": "378cae2f2eae19a04ce1a73eb0e9f80f6160c42270905ce7146e376756b199c5",
+      "archive_path": "session_20261211_113112/effective_baseline.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/guardian.log",
+      "type": "file",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive_path": "session_20261211_113112/guardian.log"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/migration_requested.json",
+      "type": "file",
+      "size": 62,
+      "sha256": "3b79fd00e650e09837964ce88d2e2a770be9f4bab5ea657ae7cfb2bcd26d2ab2",
+      "archive_path": "session_20261211_113112/migration_requested.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/plan.json",
+      "type": "file",
+      "size": 28151,
+      "sha256": "7844f5dc2477b3be73ce21d6b97539011573fd45f9017bc00e6b3fbf32d90c4d",
+      "archive_path": "session_20261211_113112/plan.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/recovery.json",
+      "type": "file",
+      "size": 314,
+      "sha256": "401085d04f6a1a8476d6c1dbcda450463655b1acd95ddd86e2256f7d235c5267",
+      "archive_path": "session_20261211_113112/recovery.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/session.json",
+      "type": "file",
+      "size": 147,
+      "sha256": "45f9acc614ff480f893e412d3336a99ec47695232489bfe7ad8bf807158e9574",
+      "archive_path": "session_20261211_113112/session.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/status.json",
+      "type": "file",
+      "size": 31514,
+      "sha256": "7176750c522159fc3877737aff3401ac39c6804dc0aaa8ae3b32b6f551f9ef77",
+      "archive_path": "session_20261211_113112/status.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/timing.csv",
+      "type": "file",
+      "size": 2787837,
+      "sha256": "cdd4f85987a8a5aad95a5b33757ad196a039f4ce776b80c9c1cc55302a3d732f",
+      "archive_path": "session_20261211_113112/timing.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trace.csv",
+      "type": "file",
+      "size": 7086251,
+      "sha256": "ddd972efb3708b882f62b3ee61f94942bf3ad4e5b2669b7ffe515c6494facb21",
+      "archive_path": "session_20261211_113112/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_001/analysis.json",
+      "type": "file",
+      "size": 3004,
+      "sha256": "42a4c05e613cfe29271eff131e9fa89329125397e0cdb19485fb61998bb1bdc8",
+      "archive_path": "session_20261211_113112/trial_001/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_001/full_body.csv",
+      "type": "file",
+      "size": 12801142,
+      "sha256": "d69e21fbf77918345af4b663ea21a450dafe067b3dfaef102a1ac3f2b7a03089",
+      "archive_path": "session_20261211_113112/trial_001/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_001/settings.json",
+      "type": "file",
+      "size": 7558,
+      "sha256": "c6c12d7f38e84a4eb669c2168934e83a35766844898c992ad730a57353900161",
+      "archive_path": "session_20261211_113112/trial_001/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_001/trace.csv",
+      "type": "file",
+      "size": 403427,
+      "sha256": "60941f8e7477c65839ff192fb7b2126e900b471bef9df05ed0dac2d2f34a45e7",
+      "archive_path": "session_20261211_113112/trial_001/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_002/analysis.json",
+      "type": "file",
+      "size": 2936,
+      "sha256": "18c59566a165007fb1d3191f8d165e209ad35eb6a1c2a4d7c9710f7076ff92c1",
+      "archive_path": "session_20261211_113112/trial_002/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_002/full_body.csv",
+      "type": "file",
+      "size": 12972593,
+      "sha256": "f26533ec36a34c0b59d1b062a9b6273deac5edb262385d79f028b3e24458fb57",
+      "archive_path": "session_20261211_113112/trial_002/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_002/settings.json",
+      "type": "file",
+      "size": 7559,
+      "sha256": "0c2ec1b5d2506a2486cb8c78bec91fa879637b591e27d78c3fee64dddf5787e8",
+      "archive_path": "session_20261211_113112/trial_002/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_002/trace.csv",
+      "type": "file",
+      "size": 415706,
+      "sha256": "4663420bc95f5bcd59080f041b0b5835cc74ed1d9d303c1eed2010f5977ed67f",
+      "archive_path": "session_20261211_113112/trial_002/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_003/analysis.json",
+      "type": "file",
+      "size": 2944,
+      "sha256": "1f6f2ee1305877ed19a4457d930ade861f7b2b08049d36f5897f89e2aa4c7ebe",
+      "archive_path": "session_20261211_113112/trial_003/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_003/full_body.csv",
+      "type": "file",
+      "size": 12958941,
+      "sha256": "7b955920c212b4c4929285d8feed2901da8bdcb858c3dd1d097a2d279c17137d",
+      "archive_path": "session_20261211_113112/trial_003/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_003/settings.json",
+      "type": "file",
+      "size": 7550,
+      "sha256": "073d051a71e29f9eae6a82a595e4bdbfb1f37383f17f630a15d60761ca06df91",
+      "archive_path": "session_20261211_113112/trial_003/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_003/trace.csv",
+      "type": "file",
+      "size": 403965,
+      "sha256": "54f5bf7a9c230e09f85192893e4f1cada8a637d89785b183386418a2e5c4cfe9",
+      "archive_path": "session_20261211_113112/trial_003/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_004/analysis.json",
+      "type": "file",
+      "size": 2849,
+      "sha256": "38e5e4c015832a8e75332013d6dd7555b647e6dc37d3dbff80730c4888ee2d6f",
+      "archive_path": "session_20261211_113112/trial_004/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_004/full_body.csv",
+      "type": "file",
+      "size": 12893342,
+      "sha256": "6ca041f3e2a4e3189a1d9c648cd3eb246da61afc2e20fbe06111045e2a4902b2",
+      "archive_path": "session_20261211_113112/trial_004/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_004/settings.json",
+      "type": "file",
+      "size": 7536,
+      "sha256": "5e2330e43fc6d19da21d63fc3645030bd4b77e2bf7eda61409b2a10e7287f39b",
+      "archive_path": "session_20261211_113112/trial_004/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_004/trace.csv",
+      "type": "file",
+      "size": 407018,
+      "sha256": "e3acb1db0c7778a10d479e6af93e12d3bb9537f0aac80b6fad503c8832cc377a",
+      "archive_path": "session_20261211_113112/trial_004/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_005/analysis.json",
+      "type": "file",
+      "size": 2905,
+      "sha256": "002542cebe33787d2e81f4792814e3e26e0a3535077ecc2d1bad426cb716f51b",
+      "archive_path": "session_20261211_113112/trial_005/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_005/full_body.csv",
+      "type": "file",
+      "size": 13028665,
+      "sha256": "b0e507469b3c8f4336a05490ea1ba37b958ed36a93239ee8b08a11ea0b2b7933",
+      "archive_path": "session_20261211_113112/trial_005/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_005/settings.json",
+      "type": "file",
+      "size": 7555,
+      "sha256": "fcf1c1c9d0292fa8313a5d2b10c45905955c78f32334d4ec69c07b267fb51a67",
+      "archive_path": "session_20261211_113112/trial_005/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_005/trace.csv",
+      "type": "file",
+      "size": 407871,
+      "sha256": "5a177cd189281d257a8cc59fb2db091fb266c596af983b307e1d1340e28b996e",
+      "archive_path": "session_20261211_113112/trial_005/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_006/analysis.json",
+      "type": "file",
+      "size": 2891,
+      "sha256": "d83d3e4664bec80f66f86ed2cb4c3aef6c8b82fe6faf4e4d4bdfdf1a1010d107",
+      "archive_path": "session_20261211_113112/trial_006/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_006/full_body.csv",
+      "type": "file",
+      "size": 12980472,
+      "sha256": "c9b4b25c2ce2a6f227ab81c8d19a85c2d9f30051dbeb62e868769fb4022669c2",
+      "archive_path": "session_20261211_113112/trial_006/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_006/settings.json",
+      "type": "file",
+      "size": 7556,
+      "sha256": "5f9d10aaedcb6345dc0874ecd6d49f55744948cf05a67257887d7d9076e387a9",
+      "archive_path": "session_20261211_113112/trial_006/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_006/trace.csv",
+      "type": "file",
+      "size": 410598,
+      "sha256": "7ea1e37aa57f158e44bfb1a3411ce23586faee9b3f2ceceb5e9d49ed21a2c2c9",
+      "archive_path": "session_20261211_113112/trial_006/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_007/analysis.json",
+      "type": "file",
+      "size": 2909,
+      "sha256": "7f744a93645469427c4ba23fe5b4dbcd987ce8f94c12e440515558a218bcd3e0",
+      "archive_path": "session_20261211_113112/trial_007/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_007/full_body.csv",
+      "type": "file",
+      "size": 12960141,
+      "sha256": "a049873e5fd86d05b1c9a60524caffd7955b572fec8a473083dc67b746693446",
+      "archive_path": "session_20261211_113112/trial_007/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_007/settings.json",
+      "type": "file",
+      "size": 7561,
+      "sha256": "12e1b78c4acaa1912ca1fa3bee181378d1ec4821eca51dd3c06a79070af9cd2d",
+      "archive_path": "session_20261211_113112/trial_007/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_007/trace.csv",
+      "type": "file",
+      "size": 401812,
+      "sha256": "b94c6cf08436e7898ace6ee24894117ce9dd8737427f1c983c05146447cb4a1e",
+      "archive_path": "session_20261211_113112/trial_007/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_008/analysis.json",
+      "type": "file",
+      "size": 2935,
+      "sha256": "87bdb1ed3c06b9edc5e596260d83b4098cb45ca596f90adf36ee2b34beb55c13",
+      "archive_path": "session_20261211_113112/trial_008/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_008/full_body.csv",
+      "type": "file",
+      "size": 13156824,
+      "sha256": "48f8aac6b3fd308bac2ca2a8fa35fdf43901bd6bfbb0d9a44e568ba38a12dcf8",
+      "archive_path": "session_20261211_113112/trial_008/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_008/settings.json",
+      "type": "file",
+      "size": 7542,
+      "sha256": "60de070c471c8cdd5e97786a179caf7a265a65148146adb992a97c53f1e14d07",
+      "archive_path": "session_20261211_113112/trial_008/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_008/trace.csv",
+      "type": "file",
+      "size": 414013,
+      "sha256": "56bd87a60256c06a5132548fbf665473230aae52bbc7a1b0d67fb77c3b033e17",
+      "archive_path": "session_20261211_113112/trial_008/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_009/analysis.json",
+      "type": "file",
+      "size": 2881,
+      "sha256": "3705d6090fd927b023a590d0d19964b73c8586322fc5b8cb19b3ed47f1c84014",
+      "archive_path": "session_20261211_113112/trial_009/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_009/full_body.csv",
+      "type": "file",
+      "size": 13210882,
+      "sha256": "ad7be16f58f80ff24393bfd8c4f4a349b530019677b664f66d3e58b956d021db",
+      "archive_path": "session_20261211_113112/trial_009/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_009/settings.json",
+      "type": "file",
+      "size": 7553,
+      "sha256": "ab6ba001b734725200c003142af5fb4e4d8fea1295e7795fec61f30032d8bfb5",
+      "archive_path": "session_20261211_113112/trial_009/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_009/trace.csv",
+      "type": "file",
+      "size": 408109,
+      "sha256": "7e7f1b7e9bfb59ae73a43172ebc7e955b313cbb8e1476191beaa04e512af3e91",
+      "archive_path": "session_20261211_113112/trial_009/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_010/analysis.json",
+      "type": "file",
+      "size": 2897,
+      "sha256": "d435229f0b0cc959b4249fe9cffc02583675373ced3dec10222b4e64e4da019c",
+      "archive_path": "session_20261211_113112/trial_010/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_010/full_body.csv",
+      "type": "file",
+      "size": 12964206,
+      "sha256": "aa0b0421806506f5bca2b181464e2784b82ad559e1e92ad52f6798689606920c",
+      "archive_path": "session_20261211_113112/trial_010/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_010/settings.json",
+      "type": "file",
+      "size": 7539,
+      "sha256": "6e5db044b4a9d55162d40f54fed1810469c7a6d063844eca017ce6d42c95f983",
+      "archive_path": "session_20261211_113112/trial_010/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_010/trace.csv",
+      "type": "file",
+      "size": 409919,
+      "sha256": "0054b44fbb74d56fd6a16821a651eac903343c1259600d5acd82d6cee039fc63",
+      "archive_path": "session_20261211_113112/trial_010/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_011/analysis.json",
+      "type": "file",
+      "size": 2880,
+      "sha256": "a445a1df3a73c5213770f2d18e5d1a0944805d12029da704c2e42c5eadbec848",
+      "archive_path": "session_20261211_113112/trial_011/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_011/full_body.csv",
+      "type": "file",
+      "size": 12939922,
+      "sha256": "d8a526b9178cd4f0c0b4fa9609107829bbdeac6c567e65d6c7f83320b29578de",
+      "archive_path": "session_20261211_113112/trial_011/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_011/settings.json",
+      "type": "file",
+      "size": 7557,
+      "sha256": "19cde7804e513f869aaff870729d14de636d2b02ae3de3f3160121915e41343d",
+      "archive_path": "session_20261211_113112/trial_011/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_011/trace.csv",
+      "type": "file",
+      "size": 404988,
+      "sha256": "ce5bbf396af1cc8ab9b469f67efe3123e452de22b9a8edbde85858e49f2f12ff",
+      "archive_path": "session_20261211_113112/trial_011/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_012/analysis.json",
+      "type": "file",
+      "size": 2913,
+      "sha256": "13156f8c52105928d39f72f40e1bff9b4d0b78e4e4a529d91e1e3a12a2407b3b",
+      "archive_path": "session_20261211_113112/trial_012/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_012/full_body.csv",
+      "type": "file",
+      "size": 13078142,
+      "sha256": "73a99c4d024e45dd6b03820ffcbea2fe57be1b67eb0ef6ed9a3870f393e26697",
+      "archive_path": "session_20261211_113112/trial_012/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_012/settings.json",
+      "type": "file",
+      "size": 7557,
+      "sha256": "434be8a76dbce218fb8db66f8dee0bd3d70ca6131ca488b83209253ea5ce2fbc",
+      "archive_path": "session_20261211_113112/trial_012/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_012/trace.csv",
+      "type": "file",
+      "size": 412534,
+      "sha256": "b870db25ad8df426a20e4f284f973b7e9e5bbfee9a60f404e4552211ebbf5316",
+      "archive_path": "session_20261211_113112/trial_012/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_013/analysis.json",
+      "type": "file",
+      "size": 2913,
+      "sha256": "65610c642e8070044f903133053c167f5a5580bc2c9baf21f19ba7e0963a1eba",
+      "archive_path": "session_20261211_113112/trial_013/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_013/full_body.csv",
+      "type": "file",
+      "size": 13220508,
+      "sha256": "08a04b64477825026b4b98d8a71137183cd82c9376f9d0eb69ae889278838dbb",
+      "archive_path": "session_20261211_113112/trial_013/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_013/settings.json",
+      "type": "file",
+      "size": 7425,
+      "sha256": "3f905abbe15d76c241fe0b4b457a8ea7ec65bd3b609cfed30d980ec8479c47ae",
+      "archive_path": "session_20261211_113112/trial_013/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_013/trace.csv",
+      "type": "file",
+      "size": 424840,
+      "sha256": "69f4a63efe43ab2b79c8d45722cf1bae7d21d5dab4034d654bf4c8bec38aa4a6",
+      "archive_path": "session_20261211_113112/trial_013/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_014/analysis.json",
+      "type": "file",
+      "size": 2891,
+      "sha256": "b5de5ad754cda4657770e7f9bf2bc7109980b4936b058173ec107bfdd52149ea",
+      "archive_path": "session_20261211_113112/trial_014/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_014/full_body.csv",
+      "type": "file",
+      "size": 12984186,
+      "sha256": "3e78948c9714f39dccdb521edb99483e61ee66bce3f59605fcda58b0f16d170d",
+      "archive_path": "session_20261211_113112/trial_014/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_014/settings.json",
+      "type": "file",
+      "size": 7422,
+      "sha256": "9307486481a0140609fb88460e04469fcc3bf72fb961fbf41f356ee85177d588",
+      "archive_path": "session_20261211_113112/trial_014/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_014/trace.csv",
+      "type": "file",
+      "size": 411301,
+      "sha256": "c398eaa3046943e7371981a962350fd44290bda43545d64b6d9833a0edd3ce4c",
+      "archive_path": "session_20261211_113112/trial_014/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_015/analysis.json",
+      "type": "file",
+      "size": 2917,
+      "sha256": "6865550363a73d11b6738495a4da753d449021747ac2daa88a619dd5b1a813b4",
+      "archive_path": "session_20261211_113112/trial_015/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_015/full_body.csv",
+      "type": "file",
+      "size": 13145488,
+      "sha256": "40f5e80150d20ad09ceced78d794cb54507ba86081bc200bc141122e84191a3a",
+      "archive_path": "session_20261211_113112/trial_015/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_015/settings.json",
+      "type": "file",
+      "size": 7546,
+      "sha256": "7d366e0703945b5d72077e7575beaf6c6fe2f98d85dfcb04a971a1f209f50438",
+      "archive_path": "session_20261211_113112/trial_015/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_015/trace.csv",
+      "type": "file",
+      "size": 429589,
+      "sha256": "8d2b0c4ac0aa812a2d6c1b2029a20917fc47a7bc8b7fc429ba0be5569957c362",
+      "archive_path": "session_20261211_113112/trial_015/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_016/analysis.json",
+      "type": "file",
+      "size": 3172,
+      "sha256": "70059e7843ef31d26e4b5436a93d82cb33c0e990121943a2c1fb34decbf00daa",
+      "archive_path": "session_20261211_113112/trial_016/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_016/full_body.csv",
+      "type": "file",
+      "size": 12945471,
+      "sha256": "e112c85525e00aa2b991ae1ffa2a2241b1657a5dfa02c9c4f6bf5aeafa618784",
+      "archive_path": "session_20261211_113112/trial_016/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_016/settings.json",
+      "type": "file",
+      "size": 7536,
+      "sha256": "17a226afaed1b06b13736d5a0ceddb7dd063720ebc6bd6c3dfc3a7d82bc46eb5",
+      "archive_path": "session_20261211_113112/trial_016/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_016/trace.csv",
+      "type": "file",
+      "size": 411889,
+      "sha256": "5676ff2dbecd5dbf184e90fd2bdcce6384ab0184f52c2f2caa83c5d201a5c1a4",
+      "archive_path": "session_20261211_113112/trial_016/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_017/analysis.json",
+      "type": "file",
+      "size": 3216,
+      "sha256": "0e42737e8484d5ecb8512796fdd2c539b2259bc969010a9ea08e83ce35f0f9ec",
+      "archive_path": "session_20261211_113112/trial_017/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_017/full_body.csv",
+      "type": "file",
+      "size": 15001658,
+      "sha256": "84daefee7df090ae3ab94199ac4804e8f168d754d3cb87a68d594604e89649b8",
+      "archive_path": "session_20261211_113112/trial_017/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_017/settings.json",
+      "type": "file",
+      "size": 7537,
+      "sha256": "f23fcd8a10b9ecd91dcfebcfaca0cec28e428190875726433b5ab8794f3acd9f",
+      "archive_path": "session_20261211_113112/trial_017/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_113112/trial_017/trace.csv",
+      "type": "file",
+      "size": 469041,
+      "sha256": "6052a450bccacebd1d81cd9d07b8a15ca4f4d25a4787de9fbfb7029ef99fbaaa",
+      "archive_path": "session_20261211_113112/trial_017/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/baseline.json",
+      "type": "file",
+      "size": 5150,
+      "sha256": "337f060deb8c79ede098e8df2d2c41edca27ded60aa3efae938a1315f1585ee9",
+      "archive_path": "session_20261211_121522/baseline.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/batch_001/manifest.json",
+      "type": "file",
+      "size": 23511,
+      "sha256": "5447523e5ac1985dfa65cf285539345dd9b983379f1a2352d511bafa75ec64e6",
+      "archive_path": "session_20261211_121522/batch_001/manifest.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/batch_001/settle_failed.json",
+      "type": "file",
+      "size": 2067,
+      "sha256": "58c3283a8fbbffc0d13a96ca2d6c815242f861f91ca5bd68af65b92ad6a5c3ae",
+      "archive_path": "session_20261211_121522/batch_001/settle_failed.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/batch_001/summary.json",
+      "type": "file",
+      "size": 2304,
+      "sha256": "ef1d4916058cc30996e58343fe87164faa29b6b9eaab4fb70cf67d4f4f38c922",
+      "archive_path": "session_20261211_121522/batch_001/summary.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/effective_baseline.json",
+      "type": "file",
+      "size": 7433,
+      "sha256": "6b33fc27408429c117a3a7acd2c97703cd0e798a9af0192d0408f8eeed529d5d",
+      "archive_path": "session_20261211_121522/effective_baseline.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/guardian.log",
+      "type": "file",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive_path": "session_20261211_121522/guardian.log"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/migration_requested.json",
+      "type": "file",
+      "size": 62,
+      "sha256": "e281ac604dab05e37167c31c38b0e23e0185e4526375f28e4f50131a8774e560",
+      "archive_path": "session_20261211_121522/migration_requested.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/plan.json",
+      "type": "file",
+      "size": 23459,
+      "sha256": "6baf063cd08358f93c18ba227f8f1099fb75ab24d9f0447281391a5b7f649ea1",
+      "archive_path": "session_20261211_121522/plan.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/recovery.json",
+      "type": "file",
+      "size": 312,
+      "sha256": "4de0877d992346a0889a4701a876a34b61a8a9876ad80d02a595eeb66a129587",
+      "archive_path": "session_20261211_121522/recovery.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/session.json",
+      "type": "file",
+      "size": 147,
+      "sha256": "b7fb7224a49d69742c34245cd32532447610b822d0037ebda92e81ba40ed8633",
+      "archive_path": "session_20261211_121522/session.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/status.json",
+      "type": "file",
+      "size": 27038,
+      "sha256": "24bb04a95638eb0b5250670554482e0aafca2645dac6d014a2f3bbb3f96a761d",
+      "archive_path": "session_20261211_121522/status.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/timing.csv",
+      "type": "file",
+      "size": 719688,
+      "sha256": "4e37f05076afdb03e6917b68091cdfa36b25d87a4210ca8073b47f1c8ca393fa",
+      "archive_path": "session_20261211_121522/timing.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/trace.csv",
+      "type": "file",
+      "size": 1121333,
+      "sha256": "c6c07754dbefc3db513792bc942d0c103f1d0cbc436147c02ba905151129f8cb",
+      "archive_path": "session_20261211_121522/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/trial_001/analysis.json",
+      "type": "file",
+      "size": 2950,
+      "sha256": "ec7a6b179307ed6cbc8747789c9e04f8f0cb2a67be246c3e03418cebac0732b3",
+      "archive_path": "session_20261211_121522/trial_001/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/trial_001/full_body.csv",
+      "type": "file",
+      "size": 34103500,
+      "sha256": "65853a12ded0f9e0e66e93ca613f1adb51440fca5d52ad1baf503927467ae051",
+      "archive_path": "session_20261211_121522/trial_001/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/trial_001/settings.json",
+      "type": "file",
+      "size": 7745,
+      "sha256": "17e9ff2cc396927181c5f0b1a2d0cfd8e5d4c61e21607de6a5ad2d8567b79927",
+      "archive_path": "session_20261211_121522/trial_001/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522/trial_001/trace.csv",
+      "type": "file",
+      "size": 979228,
+      "sha256": "37b0dfa4a5fcf8a3df2df2d233c155f997639bf8e3a3db7214e01bd14d7681f3",
+      "archive_path": "session_20261211_121522/trial_001/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/baseline.json",
+      "type": "file",
+      "size": 5216,
+      "sha256": "f21ce6e7251c92836bab7ad580cf1b0a9846be9707c8cbae0657620d9ea04008",
+      "archive_path": "session_20261211_121959/baseline.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/batch_001/manifest.json",
+      "type": "file",
+      "size": 42867,
+      "sha256": "c805f35eb2acb02a8f0ee91e4cef4d1fd18cbad91b6b53b81f2d64faec5d372a",
+      "archive_path": "session_20261211_121959/batch_001/manifest.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/batch_001/summary.json",
+      "type": "file",
+      "size": 23365,
+      "sha256": "bec2b28a8312eb90aa603aaaaa14d5d2e889e9b3e1c7e4dcc59a26c1e6574ffd",
+      "archive_path": "session_20261211_121959/batch_001/summary.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/effective_baseline.json",
+      "type": "file",
+      "size": 7517,
+      "sha256": "93c4d68930732321cb86859536878c27ce80bf0ccff679d928be48fd825479c5",
+      "archive_path": "session_20261211_121959/effective_baseline.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/guardian.log",
+      "type": "file",
+      "size": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "archive_path": "session_20261211_121959/guardian.log"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/migration_requested.json",
+      "type": "file",
+      "size": 62,
+      "sha256": "5a35f796f1061e9f78f3f227b683d214c17b8ee5c9e5cc22d7629607cc4e540e",
+      "archive_path": "session_20261211_121959/migration_requested.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/plan.json",
+      "type": "file",
+      "size": 21837,
+      "sha256": "36a4922183a462c916a5ce6b52db6854b0acb373a4d9d689c5571e70488f3cf2",
+      "archive_path": "session_20261211_121959/plan.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/recovery.json",
+      "type": "file",
+      "size": 318,
+      "sha256": "518ebf36cc5221d0855b83a47f884756875c8cb1d5a5c2e9e496b0459e9cae07",
+      "archive_path": "session_20261211_121959/recovery.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/session.json",
+      "type": "file",
+      "size": 147,
+      "sha256": "084554ba623fe134180365e7c111548f4c1885c2e3a607dc79efb9b4c786b0f6",
+      "archive_path": "session_20261211_121959/session.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/status.json",
+      "type": "file",
+      "size": 26104,
+      "sha256": "504c9dbc3d0310b38e9467f64e1e14036c904612b4aaa7249234c766d60ddebd",
+      "archive_path": "session_20261211_121959/status.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/timing.csv",
+      "type": "file",
+      "size": 2553077,
+      "sha256": "3b799cf4e0d8211db7508b4fdfb103f8beb61cba3df75f8874ae340b0c2f895d",
+      "archive_path": "session_20261211_121959/timing.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trace.csv",
+      "type": "file",
+      "size": 6374228,
+      "sha256": "c0050d54375cbf387b5b10db2e8071b8f9f5666e35a8b829b8cf8f806110ddd8",
+      "archive_path": "session_20261211_121959/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_001/analysis.json",
+      "type": "file",
+      "size": 2913,
+      "sha256": "34721141173b5973fa55afa12a52d0f31b9d7ba4d889ba1695ca59bfeddbc83b",
+      "archive_path": "session_20261211_121959/trial_001/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_001/full_body.csv",
+      "type": "file",
+      "size": 13084436,
+      "sha256": "d7e5a82a5ec7b67d7082a92d76efec14eebb8fcb62ec378d4da8283a4938c573",
+      "archive_path": "session_20261211_121959/trial_001/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_001/settings.json",
+      "type": "file",
+      "size": 7825,
+      "sha256": "5f4b7ef6b1cd1d72fe29744359d18fe92d3f0ab8f0c418659656b234d9765ab5",
+      "archive_path": "session_20261211_121959/trial_001/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_001/trace.csv",
+      "type": "file",
+      "size": 405587,
+      "sha256": "25a420edfdf6741da8cd8371eaa128c161c33f2d6cb68ac5dba71ef3d4e32dc3",
+      "archive_path": "session_20261211_121959/trial_001/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_002/analysis.json",
+      "type": "file",
+      "size": 2948,
+      "sha256": "077dd4febe260ddc4eb5f334a1e798a43c6c93fdcda773e4cb9a712c6b26c680",
+      "archive_path": "session_20261211_121959/trial_002/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_002/full_body.csv",
+      "type": "file",
+      "size": 13055177,
+      "sha256": "8158219d0bd8c94bd29b88e7fad298efb0f6c74e4f6629aa0e8d386f73b34084",
+      "archive_path": "session_20261211_121959/trial_002/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_002/settings.json",
+      "type": "file",
+      "size": 7837,
+      "sha256": "eb45b8560f669c1ef3a3c87c0a325e4bbb78cdf4dd854e77cc8d8d7440736803",
+      "archive_path": "session_20261211_121959/trial_002/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_002/trace.csv",
+      "type": "file",
+      "size": 414163,
+      "sha256": "c7a917b647527870c23bf9da1dcace57a05f631a2206da374a86e1330d1136ea",
+      "archive_path": "session_20261211_121959/trial_002/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_003/analysis.json",
+      "type": "file",
+      "size": 2944,
+      "sha256": "8b2578a37ff259a65b677595150e8be19e752b187e93c3f1ea34a7cc95b3cebe",
+      "archive_path": "session_20261211_121959/trial_003/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_003/full_body.csv",
+      "type": "file",
+      "size": 12948909,
+      "sha256": "73c77d557aceb324bea1b1287e060285502061b581386dfcff7acedd3aa1447d",
+      "archive_path": "session_20261211_121959/trial_003/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_003/settings.json",
+      "type": "file",
+      "size": 7837,
+      "sha256": "ee34d300c5a61744dc6e1993c567950c210ab6155ee691e3af12fcb635bf6f2b",
+      "archive_path": "session_20261211_121959/trial_003/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_003/trace.csv",
+      "type": "file",
+      "size": 407593,
+      "sha256": "7df2e9362c6ec3d5a1f5cb07fe7dfa864cc2051c3eaef44064d6fb45abf04a71",
+      "archive_path": "session_20261211_121959/trial_003/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_004/analysis.json",
+      "type": "file",
+      "size": 2999,
+      "sha256": "63dea165bee72054d3ed5dea067d8ee6fae2fc3be2c871963334f5863d5ba076",
+      "archive_path": "session_20261211_121959/trial_004/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_004/full_body.csv",
+      "type": "file",
+      "size": 12938025,
+      "sha256": "8913ebc6d60e1962e312874d9761e6dff79e2930e8226de409f4587b13e05581",
+      "archive_path": "session_20261211_121959/trial_004/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_004/settings.json",
+      "type": "file",
+      "size": 7835,
+      "sha256": "1bdbcf941d2e3fe27e38a9153005f512bf56056b5cc30d1fa2723e384fcd2be6",
+      "archive_path": "session_20261211_121959/trial_004/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_004/trace.csv",
+      "type": "file",
+      "size": 413995,
+      "sha256": "80352c57e682cd90ad4e81ffd3bc0b16d0c28fa11d2e6d2ad169cf1b247e4788",
+      "archive_path": "session_20261211_121959/trial_004/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_005/analysis.json",
+      "type": "file",
+      "size": 2943,
+      "sha256": "2c10a2f2b3108884b5bb8fe0fbd9d8993f1e4ca2932e191532e3332c7e32981e",
+      "archive_path": "session_20261211_121959/trial_005/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_005/full_body.csv",
+      "type": "file",
+      "size": 13093337,
+      "sha256": "093e60fd5897a109ef5f8a121f386a78fe7c7bffe83848f58e1c9974786833a2",
+      "archive_path": "session_20261211_121959/trial_005/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_005/settings.json",
+      "type": "file",
+      "size": 7812,
+      "sha256": "d9140b74b69caf2cc56cb27288a9a0290326bd5541c209733866e68117842e01",
+      "archive_path": "session_20261211_121959/trial_005/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_005/trace.csv",
+      "type": "file",
+      "size": 413232,
+      "sha256": "dec3dc5e440f114d096b0c826ff0b455c702ee2422ea3832cc06f0c126434869",
+      "archive_path": "session_20261211_121959/trial_005/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_006/analysis.json",
+      "type": "file",
+      "size": 2931,
+      "sha256": "fc8b089b50d77e6a6604be485690eca57da03144d1ca94469ce6cea4153b69ab",
+      "archive_path": "session_20261211_121959/trial_006/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_006/full_body.csv",
+      "type": "file",
+      "size": 12862372,
+      "sha256": "651f2a32c2234dadbbdd4f98994a523bdde0f8121d1cc4e0beafd242e82c46f9",
+      "archive_path": "session_20261211_121959/trial_006/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_006/settings.json",
+      "type": "file",
+      "size": 7837,
+      "sha256": "c9e8984fa6cceb3861c5b492b6985a35e1b85704f01c070166409c9964443954",
+      "archive_path": "session_20261211_121959/trial_006/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_006/trace.csv",
+      "type": "file",
+      "size": 407991,
+      "sha256": "aa726a0a2b23bc28070532e32bf187bd6889baf7d74d9c204b88c9d126537cac",
+      "archive_path": "session_20261211_121959/trial_006/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_007/analysis.json",
+      "type": "file",
+      "size": 2898,
+      "sha256": "6b03e01cce649fc342165b68dde91c8258a85c4c92ea8401e3affa5f77a2967f",
+      "archive_path": "session_20261211_121959/trial_007/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_007/full_body.csv",
+      "type": "file",
+      "size": 13061077,
+      "sha256": "fb68025e05561b481e742eeddbc3a8c5bd3706f57ab776d46180d70c94e03c8e",
+      "archive_path": "session_20261211_121959/trial_007/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_007/settings.json",
+      "type": "file",
+      "size": 7837,
+      "sha256": "52335f2f91ec00955b6256f2e3229dd61e0813c18cba6ade20951c273b990905",
+      "archive_path": "session_20261211_121959/trial_007/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_007/trace.csv",
+      "type": "file",
+      "size": 412131,
+      "sha256": "c1de12bd0563190ee2d7d9129d9e677ce00a4c941e2978b6086e21ad5bebc378",
+      "archive_path": "session_20261211_121959/trial_007/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_008/analysis.json",
+      "type": "file",
+      "size": 2999,
+      "sha256": "78cf39c44c92299299751c19f4db4bd9a352fbda94dd25dce8d49cf47f088187",
+      "archive_path": "session_20261211_121959/trial_008/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_008/full_body.csv",
+      "type": "file",
+      "size": 13128384,
+      "sha256": "9c0e48523295afd5a379d9a4261155e7bd624f7e5d01526e118666809d6e7843",
+      "archive_path": "session_20261211_121959/trial_008/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_008/settings.json",
+      "type": "file",
+      "size": 7818,
+      "sha256": "753398aee434ef544491e1602e2b220a97429c43c404cdf37925a81c86702404",
+      "archive_path": "session_20261211_121959/trial_008/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_008/trace.csv",
+      "type": "file",
+      "size": 413932,
+      "sha256": "5b0c3f7ade6d731c3e7253ee6794bdae5e5a678c96bb34454782861842de60fe",
+      "archive_path": "session_20261211_121959/trial_008/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_009/analysis.json",
+      "type": "file",
+      "size": 2955,
+      "sha256": "c0957ec19e93ba3eaa5009205125a0503f9e62fc96d61f396145310dd2e8d9a9",
+      "archive_path": "session_20261211_121959/trial_009/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_009/full_body.csv",
+      "type": "file",
+      "size": 12939814,
+      "sha256": "bf2d7c47859def165dedd4258d4627c315e91e46055810c265652254824f5626",
+      "archive_path": "session_20261211_121959/trial_009/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_009/settings.json",
+      "type": "file",
+      "size": 7837,
+      "sha256": "bf231d79701788b81a8b3f1da52c6696dd42e7cb61842d56e826caf4399bdcec",
+      "archive_path": "session_20261211_121959/trial_009/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_009/trace.csv",
+      "type": "file",
+      "size": 409877,
+      "sha256": "d3adb76793230bcbd3708d8d67b378394ab75f7f008bdda5292f21585528f494",
+      "archive_path": "session_20261211_121959/trial_009/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_010/analysis.json",
+      "type": "file",
+      "size": 2969,
+      "sha256": "2834e09170a55599efe83a7d5d0ae319da435c23f0ee9358758be6fd55d202df",
+      "archive_path": "session_20261211_121959/trial_010/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_010/full_body.csv",
+      "type": "file",
+      "size": 12897744,
+      "sha256": "ad72517cd517da24673888630882992125e1bfd3a65783d1a33088e9eeaecb22",
+      "archive_path": "session_20261211_121959/trial_010/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_010/settings.json",
+      "type": "file",
+      "size": 7837,
+      "sha256": "903b87d4c91f485a3b06ad081f38c56bb52ebc25e73fedcdf0368d3a0ccde11c",
+      "archive_path": "session_20261211_121959/trial_010/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_010/trace.csv",
+      "type": "file",
+      "size": 413820,
+      "sha256": "a01bdc7c36ed0285b0532ebf56fb7d6136af662948189d7e48aa244cf85ae84a",
+      "archive_path": "session_20261211_121959/trial_010/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_011/analysis.json",
+      "type": "file",
+      "size": 2978,
+      "sha256": "b02d5f9a6c62e339b29a41bb2fd66c2f3a1b6a63b71a898f57fd37615b897e8a",
+      "archive_path": "session_20261211_121959/trial_011/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_011/full_body.csv",
+      "type": "file",
+      "size": 12762152,
+      "sha256": "cc7d0ce622aea153b37add86e3339a568f80b092b3abf0572187f2f09a1d93c0",
+      "archive_path": "session_20261211_121959/trial_011/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_011/settings.json",
+      "type": "file",
+      "size": 7832,
+      "sha256": "c2264d838802659a755e9cfe36403eadd8aebcec8b998ffb78111723b640735e",
+      "archive_path": "session_20261211_121959/trial_011/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_011/trace.csv",
+      "type": "file",
+      "size": 401092,
+      "sha256": "f0d1bd98d815917888365d434cc47b39bcd4969559286f1c728231892e25cbe7",
+      "archive_path": "session_20261211_121959/trial_011/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_012/analysis.json",
+      "type": "file",
+      "size": 2972,
+      "sha256": "b57b687ed8f72b219a0f2f6de67a4742f91a1963fd0c44808b8dc417134518c8",
+      "archive_path": "session_20261211_121959/trial_012/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_012/full_body.csv",
+      "type": "file",
+      "size": 13006460,
+      "sha256": "bcdd2359437225b7ba88b34c22d621d418f0b4c6dbf9f7c5ea6c48d779bba848",
+      "archive_path": "session_20261211_121959/trial_012/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_012/settings.json",
+      "type": "file",
+      "size": 7838,
+      "sha256": "981f9883d561f5bdba1d2044fe0c82daaeaee24e8bd6a5d5dc1f56c4a3fd8968",
+      "archive_path": "session_20261211_121959/trial_012/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_012/trace.csv",
+      "type": "file",
+      "size": 411827,
+      "sha256": "c79118bdfed8ba88274246688657b77dbfaacfc74940efe8c97abd4f93d88908",
+      "archive_path": "session_20261211_121959/trial_012/trace.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_013/analysis.json",
+      "type": "file",
+      "size": 2913,
+      "sha256": "e7326e85480df5aed3d34bac9e6a45d5467d37760c0c899c84da1262db9fc4ed",
+      "archive_path": "session_20261211_121959/trial_013/analysis.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_013/full_body.csv",
+      "type": "file",
+      "size": 24787938,
+      "sha256": "4595ad73b662fa76b318ace2d24156e901874668a4e097581009f871e9aca2aa",
+      "archive_path": "session_20261211_121959/trial_013/full_body.csv"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_013/settings.json",
+      "type": "file",
+      "size": 7835,
+      "sha256": "70ae9c9176a56f132b3a6e7b405d28e5620a8ccabdbde85dc4930f0f7ef2c9e4",
+      "archive_path": "session_20261211_121959/trial_013/settings.json"
+    },
+    {
+      "path": "home/agi/x2_keyboard_trial_20261210/data/session_20261211_121959/trial_013/trace.csv",
+      "type": "file",
+      "size": 729368,
+      "sha256": "a0d253c8c883dee3b798ba2b933df39906d2e03c9c40647ec561afdb14c796f4",
+      "archive_path": "session_20261211_121959/trial_013/trace.csv"
+    }
+  ],
+  "parts": [],
+  "excluded_redundant_streams": [
+    {
+      "path": "session_20261211_113112/full_body.csv",
+      "reason": "Session-wide repeated full-body stream remains in full local backup; per-trial raw full_body.csv retained."
+    },
+    {
+      "path": "session_20261211_121522/full_body.csv",
+      "reason": "Session-wide repeated full-body stream remains in full local backup; per-trial raw full_body.csv retained."
+    },
+    {
+      "path": "session_20261211_121959/full_body.csv",
+      "reason": "Session-wide repeated full-body stream remains in full local backup; per-trial raw full_body.csv retained."
+    }
+  ]
+}

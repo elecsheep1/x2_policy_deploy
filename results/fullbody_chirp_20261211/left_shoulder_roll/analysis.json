@@ -1,0 +1,74 @@
+{
+  "session": "backups/container_20261211_full/x2_migration_export_20261211/expanded/home/agi/x2_keyboard_trial_20261210/data/session_20261211_121522",
+  "count": 1,
+  "error_convention": "q_measured - q_command",
+  "static_window": "last 2 seconds of baseline_settle, at test PD before chirp; finite-window hold error, not proven equilibrium",
+  "inertia_conclusion": "Not identified: uncalibrated effort, gravity/friction/coupling unknown, narrow low-frequency closed-loop data; derivative regression coefficients are diagnostic only.",
+  "joints": [
+    {
+      "trial": "trial_001",
+      "joint_index": 2,
+      "joint": "left_shoulder_roll_joint",
+      "kp": 50.0,
+      "kd": 3.0,
+      "hold_error_q_minus_target_rad": -0.02701440318938223,
+      "hold_error_deg": -1.5478112888163522,
+      "hold_position_range_rad": 0.00019168853759765625,
+      "hold_drift_rad_s": 0.00013161250322653547,
+      "hold_effort_mean": 1.2076082947433635,
+      "chirp_position_range_rad": 0.02185821533203125,
+      "chirp_net_drift_rad": 0.004218578338623047,
+      "chirp_rmse_rad": 0.021742425500204027,
+      "max_receive_age_ms": 7.809558999724686,
+      "constant_envelope_cycles": [
+        {
+          "cycle": 2,
+          "q_peak_to_peak": 0.02089977264404297,
+          "target_peak_to_peak": 0.03999846682371326,
+          "net_drift": 0.0,
+          "up_steps": 52,
+          "down_steps": 41
+        }
+      ],
+      "largest_other_joint_ranges": [
+        [
+          "left_wrist_roll_joint",
+          0.00457763671875
+        ],
+        [
+          "left_wrist_pitch_joint",
+          0.0042724609375
+        ],
+        [
+          "right_wrist_pitch_joint",
+          0.00396728515625
+        ]
+      ],
+      "nonzero_error_fields": [],
+      "inertia_regression_diagnostics": [
+        {
+          "smoothing_s": 0.3,
+          "apparent_acceleration_coefficient": 0.7534765571278499,
+          "acceleration_rms": 0.0684932701550894,
+          "normalized_condition_number": 2.215462547536066,
+          "regression_r2": 0.70704461302766
+        },
+        {
+          "smoothing_s": 0.6,
+          "apparent_acceleration_coefficient": 2.965025672726898,
+          "acceleration_rms": 0.02894418188116327,
+          "normalized_condition_number": 2.6394970912311044,
+          "regression_r2": 0.7549656123966699
+        },
+        {
+          "smoothing_s": 1.0,
+          "apparent_acceleration_coefficient": 5.932378933929199,
+          "acceleration_rms": 0.020146016890450022,
+          "normalized_condition_number": 2.9675251090079446,
+          "regression_r2": 0.8208783858846533
+        }
+      ],
+      "inertia_identified": false
+    }
+  ]
+}

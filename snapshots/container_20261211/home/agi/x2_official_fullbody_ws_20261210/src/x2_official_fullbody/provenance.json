@@ -1,0 +1,24 @@
+{
+  "upstream": "aimdk-extra/x2_rl_deploy/x2_rl_deploy_controller",
+  "source_sha256": "1c90388c1a572974270584310a7c394ef7495223b0d4c7ed244e55ff64a1d746",
+  "urdf": "reference/official_20261208/agibot_x2_urdf/X2_URDF-v1.4.0/X2-Ultra.urdf",
+  "urdf_sha256": "5973626d3639968daf48c688609d032d6dc73490ef63834c172481a112e33c60",
+  "reused_methods": [
+    "PassiveDefault",
+    "DampingDefault",
+    "JointDefault",
+    "publishCommands",
+    "initJointNames",
+    "appendJoints",
+    "createCommand"
+  ],
+  "changes": [
+    "ONNX/RL removed",
+    "v1.4 URDF names/limits, real wrist/head order",
+    "hold MC targets/gains instead of demo pose",
+    "single executor wall timer removes action/data races",
+    "four-group freshness/error/sequence watchdog",
+    "joystick length/heartbeat checks and fault latch",
+    "hardware command outputs unavailable"
+  ]
+}

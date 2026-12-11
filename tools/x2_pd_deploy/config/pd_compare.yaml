@@ -1,0 +1,7 @@
+joint: left_elbow_joint
+baseline_position: -1.2
+amplitude: 0.02
+kd: 2.0
+kp_cases: [40.0, 45.0]
+effort_limit: 3.0
+hardware_enabled: false

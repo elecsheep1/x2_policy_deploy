@@ -1,0 +1,67 @@
+{
+  "archive_sha256": "f4c7900b288455b85711ca31a252f82ec9438bb32b242a414ebb99529d9725d3",
+  "verified_files": 1402,
+  "verified_entries": 1794,
+  "source_snapshot_files": 55,
+  "runtime_comparison": [
+    {
+      "file": "aimdk_session.py",
+      "identical_to_local": true
+    },
+    {
+      "file": "config.json",
+      "identical_to_local": true
+    },
+    {
+      "file": "identification.py",
+      "identical_to_local": true
+    },
+    {
+      "file": "keyboard_trial.py",
+      "identical_to_local": true
+    }
+  ],
+  "parts": [
+    {
+      "path": "container_custom.tar.gz.part000",
+      "size": 49000000,
+      "sha256": "089f63746cd2431c7065bc0a9ba4617e0d6555d2939ccca0c1eecb7c54b524c0"
+    },
+    {
+      "path": "container_custom.tar.gz.part001",
+      "size": 49000000,
+      "sha256": "dea01ea77826ded9dbe89aac8c99e69739ddd46fdb5a7a6fd229a83ca2f9d9bc"
+    },
+    {
+      "path": "container_custom.tar.gz.part002",
+      "size": 49000000,
+      "sha256": "fec2355f37bb474ccc036a67476f2a2ad9fa27b9aa77ddb955658ab489a8e435"
+    },
+    {
+      "path": "container_custom.tar.gz.part003",
+      "size": 49000000,
+      "sha256": "32590b5008bdea9f3cc19dd7acbabdc274adff2844f42aa7498ef74e0ed63509"
+    },
+    {
+      "path": "container_custom.tar.gz.part004",
+      "size": 49000000,
+      "sha256": "56db780843c6beeea13cbe18543b99f6fadb7bfd44219c8ce24cceed5eb67096"
+    },
+    {
+      "path": "container_custom.tar.gz.part005",
+      "size": 49000000,
+      "sha256": "377a88fdc6227fcf3b38077fc7347d6e1278e923eb41e12af5c725e1368e189b"
+    },
+    {
+      "path": "container_custom.tar.gz.part006",
+      "size": 49000000,
+      "sha256": "3857b25636cc78bc08144413aa13d646cc34585029f7ac130315669738b99704"
+    },
+    {
+      "path": "container_custom.tar.gz.part007",
+      "size": 35491052,
+      "sha256": "8a81080c6e6c6cc5629acf24075c8ca36e593423078bb3e7edbbd4988d0b1b21"
+    }
+  ],
+  "all_verified": true
+}
